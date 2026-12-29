@@ -1,1050 +1,1710 @@
-# ru translations
-# Copyright (C) 2026 Lululla Team
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST SkinerMan <TCSB2012@gmail.com>, 2019.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: ru <ekekaz@gmail.com>\n"
+"Project-Id-Version: FileCommander - E2OpenPlugins\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-31 13:56+0100\n"
+"PO-Revision-Date: 2020-10-30 10:11+0300\n"
+"Last-Translator: SkinerMan <TCSB2012@gmail.com>\n"
+"Language-Team: SkinerMan\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Poedit 2.0.4\n"
 
-msgid "- file exist! Overwrite"
-msgstr "- file exist! Overwrite"
+#: ../addons/key_actions.py:408
+#, python-format
+msgid ""
+"\n"
+"optional parameter:\n"
+"%s"
+msgstr ""
+"\n"
+"дополнительный параметр:\n"
+"%s"
 
-msgid "- folder exist! Overwrite"
-msgstr "- folder exist! Overwrite"
+#: ../addons/key_actions.py:174
+#, python-format
+msgid " ('%s') finished successefully."
+msgstr " ('%s') успешно завершено."
 
-msgid "?"
-msgstr "?"
+#: ../addons/key_actions.py:160
+#, python-format
+msgid " ('%s') finished with error messages."
+msgstr " ('%s') выполнено с сообщениями об ошибках."
 
-msgid "(Selectmode)"
-msgstr "(Selectmode)"
+#: ../addons/key_actions.py:157
+#, python-format
+msgid " ('%s') finished with error number [%d]."
+msgstr " ('%s') выполнено с номером ошибки [%d]."
 
-msgid "[D]%s%s[F]%s%s"
-msgstr "[D]%s%s[F]%s%s"
+#: ../ui.py:1812 ../ui.py:1847
+#, python-format
+msgid " - %d element exist! Overwrite"
+msgid_plural " - %d elements exist! Overwrite"
+msgstr[0] " - %d элемент существует! Перезаписать"
+msgstr[1] " - %d элемента существует! Перезаписать"
+msgstr[2] " - %d элементов существует! Перезаписать"
 
-msgid "\noptional parameter:\n%s"
-msgstr "\noptional parameter:\n%s"
+#: ../ui.py:986 ../ui.py:1048
+msgid " - file exist! Overwrite"
+msgstr " - файл существует! Перезаписать"
 
+#: ../ui.py:990 ../ui.py:1052
+msgid " - folder exist! Overwrite"
+msgstr " - папка существует! Перезаписать"
+
+#: ../addons/key_actions.py:745
+msgid " or save the picture additionally to a file"
+msgstr " или сохраните изображение дополнительно в файл"
+
+#: ../ui.py:312
+#, python-format
 msgid "%d GB"
-msgstr "%d GB"
+msgstr "%d ГБ"
 
-msgid "%d kB"
-msgstr "%d kB"
-
+#: ../ui.py:310
+#, python-format
 msgid "%d MB"
-msgstr "%d MB"
+msgstr "%d МБ"
 
+#: ../ui.py:308
+#, python-format
+msgid "%d kB"
+msgstr "%d кб"
+
+#: ../addons/key_actions.py:139
 msgid "%d.%m.%Y, %H:%M:%S"
 msgstr "%d.%m.%Y, %H:%M:%S"
 
+#: ../addons/key_actions.py:351
+#, python-format
 msgid "%s"
 msgstr "%s"
 
-msgid "%s - extraction errors."
-msgstr "%s - extraction errors."
-
+#: ../ui.py:2026
+#, python-format
 msgid "%s (%04o)"
 msgstr "%s (%04o)"
 
+#: ../addons/key_actions.py:334 ../addons/key_actions.py:352
+#: ../addons/key_actions.py:353 ../addons/key_actions.py:354
+#, python-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
+#: ../addons/unarchiver.py:189
+#, python-format
+msgid "%s - extraction errors."
+msgstr "%s - ошибки извлечения."
+
+#: ../addons/unrar.py:63
+#, python-format
 msgid "%s is password protected."
-msgstr "%s is password protected."
+msgstr "%s защищено паролем."
 
+#: ../addons/unarchiver.py:200
+#, python-format
 msgid "%s successfully extracted."
-msgstr "%s successfully extracted."
+msgstr "%s успешно извлечено."
 
+#: ../addons/key_actions.py:447 ../addons/key_actions.py:751
+#, python-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
+#: ../addons/key_actions.py:552
+#, python-format
+msgid "'%s' not installed and no known package"
+msgstr "'%s' не установлен не известен пакет"
+
+#: ../ui.py:200 ../ui.py:1408
+msgid "'Group selection' and 'Invert selection' in Multiselection mode can work with directories too."
+msgstr "'Групповой выбор' и 'Инвертированный выбор' в режиме Мультиселекции также может работать с каталогами."
+
+#: ../ui.py:555
+#, python-format
+msgid "(%d job)"
+msgid_plural "(%d jobs)"
+msgstr[0] "(%d задание)"
+msgstr[1] "(%d задания)"
+msgstr[2] "(%d заданий)"
+
+#: ../ui.py:1544
+msgid "(Selectmode)"
+msgstr "(Режим выбора)"
+
+#: ../ui.py:1272 ../ui.py:1873
 msgid "<Receiver>"
-msgstr "<Receiver>"
+msgstr "<Ресивер>"
 
+#: ../addons/key_actions.py:99
+msgid "?"
+msgstr "?"
+
+#: ../ui.py:2030
 msgid "Accessed:"
-msgstr "Accessed:"
+msgstr "Доступно с:"
 
+#: ../ui.py:1513 ../ui.py:1515
 msgid "Activate left-hand file list as multi-select source"
-msgstr "Activate left-hand file list as multi-select source"
+msgstr "Активировать левый список файлов как источник с множественным выбором"
 
+#: ../ui.py:503 ../ui.py:505
 msgid "Activate left-hand file list as source"
-msgstr "Activate left-hand file list as source"
+msgstr "Активировать левый список файлов в качестве источника"
 
+#: ../ui.py:1512 ../ui.py:1514
 msgid "Activate right-hand file list as multi-select source"
-msgstr "Activate right-hand file list as multi-select source"
+msgstr "Активировать правый список файлов как источник с множественным выбором"
 
+#: ../ui.py:502 ../ui.py:504
 msgid "Activate right-hand file list as source"
-msgstr "Activate right-hand file list as source"
+msgstr "Активировать правый список файлов в качестве источника"
 
+#: ../ui.py:678
 msgid "Add current folder to bookmarks"
-msgstr "Add current folder to bookmarks"
+msgstr "Добавить текущую папку в закладки"
 
+#: ../ui.py:186
 msgid "Add plugin to Extensions menu"
-msgstr "Add plugin to Extensions menu"
+msgstr "Добавить File Commander в Меню дополнений"
 
+#: ../ui.py:185
 msgid "Add plugin to main menu"
-msgstr "Add plugin to main menu"
+msgstr "Добавить File Commander в Главное меню"
 
+#: ../ui.py:674
 msgid "Add selected folder to bookmarks"
-msgstr "Add selected folder to bookmarks"
+msgstr "Добавить выбранную папку в закладки"
 
+#: ../ui.py:1619
+#, python-format
 msgid "Add to selection (%s)"
-msgstr "Add to selection (%s)"
+msgstr "Добавить к выбору (%s)"
 
+#: ../ui.py:154 ../ui.py:155
 msgid "All"
-msgstr "All"
+msgstr "Все"
 
+#: ../ui.py:205 ../ui.py:1410
 msgid "All files in the directory with the same name as the selected movie will be copied or moved too."
-msgstr "All files in the directory with the same name as the selected movie will be copied or moved too."
+msgstr "Все файлы в каталоге с тем же именем, что и выбранный фильм, также будут скопированы или перемещены."
 
+#: ../ui.py:205 ../ui.py:1410
 msgid "All movie extensions"
-msgstr "All movie extensions"
+msgstr "Все видео расширения"
 
+#: ../addons/key_actions.py:277 ../addons/key_actions.py:298
+#: ../addons/key_actions.py:305 ../addons/key_actions.py:348
+#: ../addons/key_actions.py:353 ../addons/key_actions.py:354
 msgid "B"
-msgstr "B"
+msgstr "В"
 
+#: ../addons/key_actions.py:83
 msgid "Block device"
-msgstr "Block device"
+msgstr "Заблокированное устройство"
 
-msgid "Calculate file checksums"
-msgstr "Calculate file checksums"
-
-msgid "Calculates file checksums."
-msgstr "Calculates file checksums."
-
-msgid "Can not run %s: %s.\n%s may be in a plugin that is not installed."
-msgstr "Can not run %s: %s.\n%s may be in a plugin that is not installed."
-
-msgid "Cancel"
-msgstr "Cancel"
-
-msgid "Cancel execution?"
-msgstr "Cancel execution?"
-
-msgid "Cannot create target directory."
-msgstr "Cannot create target directory."
-
-msgid "Cannot open image. Open as text?"
-msgstr "Cannot open image. Open as text?"
-
-msgid "Cannot play file."
-msgstr "Cannot play file."
-
-msgid "Cannot read file: %s"
-msgstr "Cannot read file: %s"
-
-msgid "case insensitive"
-msgstr "case insensitive"
-
-msgid "case sensitive"
-msgstr "case sensitive"
-
-msgid "Case sensitive search"
-msgstr "Case sensitive search"
-
-msgid "Change buttons for list navigation"
-msgstr "Change buttons for list navigation"
-
-msgid "Change execute permissions (755/644)"
-msgstr "Change execute permissions (755/644)"
-
-msgid "Channel button always changes sides"
-msgstr "Channel button always changes sides"
-
-msgid "Character device"
-msgstr "Character device"
-
-msgid "Close"
-msgstr "Close"
-
-msgid "Compare case sensitive"
-msgstr "Compare case sensitive"
-
-msgid "contains in title"
-msgstr "contains in title"
-
-msgid "contains..."
-msgstr "contains..."
-
-msgid "Content size:"
-msgstr "Content size:"
-
-msgid "Copy"
-msgstr "Copy"
-
-msgid "copy file"
-msgstr "copy file"
-
-msgid "Copy file"
-msgstr "Copy file"
-
-msgid "Copy file/directory to target directory"
-msgstr "Copy file/directory to target directory"
-
-msgid "Copy files/directories to target directory"
-msgstr "Copy files/directories to target directory"
-
-msgid "copy folder"
-msgstr "copy folder"
-
-msgid "Copy folder"
-msgstr "Copy folder"
-
-msgid "Count directory content size"
-msgstr "Count directory content size"
-
-msgid "Counting directory content size while walking (on/off)"
-msgstr "Counting directory content size while walking (on/off)"
-
+#: ../ui.py:210
 msgid "CPU priority for script execution"
-msgstr "CPU priority for script execution"
+msgstr "Приоритет процессора для выполнения скрипта"
 
+#: ../ui.py:645
+msgid "Calculate file checksums"
+msgstr "Рассчитать контрольные суммы файлов"
+
+#: ../ui.py:212
+msgid "Calculates file checksums."
+msgstr "Рассчитать контрольные суммы файлов."
+
+#: ../ui.py:208
+msgid "Calculates the size of directory contents for 'Info'."
+msgstr "Рассчитать размер содержимого каталога для получения дополнительной информации."
+
+#: ../addons/unarchiver.py:143 ../addons/unrar.py:52
+#, python-format
+msgid ""
+"Can not run %s: %s.\n"
+"%s may be in a plugin that is not installed."
+msgstr ""
+"Невозможно запустить %s: %s.\n"
+"Возможно дополнение, %s - не установлено."
+
+#: ../ui.py:2046
+#, python-format
+msgid "Can't read link contents: %s"
+msgstr "Не прочитать содержание ссылки: %s"
+
+#: ../Console.py:28 ../addons/unarchiver.py:74 ../addons/unarchiver.py:245
+#: ../addons/key_actions.py:252 ../addons/key_actions.py:402
+#: ../addons/key_actions.py:621 ../addons/type_utils.py:369 ../ui.py:218
+#: ../ui.py:1381
+msgid "Cancel"
+msgstr "Отмена"
+
+#: ../Console.py:131
+msgid "Cancel execution?"
+msgstr "Отменить выполнение?"
+
+#: ../addons/type_utils.py:365
+#, fuzzy
+msgid "Case sensitive search"
+msgstr "Сравнить с учетом регистра"
+
+#: ../ui.py:198
+msgid "Change buttons for list navigation"
+msgstr "Изменить кнопки навигации по списку"
+
+#: ../ui.py:648
+msgid "Change execute permissions (755/644)"
+msgstr "Изменить права (755/644)"
+
+#: ../ui.py:103
+msgid "Channel button always changes sides"
+msgstr "Кнопка CH+- переход на правую левую панель"
+
+#: ../addons/key_actions.py:85
+msgid "Character device"
+msgstr "Символьное устройство"
+
+#: ../Console.py:83 ../TaskList.py:52
+msgid "Close"
+msgstr "Закрыть"
+
+#: ../ui.py:192
+#, fuzzy
+msgid "Compact directory labels"
+msgstr "Создать каталог"
+
+#: ../ui.py:1405
+msgid "Compare case sensitive"
+msgstr "Сравнить с учетом регистра"
+
+#: ../ui.py:2036
+msgid "Content size:"
+msgstr "Размер содержимого:"
+
+#: ../ui.py:651
+#, python-format
+msgid "Convert subtitles from '%s' to UTF-8"
+msgstr "Конвертировать субтитры из '%s' в UTF-8"
+
+#: ../ui.py:487 ../ui.py:1505
+msgid "Copy"
+msgstr "Копировать"
+
+#: ../ui.py:1848
+#, python-format
+msgid "Copy %d element"
+msgid_plural "Copy %d elements"
+msgstr[0] "Копировать %d элемент"
+msgstr[1] "Копировать %d элемента"
+msgstr[2] "Копировать %d элементов"
+
+#: ../ui.py:987
+msgid "Copy file"
+msgstr "Копировать файл"
+
+#: ../ui.py:515 ../ui.py:635
+msgid "Copy file/directory to target directory"
+msgstr "Копировать файл/каталог в целевой каталог"
+
+#: ../ui.py:1522
+msgid "Copy files/directories to target directory"
+msgstr "Копировать файлы/каталоги в целевой каталог"
+
+#: ../ui.py:991
+msgid "Copy folder"
+msgstr "Копировать папку"
+
+#: ../ui.py:208
+msgid "Count directory content size"
+msgstr "Рассчитывать размер содержимого каталога"
+
+#: ../ui.py:507 ../ui.py:1526
+msgid "Counting directory content size while walking (on/off)"
+msgstr "Подсчет размера содержимого каталога во время навигации (вкл/выкл)"
+
+#: ../ui.py:510 ../ui.py:637
 msgid "Create directory"
-msgstr "Create directory"
+msgstr "Создать каталог"
 
-msgid "create symlink ..."
-msgstr "create symlink ..."
+#: ../ui.py:1590
+msgid "Create directory in 'Target' panel"
+msgstr "Создать каталог в 'Целевой' панели"
 
+#: ../ui.py:1180
 msgid "Create symlink to file"
-msgstr "Create symlink to file"
+msgstr "Создать символическую ссылку на файл"
 
+#: ../ui.py:654
 msgid "Create user-named symbolic link"
-msgstr "Create user-named symbolic link"
+msgstr "Создать символическую ссылку"
 
-msgid "d"
-msgstr "d"
-
+#: ../ui.py:115 ../ui.py:120
 msgid "Date"
-msgstr "Date"
+msgstr "Дата"
 
+#: ../ui.py:116 ../ui.py:121
 msgid "Date reverse"
-msgstr "Date reverse"
+msgstr "Дата по убыванию"
 
+#: ../ui.py:210
 msgid "Default CPU priority (nice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
-msgstr "Default CPU priority (nice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
+msgstr "Приоритет ЦП по умолчанию (nice) для исполняемых скриптов. Это может снизить нагрузку, чтобы сценарии не мешали работе остальной системы. (более высокие значения = более низкий приоритет)"
 
-msgid "Default directory sorting"
-msgstr "Default directory sorting"
-
-msgid "Default file sorting left"
-msgstr "Default file sorting left"
-
-msgid "Default file sorting right"
-msgstr "Default file sorting right"
-
-msgid "Default folder"
-msgstr "Default folder"
-
+#: ../ui.py:241
 msgid "Default Folder"
-msgstr "Default Folder"
+msgstr "Каталог по умолчанию"
 
+#: ../ui.py:211
 msgid "Default I/O priority (ionice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
-msgstr "Default I/O priority (ionice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
+msgstr "Приоритет Ввода/Вывода по умолчанию (ionice) для исполняемых скриптов. Это может снизить нагрузку, чтобы сценарии не мешали работе остальной системы. (более высокие значения = более низкий приоритет)"
 
+#: ../ui.py:203
+msgid "Default directory sorting"
+msgstr "Сортировка каталогов"
+
+#: ../ui.py:201
+msgid "Default file sorting left"
+msgstr "Сортировка файлов слева"
+
+#: ../ui.py:202
+msgid "Default file sorting right"
+msgstr "Сортировка файлов справа"
+
+#: ../ui.py:204
+msgid "Default folder"
+msgstr "Каталог по умолчанию"
+
+#: ../ui.py:203
 msgid "Default sorting method for directories in both panels (to apply the changes FileCommander must be restarted)."
-msgstr "Default sorting method for directories in both panels (to apply the changes FileCommander must be restarted)."
+msgstr "Метод сортировки по умолчанию для каталогов в обеих панелях (для изменения настроек - перезапусте FileCommander)."
 
+#: ../ui.py:201
 msgid "Default sorting method for files in left panel."
-msgstr "Default sorting method for files in left panel."
+msgstr "Метод сортировки файлов по умолчанию на левой панели."
 
+#: ../ui.py:202
 msgid "Default sorting method for files in right panel."
-msgstr "Default sorting method for files in right panel."
+msgstr "Метод сортировки файлов по умолчанию на правой панели."
 
+#: ../addons/type_utils.py:128 ../ui.py:485 ../ui.py:1503
 msgid "Delete"
-msgstr "Delete"
+msgstr "Удалить"
 
+#: ../ui.py:1778
+#, python-format
+msgid "Delete %d element"
+msgid_plural "Delete %d elements"
+msgstr[0] "Удалить %d элемент"
+msgstr[1] "Удалить %d элемента"
+msgstr[2] "Удалить %d элементов"
+
+#: ../addons/type_utils.py:117
 msgid "Delete current line"
-msgstr "Delete current line"
+msgstr "Удалить текущую строку"
 
+#: ../ui.py:1018
 msgid "Delete file"
-msgstr "Delete file"
+msgstr "Удалить файл"
 
+#: ../ui.py:513 ../ui.py:638
 msgid "Delete file or directory (and all its contents)"
-msgstr "Delete file or directory (and all its contents)"
+msgstr "Удалить файл или каталог (и все его содержимое)"
 
+#: ../ui.py:1020
 msgid "Delete folder"
-msgstr "Delete folder"
+msgstr "Удалить каталог"
 
+#: ../ui.py:1520
 msgid "Delete the selected files or directories"
-msgstr "Delete the selected files or directories"
+msgstr "Удалить выбранные файлы или каталоги"
 
+#: ../ui.py:1589
 msgid "Deselect All"
-msgstr "Deselect All"
+msgstr "Отменить весь выбор"
 
+#: ../ui.py:1528
 msgid "Deselect group"
-msgstr "Deselect group"
+msgstr "Отменить групповой выбор"
 
+#: ../ui.py:1587
 msgid "Deselect group..."
-msgstr "Deselect group..."
+msgstr "Отменить групповой выбор..."
 
+#: ../ui.py:200 ../ui.py:1408
 msgid "Directories to group selections"
-msgstr "Directories to group selections"
+msgstr "Каталоги для группового выбора"
 
+#: ../addons/key_actions.py:84
 msgid "Directory"
-msgstr "Directory"
+msgstr "Каталог"
 
-msgid "Directory cannot be created here on\n<List of Storage Devices> or <Receiver>.\nMove selector one line below or change directory."
-msgstr "Directory cannot be created here on\n<List of Storage Devices> or <Receiver>.\nMove selector one line below or change directory."
+#: ../ui.py:1231 ../ui.py:1744
+msgid ""
+"Directory cannot be created here on\n"
+"<List of Storage Devices> or <Receiver>.\n"
+"Move selector one line below or change directory."
+msgstr ""
+"Каталог не может быть создан здесь на\n"
+"<Список Устройств Хранения> или <Ресивер>.\n"
+"Переместить селектор на одну строку ниже или изменить каталог."
 
+#: ../ui.py:191 ../ui.py:1407
 msgid "Display filenames in header. It is useful for filenames that are too long."
-msgstr "Display filenames in header. It is useful for filenames that are too long."
+msgstr "Отображать имена файлов в заголовке. Это полезно для слишком длинных имен файлов."
 
+#: ../addons/key_actions.py:253
 msgid "Do you want change rights?\n"
-msgstr "Do you want change rights?\n"
+msgstr "Вы хотите изменить права?\n"
 
+#: ../addons/key_actions.py:409
 msgid "Do you want to view or run the script?\n"
-msgstr "Do you want to view or run the script?\n"
+msgstr "Вы хотите просмотреть или запустить скрипт?\n"
 
+#: ../addons/type_utils.py:127
 msgid "Edit"
-msgstr "Edit"
+msgstr "Редактировать"
 
+#: ../addons/type_utils.py:113 ../addons/type_utils.py:114
 msgid "Edit current line"
-msgstr "Edit current line"
+msgstr "Редактировать текущую строку"
 
-msgid "Edit line"
-msgstr "Edit line"
+#: ../addons/type_utils.py:243
+msgid "Edit line "
+msgstr "Редактировать строку "
 
+#: ../ui.py:653
 msgid "Edit new file"
-msgstr "Edit new file"
+msgstr "Создать - Редактировать новый файл"
 
+#: ../ui.py:197
 msgid "Edit position is the line end"
-msgstr "Edit position is the line end"
+msgstr "Позиция редактирования с конца строки"
 
-msgid "end title"
-msgstr "end title"
-
-msgid "ends with..."
-msgstr "ends with..."
-
+#: ../ui.py:518 ../ui.py:519 ../ui.py:640
 msgid "Enter multi-file selection mode"
-msgstr "Enter multi-file selection mode"
+msgstr "Включить режим множественного выбора"
 
+#: ../ui.py:852
 msgid "Error"
-msgstr "Error"
+msgstr "Ошибка"
 
-msgid "Error creating directory %s:\n%s"
-msgstr "Error creating directory %s:\n%s"
+#: ../ui.py:1243 ../ui.py:1756
+#, python-format
+msgid ""
+"Error creating directory %s:\n"
+"%s"
+msgstr ""
+"Ошибка при создании каталога %s:\n"
+"%s"
 
-msgid "Error creating file %s:\n%s"
-msgstr "Error creating file %s:\n%s"
+#: ../ui.py:1221
+#, python-format
+msgid ""
+"Error creating file %s:\n"
+"%s"
+msgstr ""
+"Ошибка при создании файла %s:\n"
+"%s"
 
-msgid "Error linking %s to %s:\n%s"
-msgstr "Error linking %s to %s:\n%s"
+#: ../ui.py:1161
+#, python-format
+msgid ""
+"Error linking %s to %s:\n"
+"%s"
+msgstr ""
+"Ошибка ссылки %s на %s:\n"
+"%s"
 
-msgid "Error renaming %s to %s:\n%s"
-msgstr "Error renaming %s to %s:\n%s"
+#: ../ui.py:1119
+#, python-format
+msgid ""
+"Error renaming %s to %s:\n"
+"%s"
+msgstr ""
+"Ошибка переименования %s на %s:\n"
+"%s"
 
-msgid "Error saving: %s"
-msgstr "Error saving: %s"
-
+#: ../addons/type_utils.py:246
 msgid "Error..."
-msgstr "Error..."
+msgstr "Ошибка..."
 
+#: ../Console.py:89 ../Console.py:90
 msgid "Execution finished!!"
-msgstr "Execution finished!!"
+msgstr "Выполнение завершено!!"
 
-msgid "Execution progress\n\n"
-msgstr "Execution progress\n\n"
+#: ../Console.py:68 ../Console.py:69
+msgid "Execution progress:"
+msgstr "Ход выполнения:"
 
+#: ../addons/type_utils.py:126
 msgid "Exit"
-msgstr "Exit"
+msgstr "Выход"
 
+#: ../addons/type_utils.py:115 ../addons/type_utils.py:116
 msgid "Exit editor and write changes (if any)"
-msgstr "Exit editor and write changes (if any)"
+msgstr "Выход из редактора и запись изменений (при наличии)"
 
+#: ../addons/type_utils.py:57
 msgid "Exit movie player?"
-msgstr "Exit movie player?"
+msgstr ""
 
+#: ../addons/type_utils.py:420
 msgid "Exit picture viewer"
-msgstr "Exit picture viewer"
+msgstr "Выход из просмотра изображений"
 
-msgid "Extract archive to %s?"
-msgstr "Extract archive to %s?"
-
-msgid "Extracting..."
-msgstr "Extracting..."
-
+#: ../addons/key_actions.py:86
 msgid "FIFO"
 msgstr "FIFO"
 
-msgid "File cannot be created on\n<List of Storage Devices> or <Receiver>.\nChange directory, please."
-msgstr "File cannot be created on\n<List of Storage Devices> or <Receiver>.\nChange directory, please."
-
-msgid "File checksums/hashes"
-msgstr "File checksums/hashes"
-
+#: ../plugin.py:14 ../addons/type_utils.py:177
 msgid "File Commander"
 msgstr "File Commander"
 
+#: ../addons/type_utils.py:104
 msgid "File Commander - Addon File-Viewer"
-msgstr "File Commander - Addon File-Viewer"
+msgstr "File Commander - просмотр и редактирование"
 
+#: ../addons/type_utils.py:382
+#, fuzzy
 msgid "File Commander - Addon File-Viewer Settings"
-msgstr "File Commander - Addon File-Viewer Settings"
+msgstr "File Commander - просмотр и редактирование"
 
+#: ../addons/type_utils.py:42
 msgid "File Commander - Addon Mediaplayer"
-msgstr "File Commander - Addon Mediaplayer"
+msgstr "File Commander - дополнение Mediaplayer"
 
+#: ../addons/key_actions.py:68
 msgid "File Commander - Addon Movieplayer"
-msgstr "File Commander - Addon Movieplayer"
+msgstr "File Commander - дополнение Movieplayer"
 
+#: ../ui.py:880
+msgid "File Commander - all Task's completed!"
+msgstr "File Commander - все Задачи выполнены!"
+
+#: ../addons/unarchiver.py:20
 msgid "File Commander - generalised archive handler"
-msgstr "File Commander - generalised archive handler"
+msgstr "File Commander - общее управление архивами"
 
+#: ../addons/gz.py:16
 msgid "File Commander - gzip Addon"
-msgstr "File Commander - gzip Addon"
+msgstr "File Commander - дополнение gzip"
 
+#: ../addons/ipk.py:24
 msgid "File Commander - ipk Addon"
-msgstr "File Commander - ipk Addon"
+msgstr "File Commander - дополнение ipk"
 
+#: ../addons/tar.py:11
 msgid "File Commander - tar Addon"
-msgstr "File Commander - tar Addon"
+msgstr "File Commander - дополнение tar"
 
+#: ../addons/unrar.py:15
 msgid "File Commander - unrar Addon"
-msgstr "File Commander - unrar Addon"
+msgstr "File Commander - дополнение unrar"
 
+#: ../addons/unzip.py:16
 msgid "File Commander - unzip Addon"
-msgstr "File Commander - unzip Addon"
+msgstr "File Commander - дополнение unzip"
 
+#: ../ui.py:1206
+msgid ""
+"File cannot be created on\n"
+"<List of Storage Devices> or <Receiver>.\n"
+"Change directory, please."
+msgstr ""
+"Файл не может быть создан на\n"
+"<Список Устройств Хранения> или <Ресивер>.\n"
+"Смените каталог, пожалуйста."
+
+#: ../ui.py:212
+msgid "File checksums/hashes"
+msgstr "Контрольные суммы файлов/хэши"
+
+#: ../addons/key_actions.py:697 ../addons/key_actions.py:798
+#, python-format
 msgid "File not found: %s"
-msgstr "File not found: %s"
+msgstr "Файл не найден: %s"
 
-msgid "File too large to open as text (max 1MB)."
-msgstr "File too large to open as text (max 1MB)."
-
-msgid "File too large to open as text."
-msgstr "File too large to open as text."
-
+#: ../FileTransfer.py:96
 msgid "File transfer was cancelled by user"
-msgstr "File transfer was cancelled by user"
+msgstr "Передача файла была отменена пользователем"
 
+#: ../Console.py:181
+#, python-format
+msgid "File write error: '%s'"
+msgstr "Ошибка записи файла: '%s'"
+
+#: ../ui.py:517 ../ui.py:639 ../ui.py:1524 ../ui.py:1977
 msgid "File/Directory Status Information"
-msgstr "File/Directory Status Information"
+msgstr "Информация о Статусе Файла/Каталога"
 
+#: ../ui.py:191 ../ui.py:1407
 msgid "Filenames in header"
-msgstr "Filenames in header"
+msgstr "Имена файлов в заголовке"
 
+#: ../ui.py:206
+msgid "Filter extension for 'My Extension' setting of 'Filter extension'. Use the extension name without a '.'."
+msgstr "Расширение фильтра для настройки 'Мои расширения' 'Фильтр расширений'. Используйте имя расширения без '.'."
+
+#: ../ui.py:207
 msgid "Filter extension, (*) appears in title"
-msgstr "Filter extension, (*) appears in title"
+msgstr "Расширение фильтра, (*) отображается в заголовке"
 
+#: ../ui.py:207
 msgid "Filter visible file classes by extension."
-msgstr "Filter visible file classes by extension."
+msgstr "Фильтр видимых классов файлов по расширению."
 
-msgid "for DATA LOSS OR DAMAGE !!!"
-msgstr "for DATA LOSS OR DAMAGE !!!"
-
-msgid "from dir"
-msgstr "from dir"
-
+#: ../addons/key_actions.py:277
 msgid "GB"
-msgstr "GB"
+msgstr "ГБ"
 
+#: ../ui.py:660
 msgid "Go to bookmarked folder"
-msgstr "Go to bookmarked folder"
+msgstr "Перейти в папку закладок"
 
+#: ../ui.py:656
 msgid "Go to default directory"
-msgstr "Go to default directory"
+msgstr "Перейти в каталог по умолчанию"
 
+#: ../addons/type_utils.py:120
 msgid "Go to end of file"
-msgstr "Go to end of file"
+msgstr "Перейти к концу файла"
 
+#: ../ui.py:655
 msgid "Go to parent directory"
-msgstr "Go to parent directory"
+msgstr "Перейти в родительский каталог"
 
+#: ../addons/type_utils.py:119
 msgid "Go to start of file"
-msgstr "Go to start of file"
+msgstr "Перейти к началу файла"
 
+#: ../ui.py:2025
 msgid "Group:"
-msgstr "Group:"
+msgstr "Группа:"
 
-msgid "has been CHANGED! Do you want to save it?"
-msgstr "has been CHANGED! Do you want to save it?"
-
-msgid "Hide/Show"
-msgstr "Hide/Show"
-
+#: ../ui.py:211
 msgid "I/O priority for script execution"
-msgstr "I/O priority for script execution"
+msgstr "Приоритет ввода/вывода для выполнения скрипта"
 
+#: ../ui.py:197
 msgid "If editing a file, you can set the cursor start position at end or begin of the line."
-msgstr "If editing a file, you can set the cursor start position at end or begin of the line."
+msgstr "При редактировании файла установить начальную позицию курсора в конце или начале строки."
 
+#: ../ui.py:199 ../ui.py:1409
 msgid "In multi-selection mode moves cursor to next item after marking."
-msgstr "In multi-selection mode moves cursor to next item after marking."
+msgstr "В режиме множественного выбора курсор перемещается к следующему элементу после маркировки."
 
+#: ../ui.py:2033
 msgid "Inode:"
-msgstr "Inode:"
+msgstr "Индексный дескриптор:"
 
+#: ../addons/type_utils.py:129
 msgid "Insert"
-msgstr "Insert"
+msgstr "Вставить"
 
+#: ../addons/type_utils.py:118
 msgid "Insert line before current line"
-msgstr "Insert line before current line"
+msgstr "Вставить строку перед текущей строкой"
 
+#: ../addons/ipk.py:37
 msgid "Install"
-msgstr "Install"
+msgstr "Установить"
 
-msgid "install/unpack ipk Files"
-msgstr "install/unpack ipk Files"
+#: ../addons/key_actions.py:550
+#, python-format
+msgid "Install '%s' and enable this operation"
+msgstr "Установите '%s' и включите эту операцию"
 
+#: ../addons/ipk.py:59
 msgid "Installing Plugin ..."
-msgstr "Installing Plugin ..."
+msgstr "Установка плагина ..."
 
-msgid "Invert selection"
-msgstr "Invert selection"
-
+#: ../ui.py:1591
 msgid "Invert Selection"
-msgstr "Invert Selection"
+msgstr "Инвертировать Выбор"
 
+#: ../ui.py:1506 ../ui.py:1523
+msgid "Invert selection"
+msgstr "Инвертировать выбор"
+
+#: ../addons/key_actions.py:606
 msgid "It is not possible to calculate hashes on <List of Storage Devices>"
-msgstr "It is not possible to calculate hashes on <List of Storage Devices>"
+msgstr "Невозможно вычислить контрольную сумму файлов в <Списке Устройств Хранения>"
 
+#: ../addons/key_actions.py:247
 msgid "It is not possible to change the file mode of <List of Storage Devices>"
-msgstr "It is not possible to change the file mode of <List of Storage Devices>"
+msgstr "Невозможно изменить режим файла <Список Устройств Хранения>"
 
+#: ../ui.py:1995
 msgid "It is not possible to get the file status of <List of Storage Devices>"
-msgstr "It is not possible to get the file status of <List of Storage Devices>"
+msgstr "Невозможно прочитать состояние файлов в <Списке Устройств Хранения>"
 
+#: ../addons/key_actions.py:501
+#, python-format
+msgid "It is not possible to run '%s' on <List of Storage Devices>"
+msgstr "Невозможно запустить '%s' из <список устройств хранения>"
+
+#: ../ui.py:1083
+msgid "It's not possible to rename the filesystem root."
+msgstr "Переименовать корень файловой системы невозможно."
+
+#: ../addons/key_actions.py:277
 msgid "KB"
-msgstr "KB"
+msgstr "КБ"
 
+#: ../ui.py:500
 msgid "Leave File Commander"
-msgstr "Leave File Commander"
+msgstr "Выйти из File Commander"
 
+#: ../ui.py:1511 ../ui.py:1531 ../ui.py:1532
 msgid "Leave multi-select mode"
-msgstr "Leave multi-select mode"
+msgstr "Выйти из режима множественного выбора"
 
+#: ../ui.py:2042
 msgid "Link target:"
-msgstr "Link target:"
+msgstr "Целевая ссылка:"
 
+#: ../ui.py:2032
 msgid "Links:"
-msgstr "Links:"
+msgstr "Ссылки:"
 
+#: ../FileList.py:460 ../FileList.py:464
 msgid "List of Storage Devices"
-msgstr "List of Storage Devices"
+msgstr "Список устройств хранения"
 
+#: ../FileList.py:191
+#, fuzzy
+msgid "List of storage devices"
+msgstr "Список устройств хранения"
+
+#: ../Console.py:178
 msgid "Load"
-msgstr "Load"
+msgstr "Загрузка"
 
-msgid "Make FileCommander accessible from the Extensions menu."
-msgstr "Make FileCommander accessible from the Extensions menu."
-
-msgid "Make FileCommander accessible from the main menu."
-msgstr "Make FileCommander accessible from the main menu."
-
-msgid "manage local Files"
-msgstr "manage local Files"
-
+#: ../addons/key_actions.py:277
 msgid "MB"
-msgstr "MB"
+msgstr "МБ"
 
-msgid "MENU"
-msgstr "MENU"
+#: ../ui.py:186
+msgid "Make FileCommander accessible from the Extensions menu."
+msgstr "Показывать FileCommander в Меню Расширений."
 
+#: ../ui.py:185
+msgid "Make FileCommander accessible from the main menu."
+msgstr "Показывать FileCommander в Главном Меню."
+
+#: ../addons/type_utils.py:121
 msgid "Menu..."
-msgstr "Menu..."
+msgstr ""
 
+#: ../ui.py:2031
 msgid "Metadata changed:"
-msgstr "Metadata changed:"
+msgstr "Метаданные изменены:"
 
+#: ../addons/key_actions.py:300
+#, python-format
 msgid "Mode %s (%04o)"
-msgstr "Mode %s (%04o)"
+msgstr "Режим %s (%04o)"
 
+#: ../ui.py:2029
 msgid "Modified:"
-msgstr "Modified:"
+msgstr "Изменено:"
 
+#: ../ui.py:486 ../ui.py:1504
 msgid "Move"
-msgstr "Move"
+msgstr "Переместить"
 
+#: ../ui.py:1813
+#, python-format
+msgid "Move %d element"
+msgid_plural "Move %d elements"
+msgstr[0] "Переместить %d элемент"
+msgstr[1] "Переместить %d элемента"
+msgstr[2] "Переместить %d элементов"
+
+#: ../ui.py:521 ../ui.py:1517
 msgid "Move down list"
-msgstr "Move down list"
+msgstr "Перейти вниз списка"
 
-msgid "move file"
-msgstr "move file"
-
+#: ../ui.py:1049
 msgid "Move file"
-msgstr "Move file"
+msgstr "Переместить файл"
 
+#: ../ui.py:514 ../ui.py:636
 msgid "Move file/directory to target directory"
-msgstr "Move file/directory to target directory"
+msgstr "Переместить файл/каталог в целевой каталог"
 
+#: ../ui.py:1521
 msgid "Move files/directories to target directory"
-msgstr "Move files/directories to target directory"
+msgstr "Переместить файлы/каталоги в целевой каталог"
 
-msgid "move folder"
-msgstr "move folder"
-
+#: ../ui.py:1053
 msgid "Move folder"
-msgstr "Move folder"
+msgstr "Переместить папку"
 
+#: ../ui.py:199 ../ui.py:1409
 msgid "Move selector to next item"
-msgstr "Move selector to next item"
+msgstr "Переместить селектор к следующему элементу"
 
+#: ../ui.py:1529
 msgid "Move selector to next item (on/off)"
-msgstr "Move selector to next item (on/off)"
+msgstr "Переместить селектор к следующему элементу (вкл/выкл)"
 
+#: ../ui.py:520 ../ui.py:1516
 msgid "Move up list"
-msgstr "Move up list"
+msgstr "Перейти вверх по списку"
 
+#: ../ui.py:102
 msgid "Movie"
-msgstr "Movie"
+msgstr "Кино"
 
+#: ../ui.py:1426
 msgid "MultiSelection Settings"
-msgstr "MultiSelection Settings"
+msgstr "Настройки Множественного Выбора"
 
+#: ../ui.py:102
 msgid "Music"
-msgstr "Music"
+msgstr "Музыка"
 
-msgid "My extension"
-msgstr "My extension"
-
+#: ../ui.py:102
 msgid "My Extension"
-msgstr "My Extension"
+msgstr "Мои Расширения"
 
+#: ../ui.py:206
+msgid "My extension"
+msgstr "Мои расширения"
+
+#: ../ui.py:113 ../ui.py:118
+msgid "Name"
+msgstr "Имя"
+
+#: ../ui.py:114 ../ui.py:119
+msgid "Name reverse"
+msgstr "Имя по убыванию"
+
+#: ../ui.py:1233 ../ui.py:1746
+msgid "New folder"
+msgstr "Новая папка"
+
+#: ../addons/key_actions.py:739 ../ui.py:103 ../ui.py:154 ../ui.py:155
+msgid "No"
+msgstr "Нет"
+
+#: ../addons/unarchiver.py:152
+msgid "No files found."
+msgstr "Файлы не найдены."
+
+#: ../addons/key_actions.py:597
+msgid "No hash calculations configured"
+msgstr "Хэш-вычисления не настроены"
+
+#: ../addons/key_actions.py:763
+#, python-format
+msgid "No viewer installed for this file type: %s"
+msgstr "Для этого типа файлов средство просмотра не установлено: %s"
+
+#: ../addons/key_actions.py:601
+#, python-format
+msgid "None of the hash programs for the hashes %s are available"
+msgstr "Ни одна из хэш-программ для хэшей %s не доступна"
+
+#: ../addons/key_actions.py:255
+msgid "Not allowed with folders"
+msgstr "Не допустимо для папок"
+
+#: ../ui.py:199 ../ui.py:1409
+msgid "Note - for switching this option in multi-selection mode you can use key '6' too."
+msgstr ""
+
+#: ../ui.py:208
+msgid "Note - independently of setting this item, there in list you can turn on/turn off counting and displaying directory content size with key '1'."
+msgstr ""
+
+#: ../ui.py:195
+msgid "Number of lines in script messages"
+msgstr "Количество строк в сообщении скрипта"
+
+#: ../addons/unarchiver.py:75 ../addons/unarchiver.py:246
+#: ../addons/type_utils.py:370 ../ui.py:219 ../ui.py:1382
+msgid "OK"
+msgstr "ОК"
+
+#: ../ui.py:2034
+msgid "On device:"
+msgstr "На устройстве:"
+
+#: ../ui.py:1509
+msgid "Open actions menu"
+msgstr "Открыть меню действий"
+
+#: ../ui.py:501
+msgid "Open settings/actions menu"
+msgstr "Открыть меню настроек/действий"
+
+#: ../plugin.py:41
+msgid "Open with File Commander"
+msgstr "Открыть при помощи File Commander"
+
+#: ../ui.py:214
+msgid "Original subtitles codepage"
+msgstr "Оригинальная кодовая страница субтитров"
+
+#: ../ui.py:214
+msgid "Original subtitles codepage for conversion to UTF-8."
+msgstr "Оригинальная кодовая страница субтитров для преобразования в UTF-8."
+
+#: ../addons/type_utils.py:243
+msgid "Original:"
+msgstr "Oригинал:"
+
+#: ../ui.py:2024
+msgid "Owner:"
+msgstr "Владелец:"
+
+#: ../ui.py:523 ../ui.py:1519
+msgid "Page down list"
+msgstr "Страница вниз по списоку"
+
+#: ../ui.py:522 ../ui.py:1518
+msgid "Page up list"
+msgstr "Страница вверх по списку"
+
+#: ../FileList.py:464
+msgid "Parent Directory"
+msgstr "Родительский каталог"
+
+#: ../FileList.py:195
+#, fuzzy
+msgid "Parent directory"
+msgstr "Родительский каталог"
+
+#: ../Console.py:155
+msgid "Path to save not exist: '/tmp/'"
+msgstr "Путь для сохранения не существует: '/tmp/'"
+
+#: ../ui.py:2026
+msgid "Permissions:"
+msgstr "Права:"
+
+#: ../ui.py:102
+msgid "Pictures"
+msgstr "Картинки"
+
+#: ../addons/key_actions.py:621
+msgid "Play folder"
+msgstr "Воспроизвести все файлы в папке"
+
+#: ../addons/key_actions.py:621
+msgid "Play title"
+msgstr "Воспроизвести файл"
+
+#: ../ui.py:499
+msgid "Play/view/edit/install/extract/run file or enter directory"
+msgstr "Воспроизвести/просмотреть/отредактировать/установить/извлечь/запустить файл или войти в каталог"
+
+#: ../ui.py:1233 ../ui.py:1746
+msgid "Please enter name of the new directory"
+msgstr "Пожалуйста, введите имя нового каталога"
+
+#: ../ui.py:1142
+msgid "Please enter name of the new symlink"
+msgstr "Пожалуйста, введите имя новой символической ссылки"
+
+#: ../addons/unrar.py:63
+msgid "Please enter password"
+msgstr "Пожалуйста введите пароль"
+
+#: ../ui.py:1087
+msgid "Please enter the new directory name"
+msgstr "Пожалуйста, введите новое имя каталога"
+
+#: ../ui.py:1085
+msgid "Please enter the new file name"
+msgstr "Пожалуйста, введите новое имя файла"
+
+#: ../addons/type_utils.py:430
+msgid "Please wait, Loading image."
+msgstr "Пожалуйста подождите, загрузка изображения."
+
+#: ../ui.py:1402
+msgid "Pre-fill first 'n' filename chars to virtual keyboard"
+msgstr "Предварительно заполнить первый 'n' символ имени файла на виртуальной клавиатуре"
+
+#: ../ui.py:1404
+msgid "Pre-fill last 'n' filename chars to virtual keyboard"
+msgstr "Предварительно заполнить последний 'n' символ имени файла на виртуальной клавиатуре"
+
+#: ../ui.py:204
+msgid "Press 'OK' and select from list or bookmarks directory for 'Go to default directory'. Eventually you can manage plugin's bookmarks here too."
+msgstr "Нажмите 'ОК' и выберите из списка или каталога закладок пункт 'Перейти в каталог по умолчанию'. В конце концов, вы можете управлять закладками плагина здесь."
+
+#: ../addons/key_actions.py:571
+#, python-format
+msgid ""
+"Program '%s' is installed.\n"
+"The package containing this program isn't known, so it can't be uninstalled."
+msgstr ""
+"Программа '%s' установлена.\n"
+"Пакет, содержащий эту программу, неизвестен, поэтому его нельзя удалить."
+
+#: ../addons/key_actions.py:568
+#, python-format
+msgid ""
+"Program '%s' needs to be installed to run the '%s' action.\n"
+"Uninstall the '%s' package to uninstall the program?"
+msgstr ""
+"Программа '%s' должна быть установлена для запуска действия '%s'.\n"
+"Удалить пакет '%s', чтобы удалить программу?"
+
+#: ../addons/key_actions.py:493
+#, python-format
+msgid ""
+"Program '%s' needs to be installed to run this action.\n"
+"Install the '%s' package to install the program?"
+msgstr ""
+"Для выполнения этого действия необходимо установить '%s'.\n"
+"Вы хотите установить '%s'?"
+
+#: ../addons/key_actions.py:495
+#, python-format
+msgid ""
+"Program '%s' not installed.\n"
+"The package containing this program isn't known."
+msgstr ""
+"Программа '%s' не установлена.\n"
+"Пакет, содержащий эту программу, неизвестен."
+
+#: ../ui.py:102
+msgid "Records"
+msgstr "Записи"
+
+#: ../ui.py:506 ../ui.py:641 ../ui.py:1525
+msgid "Refresh screen"
+msgstr "Обновить экран"
+
+#: ../addons/key_actions.py:82
+msgid "Regular file"
+msgstr "Регулярный файл"
+
+#: ../ui.py:678
+msgid "Remove current folder from bookmarks"
+msgstr "Удалить текущую папку из закладок"
+
+#: ../ui.py:1621
+#, python-format
+msgid "Remove from selection (%s)"
+msgstr "Удалить из выбора (%s)"
+
+#: ../ui.py:674
+msgid "Remove selected folder from bookmarks"
+msgstr "Удалить выбранную папку из закладок"
+
+#: ../ui.py:488
+msgid "Rename"
+msgstr "Переименовать"
+
+#: ../ui.py:508 ../ui.py:516 ../ui.py:630
+msgid "Rename file/directory"
+msgstr "Переименовать файл/каталог"
+
+#: ../ui.py:493 ../ui.py:495
+msgid "Reverse left file sorting"
+msgstr "Обратная сортировка файлов слева"
+
+#: ../ui.py:492 ../ui.py:496
+msgid "Reverse right file sorting"
+msgstr "Обратная сортировка файлов справа"
+
+#: ../addons/key_actions.py:547
+#, python-format
+msgid "Run '%s' command"
+msgstr "Запустить '%s' команду"
+
+#: ../addons/key_actions.py:157 ../addons/key_actions.py:160
+#: ../addons/key_actions.py:174 ../addons/key_actions.py:402
+#: ../addons/key_actions.py:461 ../TaskList.py:76 ../ui.py:563 ../ui.py:876
+msgid "Run script"
+msgstr "Запустить скрипт"
+
+#: ../addons/key_actions.py:402
+msgid "Run script in background"
+msgstr "Запустить скрипт в фоновом режиме"
+
+#: ../addons/key_actions.py:406
+msgid "Run script with optional parameter"
+msgstr "Запустить скрипт с необязательным параметром"
+
+#: ../addons/key_actions.py:407
+msgid "Run script with optional parameter in background"
+msgstr "Запустить скрипт с дополнительным параметром в фоновом режиме"
+
+#: ../Console.py:84
+msgid "Save"
+msgstr "Сохранить"
+
+#: ../ui.py:189
+msgid "Save cursor position"
+msgstr "Сохранять позицию курсора"
+
+#: ../ui.py:189
+msgid "Save cursor position in active panel."
+msgstr "Сохранять позицию курсора на активной панели."
+
+#: ../ui.py:187
+msgid "Save left folder on exit"
+msgstr "Запомнить левый каталог при выходе"
+
+#: ../ui.py:188
+msgid "Save right folder on exit"
+msgstr "Запомнить правый каталог при выходе"
+
+#: ../Console.py:142
+#, python-format
+msgid ""
+"Save the commands and the output to a file?\n"
+"('%s')"
+msgstr ""
+"Сохранить команды и вывод в файл?\n"
+"('%s')"
+
+#: ../ui.py:187
+msgid "Save the left directory list location on exit."
+msgstr "Запомнить левое местоположение списка каталогов при выходе."
+
+#: ../ui.py:188
+msgid "Save the right folder list location on exit."
+msgstr "Запомнить правое местоположение списка каталогов при выходе."
+
+#: ../addons/key_actions.py:415
+#, python-format
+msgid "Script '%s' must have read permission to be able to run it"
+msgstr "Скрипт '%s' должен иметь права на выполнение, чтобы его можно было запустить"
+
+#: ../ui.py:1399
+msgid "Search in group selection by"
+msgstr "Поиск в группе выбора по"
+
+#: ../addons/type_utils.py:154
+msgid "Search text"
+msgstr ""
+
+#: ../addons/type_utils.py:340
+#, python-format
+msgid "Search text (%s):"
+msgstr ""
+
+#: ../addons/type_utils.py:154
+#, python-format
+msgid "Search text in file (%s)."
+msgstr ""
+
+#: ../ui.py:1510
+msgid "Select (source list) or enter directory (target list)"
+msgstr "Выберите (список источников) или введите каталог (целевой список)"
+
+#: ../ui.py:1588
+msgid "Select All"
+msgstr "Выбрать Всё"
+
+#: ../ui.py:733
+msgid "Select a path"
+msgstr "Выберите путь"
+
+#: ../addons/type_utils.py:158
+#, fuzzy
+msgid "Select action:"
+msgstr "Выберите действие:"
+
+#: ../ui.py:1527
+msgid "Select group"
+msgstr "Выбрать группу"
+
+#: ../ui.py:1586
+msgid "Select group..."
+msgstr "Выбрать группу..."
+
+#: ../ui.py:681 ../ui.py:1594
+msgid "Select operation:"
+msgstr "Выберите действие:"
+
+#: ../ui.py:178
+msgid "Select your personal settings:"
+msgstr "Выберите ваши личные настройки:"
+
+#: ../addons/key_actions.py:252
+msgid "Set archive mode (644)"
+msgstr "Задать права чтения (644)"
+
+#: ../addons/key_actions.py:252
+msgid "Set executable mode (755)"
+msgstr "Задать права выполнения (755)"
+
+#: ../ui.py:195
+msgid "Set for 'stout' and 'sterr' the number of lines in script info or script error messages."
+msgstr "Установить для 'стандартный выход' и 'ошибка вывода' количество строк в информации скрипта или сообщениях об ошибках скрипта."
+
+#: ../ui.py:1405
+msgid "Sets whether to distinguish between uper case and lower case for searching."
+msgstr "Установить, следует ли различать верхний и нижний регистр для поиска."
+
+#: ../ui.py:231
+msgid "Settings"
+msgstr "Настройки"
+
+#: ../addons/type_utils.py:156 ../ui.py:659 ../ui.py:1592
+msgid "Settings..."
+msgstr "Настройки..."
+
+#: ../addons/key_actions.py:746
+#, python-format
+msgid ""
+"Show '%s' as picture%s?\n"
+"The current service must be interrupted!"
+msgstr ""
+"Показать '%s' как картинку%s?\n"
+"Текущий сервис должен быть прерван!"
+
+#: ../ui.py:192
+msgid "Show '..' and the receiver name instead of 'Parent directory' and 'List of storage devices'."
+msgstr ""
+
+#: ../ui.py:194
+msgid "Show Script completed message"
+msgstr "Показывать сообщение о выполнении Скрипта"
+
+#: ../ui.py:193
+msgid "Show Task's completed message"
+msgstr "Показывать сообщение о выполнении Задачи"
+
+#: ../addons/key_actions.py:740
+msgid "Show as Picture (press any key to close)"
+msgstr "Показать как изображение (нажмите любую кнопку, чтобы закрыть)"
+
+#: ../addons/key_actions.py:744
+#, python-format
+msgid "Show as Picture and save as file ('%s')"
+msgstr "Показать как изображение и сохранить как файл ('%s')"
+
+#: ../addons/ipk.py:36
+msgid "Show contents of ipk file"
+msgstr "Показать содержимое ipk-файла"
+
+#: ../addons/unrar.py:30
+msgid "Show contents of rar file"
+msgstr "Показать содержимое rar-файла"
+
+#: ../addons/tar.py:21
+msgid "Show contents of tar or compressed tar file"
+msgstr "Показать содержимое tar-файла"
+
+#: ../addons/unzip.py:26
+msgid "Show contents of zip file"
+msgstr "Показать содержимое zip-файла"
+
+#: ../ui.py:190
+msgid "Show directories first"
+msgstr "Показывать каталоги в начале списка"
+
+#: ../ui.py:190
+msgid "Show directories on first or last positions in panel (to apply the changes FileCommander must be restarted)."
+msgstr "Показать каталоги на первой или последней позиции в панели (для изменения настроек - перезапусте FileCommander)."
+
+#: ../addons/type_utils.py:424
+msgid "Show image information"
+msgstr "Показать информацию об изображении"
+
+#: ../ui.py:193
+msgid "Show message if FileCommander is not running and all Task's are completed."
+msgstr "Показать сообщение, если File Commander не запущен и все задачи выполнены."
+
+#: ../ui.py:194
+msgid "Show message if a background script ends successfully. Has 'stout', then this is displayed as additional info."
+msgstr "Показать сообщение, если фоновый скрипт завершается успешно. Имеет 'стандартный выход', то это отображается в качестве дополнительной информации."
+
+#: ../addons/type_utils.py:422
+msgid "Show next picture"
+msgstr "Показать следующее изображение"
+
+#: ../addons/type_utils.py:421
+msgid "Show previous picture"
+msgstr "Показать предыдущее изображение"
+
+#: ../ui.py:511 ../ui.py:642 ../ui.py:1530
+msgid "Show task list"
+msgstr "Показать список задач"
+
+#: ../ui.py:196
+msgid "Show unknown extension as text"
+msgstr "Показывать неизвестные расширения как текст"
+
+#: ../ui.py:196
+msgid "Show unknown file extensions with 'Addon File-Viewer'."
+msgstr "Показать неизвестные расширения с помощью 'Просмотра и редактирования файлов'."
+
+#: ../ui.py:122
+msgid "Size"
+msgstr "Размер"
+
+#: ../ui.py:123
+msgid "Size reverse"
+msgstr "Размер по убыванию"
+
+#: ../ui.py:2028
+msgid "Size:"
+msgstr "Размер:"
+
+#: ../addons/key_actions.py:80
+msgid "Socket"
+msgstr "Сокет"
+
+#: ../ui.py:524
+msgid "Sorting left files by name, date or size"
+msgstr "Сортировка левых файлов по имени, дате или размеру"
+
+#: ../ui.py:527
+msgid "Sorting right files by name, date or size"
+msgstr "Сортировка правых файлов по имени, дате или размеру"
+
+#: ../addons/type_utils.py:423
+msgid "Start/stop slide show"
+msgstr "Запуск/остановка слайд-шоу"
+
+#: ../ui.py:730
+msgid "Storage devices"
+msgstr "Устройства хранения"
+
+#: ../ui.py:209
+msgid "Swap buttons for reverse file sorting"
+msgstr "Поменять кнопки для обратной сортировки файлов"
+
+#: ../ui.py:198
+msgid "Swap buttons right/left with channel +/- or the channel button changed always the side."
+msgstr "Поменять местами кнопки вправо/влево, с кнопкой CH+- или кнопка смены канала всегда меняет сторону."
+
+#: ../addons/key_actions.py:81
+msgid "Symbolic link"
+msgstr "Символическая ссылка"
+
+#: ../ui.py:1182
+msgid "Symlink to "
+msgstr "Символическая ссылка на "
+
+#: ../addons/key_actions.py:281
+msgid "TB"
+msgstr "ТБ"
+
+#: ../TaskList.py:88
+msgid "Task list"
+msgstr "Список задач"
+
+#: ../addons/type_utils.py:337
+#, fuzzy
+msgid "Text not found."
+msgstr "Файл не найден: %s"
+
+#: ../addons/type_utils.py:365
+msgid "Text searching as case sensitive or case insensitive."
+msgstr ""
+
+#: ../addons/type_utils.py:460
+msgid "The Image Viewer component of the File Commander requires the PicturePlayer extension. Install PicturePlayer to enable this operation."
+msgstr "Компонент просмотра изображений File Commander требует расширения PicturePlayer. Установите PicturePlayer, чтобы включить эту операцию."
+
+#: ../addons/type_utils.py:174
+msgid "The authors are NOT RESPONSIBLE"
+msgstr "Авторы Не Несут Ответственности"
+
+#: ../addons/key_actions.py:804
+msgid ""
+"The function has been interrupted.\n"
+"Don't press any key until the picture from mvi-file is displayed!"
+msgstr ""
+"Функция была прервана.\n"
+"Не нажимайте никакие кнопки, пока не отобразится картинка из mvi-файла!"
+
+#: ../addons/key_actions.py:610
+msgid "The hash of a directory can't be calculated."
+msgstr "Не удается вычислить контрольную сумму каталога."
+
+#: ../addons/type_utils.py:245
+msgid "This line is not editable!"
+msgstr "Эта строка не редактируется!"
+
+#: ../ui.py:213
+msgid "Time between slides in image viewer slideshow."
+msgstr "Время задержки между слайдами в слайд-шоу."
+
+#: ../ui.py:213
+msgid "Time for Slideshow"
+msgstr "Время для слайд-шоу"
+
+#: ../addons/type_utils.py:123
+msgid "To next found text"
+msgstr ""
+
+#: ../addons/type_utils.py:122
+#, fuzzy
+msgid "To previous found text"
+msgstr "Показать предыдущее изображение"
+
+#: ../ui.py:1208
+msgid "Type the name for the new file"
+msgstr "Введите имя для нового файла"
+
+#: ../ui.py:2023
+msgid "Type:"
+msgstr "Тип:"
+
+#: ../addons/key_actions.py:592
+#, python-format
+msgid "Uninstall '%s' package and disable '%s'"
+msgstr "Удалить пакет '%s' и отключить '%s'"
+
+#: ../addons/key_actions.py:87
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: ../addons/key_actions.py:133
+#, python-format
+msgid "Unknown group: %d"
+msgstr "Неизвестная группа: %d"
+
+#: ../addons/key_actions.py:125
+#, python-format
+msgid "Unknown user: %d"
+msgstr "Неизвестный пользователь: %d"
+
+#: ../addons/unrar.py:32 ../addons/unrar.py:33 ../addons/unzip.py:28
+#: ../addons/unzip.py:29 ../addons/tar.py:23 ../addons/tar.py:24
+#: ../addons/gz.py:27 ../addons/gz.py:28
+#, python-format
+msgid "Unpack to %s"
+msgstr "Распаковать в %s"
+
+#: ../addons/unrar.py:31 ../addons/unzip.py:27 ../addons/tar.py:22
+#: ../addons/gz.py:26
+msgid "Unpack to current folder"
+msgstr "Распаковать в текущий каталог"
+
+#: ../ui.py:209
+msgid "Useful if remote controller having 'pause' button left to 'stop' (to apply the changes FileCommander must be restarted)."
+msgstr "Полезно, если на пульте дистанционного управления кнопка 'пауза' оставлена для 'остановки' (для изменения настроек - перезапусте FileCommander)."
+
+#: ../ui.py:509 ../ui.py:633
+msgid "View or edit file (if size < 1MB)"
+msgstr "Просмотр или правка файла (для размеров <1 МБ)"
+
+#: ../addons/key_actions.py:402 ../addons/key_actions.py:404
+#, python-format
+msgid "View or edit this %s script"
+msgstr "Просмотр или редактирование скрипта %s"
+
+#: ../addons/type_utils.py:173
+msgid "WARNING!"
+msgstr "ВНИМАНИЕ!"
+
+#: ../addons/key_actions.py:622
+msgid "What do you want to play?\n"
+msgstr "Вы хотите воспроизвести это?\n"
+
+#: ../ui.py:103
+msgid "Yes"
+msgstr "Да"
+
+#: ../ui.py:1402
+msgid "You can set the number of letters from the beginning of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
+msgstr "Вы можете установить количество букв в начале текущего имени файла в качестве текста, предварительно заполненного на виртуальной клавиатуре, для более удобного ввода с помощью группового выбора."
+
+#: ../ui.py:1404
+msgid "You can set the number of letters from the end of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
+msgstr "Вы можете установить количество букв в конце текущего имени файла в качестве текста, предварительно заполненного на виртуальной клавиатуре, для более удобного ввода с помощью группового выбора."
+
+#: ../ui.py:1400
+msgid "You can set what will group selection use - start of title, end of title or contains in title."
+msgstr "Вы можете установить, что будет использовн груповой выбор - начало заголовка, конец заголовка или содержание в заголовке."
+
+#: ../addons/key_actions.py:523
+#, python-format
+msgid "You can't usefully run '%s' on '%s'."
+msgstr "Невозможно выполнить '%s' в '%s'."
+
+#: ../addons/key_actions.py:506
+#, python-format
+msgid "You can't usefully run '%s' on a directory."
+msgstr "Невозможно выполнить '%s' для каталога."
+
+#: ../ui.py:274
+#, python-format
+msgid "[D]%s%s[F]%s%s"
+msgstr "[D]%s%s[F]%s%s"
+
+#: ../addons/type_utils.py:154 ../addons/type_utils.py:340
+#, fuzzy
+msgid "case insensitive"
+msgstr "Сравнить с учетом регистра"
+
+#: ../addons/type_utils.py:154 ../addons/type_utils.py:340
+#, fuzzy
+msgid "case sensitive"
+msgstr "Сравнить с учетом регистра"
+
+#: ../ui.py:148
+msgid "contains in title"
+msgstr "содержится в заголовке"
+
+#: ../ui.py:1617
+msgid "contains..."
+msgstr "содержит..."
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1004 ../ui.py:1846
+msgid "copy file"
+msgstr "копировать файл"
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1006 ../ui.py:1844
+msgid "copy folder"
+msgstr "копировать папку"
+
+#: ../ui.py:1198
+msgid "create symlink ..."
+msgstr "создать символическую ссылку..."
+
+#: ../ui.py:270 ../ui.py:271
+msgid "d"
+msgstr "d"
+
+#: ../ui.py:148
+msgid "end title"
+msgstr "конец заглавия"
+
+#: ../ui.py:1615
+msgid "ends with..."
+msgstr "заканчивается..."
+
+#: ../addons/type_utils.py:175
+msgid "for DATA LOSS OR DAMAGE !!!"
+msgstr "за Потерю или Повреждения ДАННЫХ !!!"
+
+#: ../ui.py:992 ../ui.py:1021 ../ui.py:1054 ../ui.py:1779 ../ui.py:1814
+#: ../ui.py:1849
+msgid "from dir"
+msgstr "из каталога"
+
+#: ../addons/type_utils.py:172
+msgid "has been CHANGED! Do you want to save it?"
+msgstr "было ИЗМЕНЕНО! Хотите сохранить?"
+
+#: ../Console.py:29
+msgid "hide"
+msgstr "скрыть"
+
+#: ../addons/key_actions.py:307
+#, python-format
+msgid "in %s selected file"
+msgid_plural "in %s selected files"
+msgstr[0] "в %s выбранном файле"
+msgstr[1] "в %s выбранных файлах"
+msgstr[2] "в %s выбранных файлах"
+
+#: ../addons/ipk.py:25
+msgid "install/unpack ipk Files"
+msgstr "установить/распаковать ipk Файлы"
+
+#: ../plugin.py:15
+msgid "manage local Files"
+msgstr "Менеджер локальных Файлов"
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1068 ../ui.py:1811
+msgid "move file"
+msgstr "переместить файл"
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1070
+msgid "move folder"
+msgstr "переместить папку"
+
+#: ../ui.py:270 ../ui.py:271
 msgid "n"
 msgstr "n"
 
-msgid "Name"
-msgstr "Name"
-
-msgid "Name reverse"
-msgstr "Name reverse"
-
-msgid "New folder"
-msgstr "New folder"
-
-msgid "New symlink"
-msgstr "New symlink"
-
+#: ../ui.py:1208
 msgid "new.txt"
-msgstr "new.txt"
+msgstr "новый.txt"
 
-msgid "No"
-msgstr "No"
-
-msgid "No files found."
-msgstr "No files found."
-
-msgid "No hash calculations configured"
-msgstr "No hash calculations configured"
-
-msgid "None of the hash programs for the hashes %s are available"
-msgstr "None of the hash programs for the hashes %s are available"
-
-msgid "Not allowed with folders"
-msgstr "Not allowed with folders"
-
+#: ../FileList.py:237
 msgid "nothing connected"
-msgstr "nothing connected"
+msgstr "нет связей"
 
-msgid "Number of lines in script messages"
-msgstr "Number of lines in script messages"
-
-msgid "OK"
-msgstr "OK"
-
-msgid "On device:"
-msgstr "On device:"
-
-msgid "Open"
-msgstr "Open"
-
-msgid "Open actions menu"
-msgstr "Open actions menu"
-
-msgid "Open settings/actions menu"
-msgstr "Open settings/actions menu"
-
-msgid "Open with File Commander"
-msgstr "Open with File Commander"
-
-msgid "or save the picture additionally to a file"
-msgstr "or save the picture additionally to a file"
-
-msgid "Original subtitles codepage"
-msgstr "Original subtitles codepage"
-
-msgid "Original subtitles codepage for conversion to UTF-8."
-msgstr "Original subtitles codepage for conversion to UTF-8."
-
-msgid "Original:"
-msgstr "Original:"
-
-msgid "Owner:"
-msgstr "Owner:"
-
-msgid "Page down list"
-msgstr "Page down list"
-
-msgid "Page up list"
-msgstr "Page up list"
-
-msgid "Parent Directory"
-msgstr "Parent Directory"
-
-msgid "Permissions:"
-msgstr "Permissions:"
-
-msgid "Pictures"
-msgstr "Pictures"
-
+#: ../addons/key_actions.py:69
 msgid "play Files"
-msgstr "play Files"
+msgstr "воспроизвести Файлы"
 
-msgid "Play folder"
-msgstr "Play folder"
-
-msgid "Play title"
-msgstr "Play title"
-
+#: ../addons/type_utils.py:43
 msgid "play/show Files"
-msgstr "play/show Files"
+msgstr "воспроизвести/показать Файлы"
 
-msgid "Play/view/edit/install/extract/run file or enter directory"
-msgstr "Play/view/edit/install/extract/run file or enter directory"
-
-msgid "Please enter file/folder name"
-msgstr "Please enter file/folder name"
-
-msgid "Please enter name of the new directory"
-msgstr "Please enter name of the new directory"
-
-msgid "Please enter name of the new symlink"
-msgstr "Please enter name of the new symlink"
-
-msgid "Please enter password"
-msgstr "Please enter password"
-
-msgid "Please enter the new directory name"
-msgstr "Please enter the new directory name"
-
-msgid "Please enter the new file name"
-msgstr "Please enter the new file name"
-
-msgid "Please wait, Loading image."
-msgstr "Please wait, Loading image."
-
-msgid "Press OK or Exit to abort!"
-msgstr "Press OK or Exit to abort!"
-
+#: ../addons/key_actions.py:399
 msgid "python"
 msgstr "python"
 
-msgid "Records"
-msgstr "Records"
-
-msgid "Refresh screen"
-msgstr "Refresh screen"
-
-msgid "Regular file"
-msgstr "Regular file"
-
-msgid "Remove current folder from bookmarks"
-msgstr "Remove current folder from bookmarks"
-
-msgid "Remove from selection (%s)"
-msgstr "Remove from selection (%s)"
-
-msgid "Remove selected folder from bookmarks"
-msgstr "Remove selected folder from bookmarks"
-
-msgid "Rename"
-msgstr "Rename"
-
-msgid "Rename file"
-msgstr "Rename file"
-
-msgid "Rename file/directory"
-msgstr "Rename file/directory"
-
-msgid "Restart"
-msgstr "Restart"
-
-msgid "Reverse left file sorting"
-msgstr "Reverse left file sorting"
-
-msgid "Reverse right file sorting"
-msgstr "Reverse right file sorting"
-
-msgid "Run script"
-msgstr "Run script"
-
-msgid "Run script in background"
-msgstr "Run script in background"
-
-msgid "Run script with optional parameter"
-msgstr "Run script with optional parameter"
-
-msgid "Run script with optional parameter in background"
-msgstr "Run script with optional parameter in background"
-
+#: ../ui.py:270 ../ui.py:271
 msgid "s"
 msgstr "s"
 
-msgid "Save cursor position"
-msgstr "Save cursor position"
+#: ../addons/key_actions.py:154
+msgid "script 'sterr':"
+msgstr "скрипт 'ошибка вывода':"
 
-msgid "Save cursor position in active panel."
-msgstr "Save cursor position in active panel."
+#: ../addons/key_actions.py:152
+msgid "script 'stout':"
+msgstr "скрипт 'стандартный выход':"
 
-msgid "Save left folder on exit"
-msgstr "Save left folder on exit"
-
-msgid "Save right folder on exit"
-msgstr "Save right folder on exit"
-
-msgid "Save the left directory list location on exit."
-msgstr "Save the left directory list location on exit."
-
-msgid "Save the right folder list location on exit."
-msgstr "Save the right folder list location on exit."
-
-msgid "Search in group selection by"
-msgstr "Search in group selection by"
-
-msgid "Search text"
-msgstr "Search text"
-
-msgid "Search text (%s):"
-msgstr "Search text (%s):"
-
-msgid "Search text in file (%s)."
-msgstr "Search text in file (%s)."
-
-msgid "Select (source list) or enter directory (target list)"
-msgstr "Select (source list) or enter directory (target list)"
-
-msgid "Select a path"
-msgstr "Select a path"
-
-msgid "Select action:"
-msgstr "Select action:"
-
-msgid "Select All"
-msgstr "Select All"
-
-msgid "Select group"
-msgstr "Select group"
-
-msgid "Select group..."
-msgstr "Select group..."
-
-msgid "Select operation:"
-msgstr "Select operation:"
-
-msgid "Select your personal settings:"
-msgstr "Select your personal settings:"
-
-msgid "Set archive mode (644)"
-msgstr "Set archive mode (644)"
-
-msgid "Set executable mode (755)"
-msgstr "Set executable mode (755)"
-
-msgid "Sets whether to distinguish between uper case and lower case for searching."
-msgstr "Sets whether to distinguish between uper case and lower case for searching."
-
-msgid "Settings"
-msgstr "Settings"
-
-msgid "Settings..."
-msgstr "Settings..."
-
+#: ../addons/key_actions.py:401
 msgid "shell"
 msgstr "shell"
 
-msgid "Show as Picture (press any key to close)"
-msgstr "Show as Picture (press any key to close)"
-
-msgid "Show contents of ipk file"
-msgstr "Show contents of ipk file"
-
-msgid "Show contents of rar file"
-msgstr "Show contents of rar file"
-
-msgid "Show contents of tar or compressed tar file"
-msgstr "Show contents of tar or compressed tar file"
-
-msgid "Show contents of zip file"
-msgstr "Show contents of zip file"
-
-msgid "Show directories first"
-msgstr "Show directories first"
-
-msgid "Show directories on first or last positions in panel (to apply the changes FileCommander must be restarted)."
-msgstr "Show directories on first or last positions in panel (to apply the changes FileCommander must be restarted)."
-
-msgid "Show image information"
-msgstr "Show image information"
-
-msgid "Show next picture"
-msgstr "Show next picture"
-
-msgid "Show previous picture"
-msgstr "Show previous picture"
-
-msgid "Show Script completed message"
-msgstr "Show Script completed message"
-
-msgid "Show task list"
-msgstr "Show task list"
-
-msgid "Show unknown extension as text"
-msgstr "Show unknown extension as text"
-
-msgid "Size"
-msgstr "Size"
-
-msgid "Size reverse"
-msgstr "Size reverse"
-
-msgid "Size:"
-msgstr "Size:"
-
-msgid "Socket"
-msgstr "Socket"
-
-msgid "Sorting left files by name, date or size"
-msgstr "Sorting left files by name, date or size"
-
-msgid "Sorting right files by name, date or size"
-msgstr "Sorting right files by name, date or size"
-
+#: ../ui.py:148
 msgid "start title"
-msgstr "start title"
+msgstr "начало заглавия"
 
-msgid "Start/stop slide show"
-msgstr "Start/stop slide show"
-
+#: ../ui.py:1613
 msgid "starts with..."
-msgstr "starts with..."
+msgstr "начало..."
 
-msgid "Storage devices"
-msgstr "Storage devices"
-
-msgid "Swap buttons for reverse file sorting"
-msgstr "Swap buttons for reverse file sorting"
-
-msgid "Swap buttons right/left with channel +/- or the channel button changed always the side."
-msgstr "Swap buttons right/left with channel +/- or the channel button changed always the side."
-
-msgid "Symbolic link"
-msgstr "Symbolic link"
-
-msgid "Symlink to"
-msgstr "Symlink to"
-
-msgid "Task list"
-msgstr "Task list"
-
-msgid "TB"
-msgstr "TB"
-
-msgid "Text not found."
-msgstr "Text not found."
-
-msgid "Text searching as case sensitive or case insensitive."
-msgstr "Text searching as case sensitive or case insensitive."
-
-msgid "The authors are NOT RESPONSIBLE"
-msgstr "The authors are NOT RESPONSIBLE"
-
-msgid "The Image Viewer component of the File Commander requires the PicturePlayer extension. Install PicturePlayer to enable this operation."
-msgstr "The Image Viewer component of the File Commander requires the PicturePlayer extension. Install PicturePlayer to enable this operation."
-
-msgid "This line is not editable!"
-msgstr "This line is not editable!"
-
-msgid "Time between slides in image viewer slideshow."
-msgstr "Time between slides in image viewer slideshow."
-
-msgid "Time for Slideshow"
-msgstr "Time for Slideshow"
-
+#: ../ui.py:992 ../ui.py:1054 ../ui.py:1814 ../ui.py:1849
 msgid "to dir"
-msgstr "to dir"
+msgstr "в каталог"
 
-msgid "To next found text"
-msgstr "To next found text"
-
-msgid "To previous found text"
-msgstr "To previous found text"
-
-msgid "Type the name for the new file"
-msgstr "Type the name for the new file"
-
-msgid "Type:"
-msgstr "Type:"
-
-msgid "Unknown"
-msgstr "Unknown"
-
-msgid "Unknown file type. Open as text?"
-msgstr "Unknown file type. Open as text?"
-
-msgid "Unknown group: %d"
-msgstr "Unknown group: %d"
-
-msgid "Unknown user: %d"
-msgstr "Unknown user: %d"
-
-msgid "unpack archives"
-msgstr "unpack archives"
-
-msgid "unpack gzip Files"
-msgstr "unpack gzip Files"
-
+#: ../addons/unrar.py:16
 msgid "unpack Rar Files"
-msgstr "unpack Rar Files"
+msgstr "распаковать Rar Файлы"
 
+#: ../addons/unarchiver.py:21
+msgid "unpack archives"
+msgstr "распаковать архивы"
+
+#: ../addons/gz.py:17
+msgid "unpack gzip Files"
+msgstr "распаковать gzip Файлы"
+
+#: ../addons/tar.py:12
 msgid "unpack tar/compressed tar Files"
-msgstr "unpack tar/compressed tar Files"
+msgstr "распаковать tar Файлы"
 
-msgid "Unpack to %s"
-msgstr "Unpack to %s"
-
-msgid "Unpack to current folder"
-msgstr "Unpack to current folder"
-
+#: ../addons/unzip.py:17
 msgid "unpack zip Files"
-msgstr "unpack zip Files"
+msgstr "распаковать zip Файлы"
 
-msgid "Unsupported archive type."
-msgstr "Unsupported archive type."
-
+#: ../ui.py:67
 msgid "v"
 msgstr "v"
 
-msgid "View or edit file (if size < 1MB)"
-msgstr "View or edit file (if size < 1MB)"
-
-msgid "View or edit this %s script"
-msgstr "View or edit this %s script"
-
-msgid "WARNING!"
-msgstr "WARNING!"
-
-msgid "What do you want to play?\n"
-msgstr "What do you want to play?\n"
-
+#: ../ui.py:102
 msgid "without"
-msgstr "without"
-
-msgid "Yes"
-msgstr "Yes"
-
-msgid "You can set the number of letters from the beginning of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-msgstr "You can set the number of letters from the beginning of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-
-msgid "You can set the number of letters from the end of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-msgstr "You can set the number of letters from the end of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-
-msgid "You can set what will group selection use - start of title, end of title or contains in title."
-msgstr "You can set what will group selection use - start of title, end of title or contains in title."
-
+msgstr "без"

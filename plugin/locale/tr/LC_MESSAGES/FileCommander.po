@@ -1,1050 +1,1705 @@
-# tr translations
-# Copyright (C) 2026 Lululla Team
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: tr <ekekaz@gmail.com>\n"
+"Project-Id-Version: FileCommander - E2OpenPlugins\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-31 13:56+0100\n"
+"PO-Revision-Date: 2020-08-18 22:54+0300\n"
+"Last-Translator: audi06_19 <info@dreamosat-forum.com>\n"
+"Language-Team: Turkish\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Poedit 2.2.1\n"
 
-msgid "- file exist! Overwrite"
-msgstr "- file exist! Overwrite"
+#: ../addons/key_actions.py:408
+#, python-format
+msgid ""
+"\n"
+"optional parameter:\n"
+"%s"
+msgstr ""
+"\n"
+"isteğe bağlı parametre:\n"
+"%s"
 
-msgid "- folder exist! Overwrite"
-msgstr "- folder exist! Overwrite"
+#: ../addons/key_actions.py:174
+#, python-format
+msgid " ('%s') finished successefully."
+msgstr " ('%s') başarıyla tamamlandı."
 
-msgid "?"
-msgstr "?"
+#: ../addons/key_actions.py:160
+#, python-format
+msgid " ('%s') finished with error messages."
+msgstr " ('%s') hata mesajlarıyla tamamlandı."
 
-msgid "(Selectmode)"
-msgstr "(Selectmode)"
+#: ../addons/key_actions.py:157
+#, python-format
+msgid " ('%s') finished with error number [%d]."
+msgstr " ('%s') [%d] hata numarasıyla tamamlandı."
 
-msgid "[D]%s%s[F]%s%s"
-msgstr "[D]%s%s[F]%s%s"
+#: ../ui.py:1812 ../ui.py:1847
+#, python-format
+msgid " - %d element exist! Overwrite"
+msgid_plural " - %d elements exist! Overwrite"
+msgstr[0] " - %d öğesi var! Üzerine Yaz"
+msgstr[1] " - %d öğesi var! Üzerine Yaz"
+msgstr[2] " - %d öğesi var! Üzerine Yaz"
 
-msgid "\noptional parameter:\n%s"
-msgstr "\noptional parameter:\n%s"
+#: ../ui.py:986 ../ui.py:1048
+msgid " - file exist! Overwrite"
+msgstr " - dosya var! Üzerine yaz"
 
+#: ../ui.py:990 ../ui.py:1052
+msgid " - folder exist! Overwrite"
+msgstr " - klasör var! Üzerine yaz"
+
+#: ../addons/key_actions.py:745
+msgid " or save the picture additionally to a file"
+msgstr " veya resmi ek olarak bir dosyaya kaydedin"
+
+#: ../ui.py:312
+#, python-format
 msgid "%d GB"
 msgstr "%d GB"
 
-msgid "%d kB"
-msgstr "%d kB"
-
+#: ../ui.py:310
+#, python-format
 msgid "%d MB"
 msgstr "%d MB"
 
+#: ../ui.py:308
+#, python-format
+msgid "%d kB"
+msgstr "%d kB"
+
+#: ../addons/key_actions.py:139
 msgid "%d.%m.%Y, %H:%M:%S"
 msgstr "%d.%m.%Y, %H:%M:%S"
 
+#: ../addons/key_actions.py:351
+#, python-format
 msgid "%s"
 msgstr "%s"
 
-msgid "%s - extraction errors."
-msgstr "%s - extraction errors."
-
+#: ../ui.py:2026
+#, python-format
 msgid "%s (%04o)"
 msgstr "%s (%04o)"
 
+#: ../addons/key_actions.py:334 ../addons/key_actions.py:352
+#: ../addons/key_actions.py:353 ../addons/key_actions.py:354
+#, python-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
+#: ../addons/unarchiver.py:189
+#, python-format
+msgid "%s - extraction errors."
+msgstr "%s - çıkarma hataları."
+
+#: ../addons/unrar.py:63
+#, python-format
 msgid "%s is password protected."
-msgstr "%s is password protected."
+msgstr "%s şifre korumalı."
 
+#: ../addons/unarchiver.py:200
+#, python-format
 msgid "%s successfully extracted."
-msgstr "%s successfully extracted."
+msgstr "%s başarıyla çıkarıldı."
 
+#: ../addons/key_actions.py:447 ../addons/key_actions.py:751
+#, python-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
+#: ../addons/key_actions.py:552
+#, python-format
+msgid "'%s' not installed and no known package"
+msgstr "'%s' kurulu değil ve bilinen paket yok"
+
+#: ../ui.py:200 ../ui.py:1408
+msgid "'Group selection' and 'Invert selection' in Multiselection mode can work with directories too."
+msgstr "Çoklu seçim modunda 'Grup seçimi' ve 'Seçimi ters çevir' dizinlerle de çalışabilir."
+
+#: ../ui.py:555
+#, python-format
+msgid "(%d job)"
+msgid_plural "(%d jobs)"
+msgstr[0] "(%d görev)"
+msgstr[1] "(%d görevler)"
+msgstr[2] "(%d görevler)"
+
+#: ../ui.py:1544
+msgid "(Selectmode)"
+msgstr "(Seçim modu)"
+
+#: ../ui.py:1272 ../ui.py:1873
 msgid "<Receiver>"
 msgstr "<Receiver>"
 
+#: ../addons/key_actions.py:99
+msgid "?"
+msgstr "?"
+
+#: ../ui.py:2030
 msgid "Accessed:"
-msgstr "Accessed:"
+msgstr "Erişildi:"
 
+#: ../ui.py:1513 ../ui.py:1515
 msgid "Activate left-hand file list as multi-select source"
-msgstr "Activate left-hand file list as multi-select source"
+msgstr "Sol taraftaki dosya listesini çoklu seçim kaynağı olarak etkinleştir"
 
+#: ../ui.py:503 ../ui.py:505
 msgid "Activate left-hand file list as source"
-msgstr "Activate left-hand file list as source"
+msgstr "Sol taraftaki dosya listesini kaynak olarak etkinleştir"
 
+#: ../ui.py:1512 ../ui.py:1514
 msgid "Activate right-hand file list as multi-select source"
-msgstr "Activate right-hand file list as multi-select source"
+msgstr "Sağdaki dosya listesini çoklu seçim kaynağı olarak etkinleştir"
 
+#: ../ui.py:502 ../ui.py:504
 msgid "Activate right-hand file list as source"
-msgstr "Activate right-hand file list as source"
+msgstr "Sağdaki dosya listesini kaynak olarak etkinleştir"
 
+#: ../ui.py:678
 msgid "Add current folder to bookmarks"
-msgstr "Add current folder to bookmarks"
+msgstr "Geçerli klasörü yer imlerine ekle"
 
+#: ../ui.py:186
 msgid "Add plugin to Extensions menu"
-msgstr "Add plugin to Extensions menu"
+msgstr "Uzantılar menüsüne eklenti ekle"
 
+#: ../ui.py:185
 msgid "Add plugin to main menu"
-msgstr "Add plugin to main menu"
+msgstr "Ana menüye eklenti ekle"
 
+#: ../ui.py:674
 msgid "Add selected folder to bookmarks"
-msgstr "Add selected folder to bookmarks"
+msgstr "Seçili klasörü yer imlerine ekle"
 
+#: ../ui.py:1619
+#, python-format
 msgid "Add to selection (%s)"
-msgstr "Add to selection (%s)"
+msgstr "Seçime ekle (%s)"
 
+#: ../ui.py:154 ../ui.py:155
 msgid "All"
-msgstr "All"
+msgstr "Tümü"
 
+#: ../ui.py:205 ../ui.py:1410
 msgid "All files in the directory with the same name as the selected movie will be copied or moved too."
-msgstr "All files in the directory with the same name as the selected movie will be copied or moved too."
+msgstr "Dizindeki seçilen filmle aynı ada sahip tüm dosyalar da kopyalanacak veya taşınacaktır."
 
+#: ../ui.py:205 ../ui.py:1410
 msgid "All movie extensions"
-msgstr "All movie extensions"
+msgstr "Tüm film uzantıları"
 
+#: ../addons/key_actions.py:277 ../addons/key_actions.py:298
+#: ../addons/key_actions.py:305 ../addons/key_actions.py:348
+#: ../addons/key_actions.py:353 ../addons/key_actions.py:354
 msgid "B"
 msgstr "B"
 
+#: ../addons/key_actions.py:83
 msgid "Block device"
-msgstr "Block device"
+msgstr "Cihazı engelle"
 
-msgid "Calculate file checksums"
-msgstr "Calculate file checksums"
-
-msgid "Calculates file checksums."
-msgstr "Calculates file checksums."
-
-msgid "Can not run %s: %s.\n%s may be in a plugin that is not installed."
-msgstr "Can not run %s: %s.\n%s may be in a plugin that is not installed."
-
-msgid "Cancel"
-msgstr "Cancel"
-
-msgid "Cancel execution?"
-msgstr "Cancel execution?"
-
-msgid "Cannot create target directory."
-msgstr "Cannot create target directory."
-
-msgid "Cannot open image. Open as text?"
-msgstr "Cannot open image. Open as text?"
-
-msgid "Cannot play file."
-msgstr "Cannot play file."
-
-msgid "Cannot read file: %s"
-msgstr "Cannot read file: %s"
-
-msgid "case insensitive"
-msgstr "case insensitive"
-
-msgid "case sensitive"
-msgstr "case sensitive"
-
-msgid "Case sensitive search"
-msgstr "Case sensitive search"
-
-msgid "Change buttons for list navigation"
-msgstr "Change buttons for list navigation"
-
-msgid "Change execute permissions (755/644)"
-msgstr "Change execute permissions (755/644)"
-
-msgid "Channel button always changes sides"
-msgstr "Channel button always changes sides"
-
-msgid "Character device"
-msgstr "Character device"
-
-msgid "Close"
-msgstr "Close"
-
-msgid "Compare case sensitive"
-msgstr "Compare case sensitive"
-
-msgid "contains in title"
-msgstr "contains in title"
-
-msgid "contains..."
-msgstr "contains..."
-
-msgid "Content size:"
-msgstr "Content size:"
-
-msgid "Copy"
-msgstr "Copy"
-
-msgid "copy file"
-msgstr "copy file"
-
-msgid "Copy file"
-msgstr "Copy file"
-
-msgid "Copy file/directory to target directory"
-msgstr "Copy file/directory to target directory"
-
-msgid "Copy files/directories to target directory"
-msgstr "Copy files/directories to target directory"
-
-msgid "copy folder"
-msgstr "copy folder"
-
-msgid "Copy folder"
-msgstr "Copy folder"
-
-msgid "Count directory content size"
-msgstr "Count directory content size"
-
-msgid "Counting directory content size while walking (on/off)"
-msgstr "Counting directory content size while walking (on/off)"
-
+#: ../ui.py:210
 msgid "CPU priority for script execution"
-msgstr "CPU priority for script execution"
+msgstr "Komut dosyası yürütme için CPU önceliği"
 
+#: ../ui.py:645
+msgid "Calculate file checksums"
+msgstr "Dosya sağlama toplamlarını hesapla"
+
+#: ../ui.py:212
+msgid "Calculates file checksums."
+msgstr "Dosya sağlama toplamlarını hesaplar."
+
+#: ../ui.py:208
+msgid "Calculates the size of directory contents for 'Info'."
+msgstr "Bilgi için dizin içeriğinin boyutunu hesaplar."
+
+#: ../addons/unarchiver.py:143 ../addons/unrar.py:52
+#, python-format
+msgid ""
+"Can not run %s: %s.\n"
+"%s may be in a plugin that is not installed."
+msgstr ""
+"Çalıştırılamıyor %s: %s.\n"
+"%s, kurulu olmayan bir eklentide olabilir."
+
+#: ../ui.py:2046
+#, python-format
+msgid "Can't read link contents: %s"
+msgstr "Bağlantı içeriği okunamıyor: %s"
+
+#: ../Console.py:28 ../addons/unarchiver.py:74 ../addons/unarchiver.py:245
+#: ../addons/key_actions.py:252 ../addons/key_actions.py:402
+#: ../addons/key_actions.py:621 ../addons/type_utils.py:369 ../ui.py:218
+#: ../ui.py:1381
+msgid "Cancel"
+msgstr "İptal"
+
+#: ../Console.py:131
+msgid "Cancel execution?"
+msgstr "Yürütme iptal edilsin mi?"
+
+#: ../addons/type_utils.py:365
+#, fuzzy
+msgid "Case sensitive search"
+msgstr "Büyük/küçük harfe duyarlı karşılaştır"
+
+#: ../ui.py:198
+msgid "Change buttons for list navigation"
+msgstr "Liste gezintisi için düğmeleri değiştir"
+
+#: ../ui.py:648
+msgid "Change execute permissions (755/644)"
+msgstr "Yürütme izinlerini değiştir (755/644)"
+
+#: ../ui.py:103
+msgid "Channel button always changes sides"
+msgstr "Kanal düğmesi her zaman taraf değiştirir"
+
+#: ../addons/key_actions.py:85
+msgid "Character device"
+msgstr "Karakter cihazı"
+
+#: ../Console.py:83 ../TaskList.py:52
+msgid "Close"
+msgstr "Kapat"
+
+#: ../ui.py:192
+#, fuzzy
+msgid "Compact directory labels"
+msgstr "Dizin oluştur"
+
+#: ../ui.py:1405
+msgid "Compare case sensitive"
+msgstr "Büyük/küçük harfe duyarlı karşılaştır"
+
+#: ../ui.py:2036
+msgid "Content size:"
+msgstr "İçerik boyutu:"
+
+#: ../ui.py:651
+#, python-format
+msgid "Convert subtitles from '%s' to UTF-8"
+msgstr "Altyazıları '%s'den UTF-8'e dönüştür"
+
+#: ../ui.py:487 ../ui.py:1505
+msgid "Copy"
+msgstr "Kopyala"
+
+#: ../ui.py:1848
+#, python-format
+msgid "Copy %d element"
+msgid_plural "Copy %d elements"
+msgstr[0] "%d öğesini kopyala"
+msgstr[1] "%d öğelerini kopyala"
+msgstr[2] "%d öğelerini kopyala"
+
+#: ../ui.py:987
+msgid "Copy file"
+msgstr "Dosyayı kopyala"
+
+#: ../ui.py:515 ../ui.py:635
+msgid "Copy file/directory to target directory"
+msgstr "Dosyayı/dizini hedef dizine kopyala"
+
+#: ../ui.py:1522
+msgid "Copy files/directories to target directory"
+msgstr "Dosyaları/dizinleri hedef dizine kopyala"
+
+#: ../ui.py:991
+msgid "Copy folder"
+msgstr "Klasörü kopyala"
+
+#: ../ui.py:208
+msgid "Count directory content size"
+msgstr "Dizin içerik boyutunu say"
+
+#: ../ui.py:507 ../ui.py:1526
+msgid "Counting directory content size while walking (on/off)"
+msgstr "Yürürken dizin içeriği boyutunu sayma (açık/kapalı)"
+
+#: ../ui.py:510 ../ui.py:637
 msgid "Create directory"
-msgstr "Create directory"
+msgstr "Dizin oluştur"
 
-msgid "create symlink ..."
-msgstr "create symlink ..."
+#: ../ui.py:1590
+msgid "Create directory in 'Target' panel"
+msgstr "'Hedef' panelinde dizin oluştur"
 
+#: ../ui.py:1180
 msgid "Create symlink to file"
-msgstr "Create symlink to file"
+msgstr "Dosyaya sembolik bağlantı oluştur"
 
+#: ../ui.py:654
 msgid "Create user-named symbolic link"
-msgstr "Create user-named symbolic link"
+msgstr "Kullanıcı adında sembolik bağlantı oluştur"
 
-msgid "d"
-msgstr "d"
-
+#: ../ui.py:115 ../ui.py:120
 msgid "Date"
-msgstr "Date"
+msgstr "Tarih"
 
+#: ../ui.py:116 ../ui.py:121
 msgid "Date reverse"
-msgstr "Date reverse"
+msgstr "Ters tarih"
 
+#: ../ui.py:210
 msgid "Default CPU priority (nice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
-msgstr "Default CPU priority (nice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
+msgstr "Yürütülen komut dosyaları için varsayılan CPU önceliği (güzel). Bu, komut dosyalarının sistemin geri kalanına müdahale etmemesi için yükü azaltabilir. (daha yüksek değerler = daha düşük öncelik)"
 
-msgid "Default directory sorting"
-msgstr "Default directory sorting"
-
-msgid "Default file sorting left"
-msgstr "Default file sorting left"
-
-msgid "Default file sorting right"
-msgstr "Default file sorting right"
-
-msgid "Default folder"
-msgstr "Default folder"
-
+#: ../ui.py:241
 msgid "Default Folder"
-msgstr "Default Folder"
+msgstr "Varsayılan Klasör"
 
+#: ../ui.py:211
 msgid "Default I/O priority (ionice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
-msgstr "Default I/O priority (ionice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
+msgstr "Yürütülen komut dosyaları için varsayılan I/O önceliği (ionice). Bu, komut dosyalarının sistemin geri kalanını etkilememesi için yükü azaltabilir. (daha yüksek değerler = daha düşük öncelik)"
 
+#: ../ui.py:203
+msgid "Default directory sorting"
+msgstr "Varsayılan dizin sıralaması"
+
+#: ../ui.py:201
+msgid "Default file sorting left"
+msgstr "Varsayılan dosya sıralama sola"
+
+#: ../ui.py:202
+msgid "Default file sorting right"
+msgstr "Varsayılan dosya sıralama hakkı"
+
+#: ../ui.py:204
+msgid "Default folder"
+msgstr "Varsayılan klasör"
+
+#: ../ui.py:203
 msgid "Default sorting method for directories in both panels (to apply the changes FileCommander must be restarted)."
-msgstr "Default sorting method for directories in both panels (to apply the changes FileCommander must be restarted)."
+msgstr "Her iki paneldeki dizinler için varsayılan sıralama yöntemi (değişiklikleri uygulamak için FileCommander yeniden başlatılmalıdır)."
 
+#: ../ui.py:201
 msgid "Default sorting method for files in left panel."
-msgstr "Default sorting method for files in left panel."
+msgstr "Sol paneldeki dosyalar için varsayılan sıralama yöntemi."
 
+#: ../ui.py:202
 msgid "Default sorting method for files in right panel."
-msgstr "Default sorting method for files in right panel."
+msgstr "Sağ paneldeki dosyalar için varsayılan sıralama yöntemi."
 
+#: ../addons/type_utils.py:128 ../ui.py:485 ../ui.py:1503
 msgid "Delete"
-msgstr "Delete"
+msgstr "Sil"
 
+#: ../ui.py:1778
+#, python-format
+msgid "Delete %d element"
+msgid_plural "Delete %d elements"
+msgstr[0] "%d öğesini Sil"
+msgstr[1] "%d öğeleri Sil"
+msgstr[2] "%d öğeleri Sil"
+
+#: ../addons/type_utils.py:117
 msgid "Delete current line"
-msgstr "Delete current line"
+msgstr "Mevcut satırı sil"
 
+#: ../ui.py:1018
 msgid "Delete file"
-msgstr "Delete file"
+msgstr "Dosyayı sil"
 
+#: ../ui.py:513 ../ui.py:638
 msgid "Delete file or directory (and all its contents)"
-msgstr "Delete file or directory (and all its contents)"
+msgstr "Dosyayı veya dizini (ve tüm içeriğini) sil"
 
+#: ../ui.py:1020
 msgid "Delete folder"
-msgstr "Delete folder"
+msgstr "Klasörü sil"
 
+#: ../ui.py:1520
 msgid "Delete the selected files or directories"
-msgstr "Delete the selected files or directories"
+msgstr "Seçili dosyaları veya dizinleri sil"
 
+#: ../ui.py:1589
 msgid "Deselect All"
-msgstr "Deselect All"
+msgstr "Tüm Seçimleri Kaldır"
 
+#: ../ui.py:1528
 msgid "Deselect group"
-msgstr "Deselect group"
+msgstr "Grubun seçimini kaldır"
 
+#: ../ui.py:1587
 msgid "Deselect group..."
-msgstr "Deselect group..."
+msgstr "Grup seçimini kaldır ..."
 
+#: ../ui.py:200 ../ui.py:1408
 msgid "Directories to group selections"
-msgstr "Directories to group selections"
+msgstr "Seçimleri gruplamak için dizinler"
 
+#: ../addons/key_actions.py:84
 msgid "Directory"
-msgstr "Directory"
+msgstr "Dizin"
 
-msgid "Directory cannot be created here on\n<List of Storage Devices> or <Receiver>.\nMove selector one line below or change directory."
-msgstr "Directory cannot be created here on\n<List of Storage Devices> or <Receiver>.\nMove selector one line below or change directory."
+#: ../ui.py:1231 ../ui.py:1744
+msgid ""
+"Directory cannot be created here on\n"
+"<List of Storage Devices> or <Receiver>.\n"
+"Move selector one line below or change directory."
+msgstr ""
+"Burada dizin oluşturulamaz\n"
+"<Depolama Aygıtlarının Listesi> veya <Alıcı>.\n"
+"Seçiciyi bir satır aşağı taşıyın veya dizini değiştirin."
 
+#: ../ui.py:191 ../ui.py:1407
 msgid "Display filenames in header. It is useful for filenames that are too long."
-msgstr "Display filenames in header. It is useful for filenames that are too long."
+msgstr ""
 
+#: ../addons/key_actions.py:253
 msgid "Do you want change rights?\n"
-msgstr "Do you want change rights?\n"
+msgstr "Hakları değiştirmek istiyor musunuz?\n"
 
+#: ../addons/key_actions.py:409
 msgid "Do you want to view or run the script?\n"
-msgstr "Do you want to view or run the script?\n"
+msgstr "Komut dosyasını görüntülemek mi yoksa çalıştırmak mı istiyorsunuz?\n"
 
+#: ../addons/type_utils.py:127
 msgid "Edit"
-msgstr "Edit"
+msgstr "Düzenle"
 
+#: ../addons/type_utils.py:113 ../addons/type_utils.py:114
 msgid "Edit current line"
-msgstr "Edit current line"
+msgstr "Mevcut satırı düzenle"
 
-msgid "Edit line"
-msgstr "Edit line"
+#: ../addons/type_utils.py:243
+msgid "Edit line "
+msgstr "Satırı düzenle "
 
+#: ../ui.py:653
 msgid "Edit new file"
-msgstr "Edit new file"
+msgstr "Yeni dosyayı düzenle"
 
+#: ../ui.py:197
 msgid "Edit position is the line end"
-msgstr "Edit position is the line end"
+msgstr "Pozisyonu düzenle satır sonu"
 
-msgid "end title"
-msgstr "end title"
-
-msgid "ends with..."
-msgstr "ends with..."
-
+#: ../ui.py:518 ../ui.py:519 ../ui.py:640
 msgid "Enter multi-file selection mode"
-msgstr "Enter multi-file selection mode"
+msgstr "Çoklu dosya seçim moduna gir"
 
+#: ../ui.py:852
 msgid "Error"
-msgstr "Error"
+msgstr "Hata"
 
-msgid "Error creating directory %s:\n%s"
-msgstr "Error creating directory %s:\n%s"
+#: ../ui.py:1243 ../ui.py:1756
+#, python-format
+msgid ""
+"Error creating directory %s:\n"
+"%s"
+msgstr ""
+"%s dizini oluşturulurken hata oluştu:\n"
+"%s"
 
-msgid "Error creating file %s:\n%s"
-msgstr "Error creating file %s:\n%s"
+#: ../ui.py:1221
+#, python-format
+msgid ""
+"Error creating file %s:\n"
+"%s"
+msgstr ""
+"%s dosyası oluşturulurken hata oluştu:\n"
+"%s"
 
-msgid "Error linking %s to %s:\n%s"
-msgstr "Error linking %s to %s:\n%s"
+#: ../ui.py:1161
+#, python-format
+msgid ""
+"Error linking %s to %s:\n"
+"%s"
+msgstr ""
+"%s ile %s arasında bağlantı kurulurken hata:\n"
+"%s"
 
-msgid "Error renaming %s to %s:\n%s"
-msgstr "Error renaming %s to %s:\n%s"
+#: ../ui.py:1119
+#, python-format
+msgid ""
+"Error renaming %s to %s:\n"
+"%s"
+msgstr ""
+"%s, %s olarak yeniden adlandırılırken hata oluştu:\n"
+"%s"
 
-msgid "Error saving: %s"
-msgstr "Error saving: %s"
-
+#: ../addons/type_utils.py:246
 msgid "Error..."
-msgstr "Error..."
+msgstr "Hata ..."
 
+#: ../Console.py:89 ../Console.py:90
 msgid "Execution finished!!"
-msgstr "Execution finished!!"
+msgstr "Yürütme tamamlandı !!"
 
-msgid "Execution progress\n\n"
-msgstr "Execution progress\n\n"
+#: ../Console.py:68 ../Console.py:69
+msgid "Execution progress:"
+msgstr "Yürütme ilerlemesi:"
 
+#: ../addons/type_utils.py:126
 msgid "Exit"
-msgstr "Exit"
+msgstr "Çıkış"
 
+#: ../addons/type_utils.py:115 ../addons/type_utils.py:116
 msgid "Exit editor and write changes (if any)"
-msgstr "Exit editor and write changes (if any)"
+msgstr "Düzenleyiciden çık ve değişiklikleri yaz (varsa)"
 
+#: ../addons/type_utils.py:57
 msgid "Exit movie player?"
-msgstr "Exit movie player?"
+msgstr ""
 
+#: ../addons/type_utils.py:420
 msgid "Exit picture viewer"
-msgstr "Exit picture viewer"
+msgstr "Resim görüntüleyiciden çık"
 
-msgid "Extract archive to %s?"
-msgstr "Extract archive to %s?"
-
-msgid "Extracting..."
-msgstr "Extracting..."
-
+#: ../addons/key_actions.py:86
 msgid "FIFO"
 msgstr "FIFO"
 
-msgid "File cannot be created on\n<List of Storage Devices> or <Receiver>.\nChange directory, please."
-msgstr "File cannot be created on\n<List of Storage Devices> or <Receiver>.\nChange directory, please."
-
-msgid "File checksums/hashes"
-msgstr "File checksums/hashes"
-
+#: ../plugin.py:14 ../addons/type_utils.py:177
 msgid "File Commander"
-msgstr "File Commander"
+msgstr "Dosya Komutanı"
 
+#: ../addons/type_utils.py:104
 msgid "File Commander - Addon File-Viewer"
-msgstr "File Commander - Addon File-Viewer"
+msgstr "Dosya Komutanı - Eklenti Dosya Görüntüleyicisi"
 
+#: ../addons/type_utils.py:382
+#, fuzzy
 msgid "File Commander - Addon File-Viewer Settings"
-msgstr "File Commander - Addon File-Viewer Settings"
+msgstr "Dosya Komutanı - Eklenti Dosya Görüntüleyicisi"
 
+#: ../addons/type_utils.py:42
 msgid "File Commander - Addon Mediaplayer"
 msgstr "File Commander - Addon Mediaplayer"
 
+#: ../addons/key_actions.py:68
 msgid "File Commander - Addon Movieplayer"
-msgstr "File Commander - Addon Movieplayer"
+msgstr "Dosya Komutanı - Eklenti Movieplayer"
 
+#: ../ui.py:880
+msgid "File Commander - all Task's completed!"
+msgstr "Dosya Komutanı - tüm Görevler tamamlandı!"
+
+#: ../addons/unarchiver.py:20
 msgid "File Commander - generalised archive handler"
-msgstr "File Commander - generalised archive handler"
+msgstr "Dosya Komutanı - genelleştirilmiş arşiv işleyicisi"
 
+#: ../addons/gz.py:16
 msgid "File Commander - gzip Addon"
-msgstr "File Commander - gzip Addon"
+msgstr "Dosya Komutanı - gzip Eklentisi"
 
+#: ../addons/ipk.py:24
 msgid "File Commander - ipk Addon"
-msgstr "File Commander - ipk Addon"
+msgstr "Dosya Komutanı - ipk Eklentisi"
 
+#: ../addons/tar.py:11
 msgid "File Commander - tar Addon"
-msgstr "File Commander - tar Addon"
+msgstr "Dosya Komutanı - tar Eklentisi"
 
+#: ../addons/unrar.py:15
 msgid "File Commander - unrar Addon"
-msgstr "File Commander - unrar Addon"
+msgstr "Dosya Komutanı - Eklentiyi unrar"
 
+#: ../addons/unzip.py:16
 msgid "File Commander - unzip Addon"
-msgstr "File Commander - unzip Addon"
+msgstr "Dosya Komutanı - Eklentiyi açın"
 
+#: ../ui.py:1206
+msgid ""
+"File cannot be created on\n"
+"<List of Storage Devices> or <Receiver>.\n"
+"Change directory, please."
+msgstr ""
+"Dosya oluşturulamaz\n"
+"<Depolama Aygıtlarının Listesi> veya <Alıcı>.\n"
+"Dizini değiştirin lütfen."
+
+#: ../ui.py:212
+msgid "File checksums/hashes"
+msgstr "Dosya sağlama toplamları/hash değerleri"
+
+#: ../addons/key_actions.py:697 ../addons/key_actions.py:798
+#, python-format
 msgid "File not found: %s"
-msgstr "File not found: %s"
+msgstr "Dosya bulunamadı: %s"
 
-msgid "File too large to open as text (max 1MB)."
-msgstr "File too large to open as text (max 1MB)."
-
-msgid "File too large to open as text."
-msgstr "File too large to open as text."
-
+#: ../FileTransfer.py:96
 msgid "File transfer was cancelled by user"
-msgstr "File transfer was cancelled by user"
+msgstr "Dosya aktarımı kullanıcı tarafından iptal edildi"
 
+#: ../Console.py:181
+#, python-format
+msgid "File write error: '%s'"
+msgstr "Dosya yazma hatası: '%s'"
+
+#: ../ui.py:517 ../ui.py:639 ../ui.py:1524 ../ui.py:1977
 msgid "File/Directory Status Information"
-msgstr "File/Directory Status Information"
+msgstr "Dosya/Dizin Durum Bilgileri"
 
+#: ../ui.py:191 ../ui.py:1407
 msgid "Filenames in header"
-msgstr "Filenames in header"
+msgstr ""
 
+#: ../ui.py:206
+msgid "Filter extension for 'My Extension' setting of 'Filter extension'. Use the extension name without a '.'."
+msgstr "Uzantıları filtrele ayarının 'Uzantım' ayarını filtrele. Uzantı adını '.' olmadan kullanın."
+
+#: ../ui.py:207
 msgid "Filter extension, (*) appears in title"
-msgstr "Filter extension, (*) appears in title"
+msgstr "Uzantıyı filtrele, (*) başlıkta görünüyor"
 
+#: ../ui.py:207
 msgid "Filter visible file classes by extension."
-msgstr "Filter visible file classes by extension."
+msgstr "Görünür dosya sınıflarını uzantıya göre filtrele."
 
-msgid "for DATA LOSS OR DAMAGE !!!"
-msgstr "for DATA LOSS OR DAMAGE !!!"
-
-msgid "from dir"
-msgstr "from dir"
-
+#: ../addons/key_actions.py:277
 msgid "GB"
 msgstr "GB"
 
+#: ../ui.py:660
 msgid "Go to bookmarked folder"
-msgstr "Go to bookmarked folder"
+msgstr "Yer işaretli klasöre git"
 
+#: ../ui.py:656
 msgid "Go to default directory"
-msgstr "Go to default directory"
+msgstr "Varsayılan dizine git"
 
+#: ../addons/type_utils.py:120
 msgid "Go to end of file"
-msgstr "Go to end of file"
+msgstr "Dosyanın sonuna git"
 
+#: ../ui.py:655
 msgid "Go to parent directory"
-msgstr "Go to parent directory"
+msgstr "Ana dizine git"
 
+#: ../addons/type_utils.py:119
 msgid "Go to start of file"
-msgstr "Go to start of file"
+msgstr "Dosyanın başına git"
 
+#: ../ui.py:2025
 msgid "Group:"
-msgstr "Group:"
+msgstr "Grup:"
 
-msgid "has been CHANGED! Do you want to save it?"
-msgstr "has been CHANGED! Do you want to save it?"
-
-msgid "Hide/Show"
-msgstr "Hide/Show"
-
+#: ../ui.py:211
 msgid "I/O priority for script execution"
-msgstr "I/O priority for script execution"
+msgstr "Komut dosyası yürütme için I/O önceliği"
 
+#: ../ui.py:197
 msgid "If editing a file, you can set the cursor start position at end or begin of the line."
-msgstr "If editing a file, you can set the cursor start position at end or begin of the line."
+msgstr "Bir dosyayı düzenliyorsanız, imleç başlangıç ​​konumunu satırın sonunda veya başlangıcında ayarlayabilirsiniz."
 
+#: ../ui.py:199 ../ui.py:1409
 msgid "In multi-selection mode moves cursor to next item after marking."
-msgstr "In multi-selection mode moves cursor to next item after marking."
+msgstr "Çoklu seçim modunda işaretlemeden sonra imleci sonraki öğeye taşır."
 
+#: ../ui.py:2033
 msgid "Inode:"
-msgstr "Inode:"
+msgstr "Düğüm:"
 
+#: ../addons/type_utils.py:129
 msgid "Insert"
-msgstr "Insert"
+msgstr "Ekle"
 
+#: ../addons/type_utils.py:118
 msgid "Insert line before current line"
-msgstr "Insert line before current line"
+msgstr "Geçerli satırdan önce satır ekle"
 
+#: ../addons/ipk.py:37
 msgid "Install"
-msgstr "Install"
+msgstr "Yükle"
 
-msgid "install/unpack ipk Files"
-msgstr "install/unpack ipk Files"
+#: ../addons/key_actions.py:550
+#, python-format
+msgid "Install '%s' and enable this operation"
+msgstr "'%s' kurun ve bu işlemi etkinleştirin"
 
+#: ../addons/ipk.py:59
 msgid "Installing Plugin ..."
-msgstr "Installing Plugin ..."
+msgstr "Eklenti Yükleniyor ..."
 
-msgid "Invert selection"
-msgstr "Invert selection"
-
+#: ../ui.py:1591
 msgid "Invert Selection"
-msgstr "Invert Selection"
+msgstr "Seçimi Ters Çevir"
 
+#: ../ui.py:1506 ../ui.py:1523
+msgid "Invert selection"
+msgstr "Seçimi ters çevir"
+
+#: ../addons/key_actions.py:606
 msgid "It is not possible to calculate hashes on <List of Storage Devices>"
-msgstr "It is not possible to calculate hashes on <List of Storage Devices>"
+msgstr "<Depolama Aygıtları Listesi>'nde karmaları hesaplamak mümkün değil"
 
+#: ../addons/key_actions.py:247
 msgid "It is not possible to change the file mode of <List of Storage Devices>"
-msgstr "It is not possible to change the file mode of <List of Storage Devices>"
+msgstr "<Depolama Aygıtları Listesi> dosya modunu değiştirmek mümkün değil"
 
+#: ../ui.py:1995
 msgid "It is not possible to get the file status of <List of Storage Devices>"
-msgstr "It is not possible to get the file status of <List of Storage Devices>"
+msgstr "<Depolama Aygıtları Listesi>'nin dosya durumunu almak mümkün değil"
 
+#: ../addons/key_actions.py:501
+#, python-format
+msgid "It is not possible to run '%s' on <List of Storage Devices>"
+msgstr "<Depolama Aygıtları Listesi> üzerinde '%s' çalıştırmak mümkün değil"
+
+#: ../ui.py:1083
+msgid "It's not possible to rename the filesystem root."
+msgstr "Dosya sistemi kökünü yeniden adlandırmak mümkün değil."
+
+#: ../addons/key_actions.py:277
 msgid "KB"
 msgstr "KB"
 
+#: ../ui.py:500
 msgid "Leave File Commander"
-msgstr "Leave File Commander"
+msgstr "Dosya Komutanı'ndan Ayrıl"
 
+#: ../ui.py:1511 ../ui.py:1531 ../ui.py:1532
 msgid "Leave multi-select mode"
-msgstr "Leave multi-select mode"
+msgstr "Çoklu seçim modundan çık"
 
+#: ../ui.py:2042
 msgid "Link target:"
-msgstr "Link target:"
+msgstr "Bağlantı hedefi:"
 
+#: ../ui.py:2032
 msgid "Links:"
-msgstr "Links:"
+msgstr "Bağlantılar:"
 
+#: ../FileList.py:460 ../FileList.py:464
 msgid "List of Storage Devices"
-msgstr "List of Storage Devices"
+msgstr "Depolama Aygıtlarının Listesi"
 
+#: ../FileList.py:191
+#, fuzzy
+msgid "List of storage devices"
+msgstr "Depolama Aygıtlarının Listesi"
+
+#: ../Console.py:178
 msgid "Load"
-msgstr "Load"
+msgstr "Yükle"
 
-msgid "Make FileCommander accessible from the Extensions menu."
-msgstr "Make FileCommander accessible from the Extensions menu."
-
-msgid "Make FileCommander accessible from the main menu."
-msgstr "Make FileCommander accessible from the main menu."
-
-msgid "manage local Files"
-msgstr "manage local Files"
-
+#: ../addons/key_actions.py:277
 msgid "MB"
 msgstr "MB"
 
-msgid "MENU"
-msgstr "MENU"
+#: ../ui.py:186
+msgid "Make FileCommander accessible from the Extensions menu."
+msgstr "FileCommander'ı Uzantılar menüsünden erişilebilir hale getirin."
 
+#: ../ui.py:185
+msgid "Make FileCommander accessible from the main menu."
+msgstr "FileCommander'ı ana menüden erişilebilir yapın."
+
+#: ../addons/type_utils.py:121
 msgid "Menu..."
-msgstr "Menu..."
+msgstr ""
 
+#: ../ui.py:2031
 msgid "Metadata changed:"
-msgstr "Metadata changed:"
+msgstr "Meta veri değişti:"
 
+#: ../addons/key_actions.py:300
+#, python-format
 msgid "Mode %s (%04o)"
-msgstr "Mode %s (%04o)"
+msgstr "Mod %s (%04o)"
 
+#: ../ui.py:2029
 msgid "Modified:"
-msgstr "Modified:"
+msgstr "Değiştirildi:"
 
+#: ../ui.py:486 ../ui.py:1504
 msgid "Move"
-msgstr "Move"
+msgstr "Taşı"
 
+#: ../ui.py:1813
+#, python-format
+msgid "Move %d element"
+msgid_plural "Move %d elements"
+msgstr[0] "%d öğesini Taşı"
+msgstr[1] "%d öğeleri Taşı"
+msgstr[2] "%d öğeleri Taşı"
+
+#: ../ui.py:521 ../ui.py:1517
 msgid "Move down list"
-msgstr "Move down list"
+msgstr "Listeyi aşağı taşı"
 
-msgid "move file"
-msgstr "move file"
-
+#: ../ui.py:1049
 msgid "Move file"
-msgstr "Move file"
+msgstr "Dosyayı taşı"
 
+#: ../ui.py:514 ../ui.py:636
 msgid "Move file/directory to target directory"
-msgstr "Move file/directory to target directory"
+msgstr "Dosya/dizini hedef dizine taşı"
 
+#: ../ui.py:1521
 msgid "Move files/directories to target directory"
-msgstr "Move files/directories to target directory"
+msgstr "Dosyaları/dizinleri hedef dizine taşı"
 
-msgid "move folder"
-msgstr "move folder"
-
+#: ../ui.py:1053
 msgid "Move folder"
-msgstr "Move folder"
+msgstr "Klasörü taşı"
 
+#: ../ui.py:199 ../ui.py:1409
 msgid "Move selector to next item"
-msgstr "Move selector to next item"
+msgstr "Seçiciyi sonraki öğeye taşı"
 
+#: ../ui.py:1529
 msgid "Move selector to next item (on/off)"
-msgstr "Move selector to next item (on/off)"
+msgstr "Seçiciyi sonraki öğeye taşı (açık/kapalı)"
 
+#: ../ui.py:520 ../ui.py:1516
 msgid "Move up list"
-msgstr "Move up list"
+msgstr "Listeyi yukarı taşı"
 
+#: ../ui.py:102
 msgid "Movie"
-msgstr "Movie"
+msgstr "Film"
 
+#: ../ui.py:1426
 msgid "MultiSelection Settings"
-msgstr "MultiSelection Settings"
+msgstr "Çoklu Seçim Ayarları"
 
+#: ../ui.py:102
 msgid "Music"
-msgstr "Music"
+msgstr "Müzik"
 
-msgid "My extension"
-msgstr "My extension"
-
+#: ../ui.py:102
 msgid "My Extension"
-msgstr "My Extension"
+msgstr "Uzantım"
 
-msgid "n"
-msgstr "n"
+#: ../ui.py:206
+msgid "My extension"
+msgstr "Benim uzantım"
 
+#: ../ui.py:113 ../ui.py:118
 msgid "Name"
-msgstr "Name"
+msgstr "Ad"
 
+#: ../ui.py:114 ../ui.py:119
 msgid "Name reverse"
-msgstr "Name reverse"
+msgstr "Ters ad"
 
+#: ../ui.py:1233 ../ui.py:1746
 msgid "New folder"
-msgstr "New folder"
+msgstr "Yeni klasör"
 
-msgid "New symlink"
-msgstr "New symlink"
-
-msgid "new.txt"
-msgstr "new.txt"
-
+#: ../addons/key_actions.py:739 ../ui.py:103 ../ui.py:154 ../ui.py:155
 msgid "No"
-msgstr "No"
+msgstr "Hayır"
 
+#: ../addons/unarchiver.py:152
 msgid "No files found."
-msgstr "No files found."
+msgstr "Dosya bulunamadı."
 
+#: ../addons/key_actions.py:597
 msgid "No hash calculations configured"
-msgstr "No hash calculations configured"
+msgstr "Hiçbir hash hesaplaması yapılandırılmadı"
 
+#: ../addons/key_actions.py:763
+#, python-format
+msgid "No viewer installed for this file type: %s"
+msgstr "Bu dosya türü için hiçbir görüntüleyici yüklü değil: %s"
+
+#: ../addons/key_actions.py:601
+#, python-format
 msgid "None of the hash programs for the hashes %s are available"
-msgstr "None of the hash programs for the hashes %s are available"
+msgstr "%s karmaları için karma programlardan hiçbiri mevcut değil"
 
+#: ../addons/key_actions.py:255
 msgid "Not allowed with folders"
-msgstr "Not allowed with folders"
+msgstr "Klasörlerle izin verilmez"
 
-msgid "nothing connected"
-msgstr "nothing connected"
+#: ../ui.py:199 ../ui.py:1409
+msgid "Note - for switching this option in multi-selection mode you can use key '6' too."
+msgstr ""
 
+#: ../ui.py:208
+msgid "Note - independently of setting this item, there in list you can turn on/turn off counting and displaying directory content size with key '1'."
+msgstr ""
+
+#: ../ui.py:195
 msgid "Number of lines in script messages"
-msgstr "Number of lines in script messages"
+msgstr "Komut dosyası mesajlarındaki satır sayısı"
 
+#: ../addons/unarchiver.py:75 ../addons/unarchiver.py:246
+#: ../addons/type_utils.py:370 ../ui.py:219 ../ui.py:1382
 msgid "OK"
-msgstr "OK"
+msgstr "TAMAM"
 
+#: ../ui.py:2034
 msgid "On device:"
-msgstr "On device:"
+msgstr "Cihazda:"
 
-msgid "Open"
-msgstr "Open"
-
+#: ../ui.py:1509
 msgid "Open actions menu"
-msgstr "Open actions menu"
+msgstr "İşlemler menüsünü aç"
 
+#: ../ui.py:501
 msgid "Open settings/actions menu"
-msgstr "Open settings/actions menu"
+msgstr "Ayarlar/işlemler menüsünü aç"
 
+#: ../plugin.py:41
 msgid "Open with File Commander"
-msgstr "Open with File Commander"
+msgstr "File Commander ile Aç"
 
-msgid "or save the picture additionally to a file"
-msgstr "or save the picture additionally to a file"
-
+#: ../ui.py:214
 msgid "Original subtitles codepage"
-msgstr "Original subtitles codepage"
+msgstr "Orijinal altyazı kod sayfası"
 
+#: ../ui.py:214
 msgid "Original subtitles codepage for conversion to UTF-8."
-msgstr "Original subtitles codepage for conversion to UTF-8."
+msgstr "UTF-8'e dönüştürmek için orijinal altyazı kod sayfası."
 
+#: ../addons/type_utils.py:243
 msgid "Original:"
-msgstr "Original:"
+msgstr "Orijinal:"
 
+#: ../ui.py:2024
 msgid "Owner:"
-msgstr "Owner:"
+msgstr "Sahip:"
 
+#: ../ui.py:523 ../ui.py:1519
 msgid "Page down list"
-msgstr "Page down list"
+msgstr "Sayfa aşağı liste"
 
+#: ../ui.py:522 ../ui.py:1518
 msgid "Page up list"
-msgstr "Page up list"
+msgstr "Sayfa yukarı listesi"
 
+#: ../FileList.py:464
 msgid "Parent Directory"
-msgstr "Parent Directory"
+msgstr "Ana Dizin"
 
+#: ../FileList.py:195
+#, fuzzy
+msgid "Parent directory"
+msgstr "Ana Dizin"
+
+#: ../Console.py:155
+msgid "Path to save not exist: '/tmp/'"
+msgstr "Kaydetme yolu mevcut değil: '/ tmp /'"
+
+#: ../ui.py:2026
 msgid "Permissions:"
-msgstr "Permissions:"
+msgstr "İzinler:"
 
+#: ../ui.py:102
 msgid "Pictures"
-msgstr "Pictures"
+msgstr "Resimler"
 
-msgid "play Files"
-msgstr "play Files"
-
+#: ../addons/key_actions.py:621
 msgid "Play folder"
-msgstr "Play folder"
+msgstr "Klasörü oynat"
 
+#: ../addons/key_actions.py:621
 msgid "Play title"
-msgstr "Play title"
+msgstr "Başlığı çal"
 
-msgid "play/show Files"
-msgstr "play/show Files"
-
+#: ../ui.py:499
 msgid "Play/view/edit/install/extract/run file or enter directory"
-msgstr "Play/view/edit/install/extract/run file or enter directory"
+msgstr "Dosyayı oynat/görüntüle/düzenle/yükle/ayıkla/çalıştır veya dizine gir"
 
-msgid "Please enter file/folder name"
-msgstr "Please enter file/folder name"
-
+#: ../ui.py:1233 ../ui.py:1746
 msgid "Please enter name of the new directory"
-msgstr "Please enter name of the new directory"
+msgstr "Lütfen yeni dizinin adını girin"
 
+#: ../ui.py:1142
 msgid "Please enter name of the new symlink"
-msgstr "Please enter name of the new symlink"
+msgstr "Lütfen yeni sembolik bağın adını girin"
 
+#: ../addons/unrar.py:63
 msgid "Please enter password"
-msgstr "Please enter password"
+msgstr "Lütfen parolayı girin"
 
+#: ../ui.py:1087
 msgid "Please enter the new directory name"
-msgstr "Please enter the new directory name"
+msgstr "Lütfen yeni dizin adını girin"
 
+#: ../ui.py:1085
 msgid "Please enter the new file name"
-msgstr "Please enter the new file name"
+msgstr "Lütfen yeni dosya adını girin"
 
+#: ../addons/type_utils.py:430
 msgid "Please wait, Loading image."
-msgstr "Please wait, Loading image."
+msgstr "Lütfen bekleyin, Resim yükleniyor."
 
-msgid "Press OK or Exit to abort!"
-msgstr "Press OK or Exit to abort!"
+#: ../ui.py:1402
+msgid "Pre-fill first 'n' filename chars to virtual keyboard"
+msgstr "Önce 'n' dosya adı karakterlerini sanal klavyeye önceden doldurun"
 
-msgid "python"
-msgstr "python"
+#: ../ui.py:1404
+msgid "Pre-fill last 'n' filename chars to virtual keyboard"
+msgstr "Son 'n' dosya adı karakterlerini sanal klavyeye önceden doldurun"
 
+#: ../ui.py:204
+msgid "Press 'OK' and select from list or bookmarks directory for 'Go to default directory'. Eventually you can manage plugin's bookmarks here too."
+msgstr "'Tamam'a basın ve' Varsayılan dizine git 'için listeden veya yer imleri dizininden seçim yapın. Sonunda eklentinin yer imlerini burada da yönetebilirsiniz."
+
+#: ../addons/key_actions.py:571
+#, python-format
+msgid ""
+"Program '%s' is installed.\n"
+"The package containing this program isn't known, so it can't be uninstalled."
+msgstr ""
+"'%s' programı yüklendi.\n"
+"Bu programı içeren paket bilinmiyor, bu yüzden kaldırılamaz."
+
+#: ../addons/key_actions.py:568
+#, python-format
+msgid ""
+"Program '%s' needs to be installed to run the '%s' action.\n"
+"Uninstall the '%s' package to uninstall the program?"
+msgstr ""
+"%s eylemini çalıştırmak için '%s' programının yüklenmesi gerekiyor.\n"
+"Programı kaldırmak için '%s' paketi kaldırılsın mı?"
+
+#: ../addons/key_actions.py:493
+#, python-format
+msgid ""
+"Program '%s' needs to be installed to run this action.\n"
+"Install the '%s' package to install the program?"
+msgstr ""
+"Bu eylemi çalıştırmak için '%s' programının yüklenmesi gerekiyor.\n"
+"Programı yüklemek için '%s' paketi kurulsun mu?"
+
+#: ../addons/key_actions.py:495
+#, python-format
+msgid ""
+"Program '%s' not installed.\n"
+"The package containing this program isn't known."
+msgstr ""
+"'%s' programı kurulu değil.\n"
+"Bu programı içeren paket bilinmiyor."
+
+#: ../ui.py:102
 msgid "Records"
-msgstr "Records"
+msgstr "Kayıtlar"
 
+#: ../ui.py:506 ../ui.py:641 ../ui.py:1525
 msgid "Refresh screen"
-msgstr "Refresh screen"
+msgstr "Ekranı yenile"
 
+#: ../addons/key_actions.py:82
 msgid "Regular file"
-msgstr "Regular file"
+msgstr "Normal dosya"
 
+#: ../ui.py:678
 msgid "Remove current folder from bookmarks"
-msgstr "Remove current folder from bookmarks"
+msgstr "Geçerli klasörü yer imlerinden kaldır"
 
+#: ../ui.py:1621
+#, python-format
 msgid "Remove from selection (%s)"
-msgstr "Remove from selection (%s)"
+msgstr "Seçimden kaldır (%s)"
 
+#: ../ui.py:674
 msgid "Remove selected folder from bookmarks"
-msgstr "Remove selected folder from bookmarks"
+msgstr "Seçili klasörü yer imlerinden kaldır"
 
+#: ../ui.py:488
 msgid "Rename"
-msgstr "Rename"
+msgstr "Yeniden Adlandır"
 
-msgid "Rename file"
-msgstr "Rename file"
-
+#: ../ui.py:508 ../ui.py:516 ../ui.py:630
 msgid "Rename file/directory"
-msgstr "Rename file/directory"
+msgstr "Dosyayı/dizini yeniden adlandır"
 
-msgid "Restart"
-msgstr "Restart"
-
+#: ../ui.py:493 ../ui.py:495
 msgid "Reverse left file sorting"
-msgstr "Reverse left file sorting"
+msgstr "Sol dosya sıralamayı tersine çevir"
 
+#: ../ui.py:492 ../ui.py:496
 msgid "Reverse right file sorting"
-msgstr "Reverse right file sorting"
+msgstr "Sağa dosya sıralamayı tersine çevir"
 
+#: ../addons/key_actions.py:547
+#, python-format
+msgid "Run '%s' command"
+msgstr "'%s' komutunu çalıştır"
+
+#: ../addons/key_actions.py:157 ../addons/key_actions.py:160
+#: ../addons/key_actions.py:174 ../addons/key_actions.py:402
+#: ../addons/key_actions.py:461 ../TaskList.py:76 ../ui.py:563 ../ui.py:876
 msgid "Run script"
-msgstr "Run script"
+msgstr "Komut dosyasını çalıştır"
 
+#: ../addons/key_actions.py:402
 msgid "Run script in background"
-msgstr "Run script in background"
+msgstr "Komut dosyasını arka planda çalıştır"
 
+#: ../addons/key_actions.py:406
 msgid "Run script with optional parameter"
-msgstr "Run script with optional parameter"
+msgstr "Komut dosyasını isteğe bağlı parametre ile çalıştır"
 
+#: ../addons/key_actions.py:407
 msgid "Run script with optional parameter in background"
-msgstr "Run script with optional parameter in background"
+msgstr "Komut dosyasını arka planda isteğe bağlı parametre ile çalıştır"
 
-msgid "s"
-msgstr "s"
+#: ../Console.py:84
+msgid "Save"
+msgstr "Kaydet"
 
+#: ../ui.py:189
 msgid "Save cursor position"
-msgstr "Save cursor position"
+msgstr "İmleç konumunu kaydet"
 
+#: ../ui.py:189
 msgid "Save cursor position in active panel."
-msgstr "Save cursor position in active panel."
+msgstr "Etkin panelde imleç konumunu kaydet."
 
+#: ../ui.py:187
 msgid "Save left folder on exit"
-msgstr "Save left folder on exit"
+msgstr "Çıkışta soldaki klasörü kaydet"
 
+#: ../ui.py:188
 msgid "Save right folder on exit"
-msgstr "Save right folder on exit"
+msgstr "Çıkışta doğru klasörü kaydet"
 
+#: ../Console.py:142
+#, python-format
+msgid ""
+"Save the commands and the output to a file?\n"
+"('%s')"
+msgstr ""
+"Komutlar ve çıktı bir dosyaya kaydedilsin mi?\n"
+"('%s')"
+
+#: ../ui.py:187
 msgid "Save the left directory list location on exit."
-msgstr "Save the left directory list location on exit."
+msgstr "Çıkışta sol dizin listesi konumunu kaydedin."
 
+#: ../ui.py:188
 msgid "Save the right folder list location on exit."
-msgstr "Save the right folder list location on exit."
+msgstr "Çıkışta doğru klasör listesi konumunu kaydedin."
 
+#: ../addons/key_actions.py:415
+#, python-format
+msgid "Script '%s' must have read permission to be able to run it"
+msgstr "'%s' komut dosyasının çalıştırılabilmesi için okuma iznine sahip olması gerekir"
+
+#: ../ui.py:1399
 msgid "Search in group selection by"
-msgstr "Search in group selection by"
+msgstr "Grup seçiminde ara"
 
+#: ../addons/type_utils.py:154
 msgid "Search text"
-msgstr "Search text"
+msgstr ""
 
+#: ../addons/type_utils.py:340
+#, python-format
 msgid "Search text (%s):"
-msgstr "Search text (%s):"
+msgstr ""
 
+#: ../addons/type_utils.py:154
+#, python-format
 msgid "Search text in file (%s)."
-msgstr "Search text in file (%s)."
+msgstr ""
 
+#: ../ui.py:1510
 msgid "Select (source list) or enter directory (target list)"
-msgstr "Select (source list) or enter directory (target list)"
+msgstr "Seç (kaynak listesi) veya dizine gir (hedef liste)"
 
-msgid "Select a path"
-msgstr "Select a path"
-
-msgid "Select action:"
-msgstr "Select action:"
-
+#: ../ui.py:1588
 msgid "Select All"
-msgstr "Select All"
+msgstr "Tümünü Seç"
 
+#: ../ui.py:733
+msgid "Select a path"
+msgstr "Bir yol seçin"
+
+#: ../addons/type_utils.py:158
+#, fuzzy
+msgid "Select action:"
+msgstr "İşlemi seçin:"
+
+#: ../ui.py:1527
 msgid "Select group"
-msgstr "Select group"
+msgstr "Grup seç"
 
+#: ../ui.py:1586
 msgid "Select group..."
-msgstr "Select group..."
+msgstr "Grup seç ..."
 
+#: ../ui.py:681 ../ui.py:1594
 msgid "Select operation:"
-msgstr "Select operation:"
+msgstr "İşlemi seçin:"
 
+#: ../ui.py:178
 msgid "Select your personal settings:"
-msgstr "Select your personal settings:"
+msgstr "Kişisel ayarlarınızı seçin:"
 
+#: ../addons/key_actions.py:252
 msgid "Set archive mode (644)"
-msgstr "Set archive mode (644)"
+msgstr "Arşiv modunu ayarla (644)"
 
+#: ../addons/key_actions.py:252
 msgid "Set executable mode (755)"
-msgstr "Set executable mode (755)"
+msgstr "Yürütülebilir modu ayarla (755)"
 
+#: ../ui.py:195
+msgid "Set for 'stout' and 'sterr' the number of lines in script info or script error messages."
+msgstr "Komut dosyası bilgisi veya komut dizisi hata mesajlarındaki satır sayısını 'sağlam' ve 'sterr' olarak ayarlayın."
+
+#: ../ui.py:1405
 msgid "Sets whether to distinguish between uper case and lower case for searching."
-msgstr "Sets whether to distinguish between uper case and lower case for searching."
+msgstr "Arama için büyük ve küçük harf arasında ayrım yapılıp yapılmayacağını belirler."
 
+#: ../ui.py:231
 msgid "Settings"
-msgstr "Settings"
+msgstr "Ayarlar"
 
+#: ../addons/type_utils.py:156 ../ui.py:659 ../ui.py:1592
 msgid "Settings..."
-msgstr "Settings..."
+msgstr "Ayarlar ..."
 
-msgid "shell"
-msgstr "shell"
+#: ../addons/key_actions.py:746
+#, python-format
+msgid ""
+"Show '%s' as picture%s?\n"
+"The current service must be interrupted!"
+msgstr ""
+"'%s', %s resmi olarak gösterilsin mi?\n"
+"Mevcut hizmet kesintiye uğratılmalıdır!"
 
-msgid "Show as Picture (press any key to close)"
-msgstr "Show as Picture (press any key to close)"
+#: ../ui.py:192
+msgid "Show '..' and the receiver name instead of 'Parent directory' and 'List of storage devices'."
+msgstr ""
 
-msgid "Show contents of ipk file"
-msgstr "Show contents of ipk file"
-
-msgid "Show contents of rar file"
-msgstr "Show contents of rar file"
-
-msgid "Show contents of tar or compressed tar file"
-msgstr "Show contents of tar or compressed tar file"
-
-msgid "Show contents of zip file"
-msgstr "Show contents of zip file"
-
-msgid "Show directories first"
-msgstr "Show directories first"
-
-msgid "Show directories on first or last positions in panel (to apply the changes FileCommander must be restarted)."
-msgstr "Show directories on first or last positions in panel (to apply the changes FileCommander must be restarted)."
-
-msgid "Show image information"
-msgstr "Show image information"
-
-msgid "Show next picture"
-msgstr "Show next picture"
-
-msgid "Show previous picture"
-msgstr "Show previous picture"
-
+#: ../ui.py:194
 msgid "Show Script completed message"
-msgstr "Show Script completed message"
+msgstr "Komut Dosyası tamamlandı mesajını göster"
 
+#: ../ui.py:193
+msgid "Show Task's completed message"
+msgstr "Görevin tamamlandı mesajını göster"
+
+#: ../addons/key_actions.py:740
+msgid "Show as Picture (press any key to close)"
+msgstr "Resim Olarak Göster (kapatmak için herhangi bir tuşa basın)"
+
+#: ../addons/key_actions.py:744
+#, python-format
+msgid "Show as Picture and save as file ('%s')"
+msgstr "Resim olarak göster ve dosya olarak kaydet ('%s')"
+
+#: ../addons/ipk.py:36
+msgid "Show contents of ipk file"
+msgstr "Ipk dosyasının içeriğini göster"
+
+#: ../addons/unrar.py:30
+msgid "Show contents of rar file"
+msgstr "Rar dosyasının içeriğini göster"
+
+#: ../addons/tar.py:21
+msgid "Show contents of tar or compressed tar file"
+msgstr "Tar veya sıkıştırılmış tar dosyasının içeriğini göster"
+
+#: ../addons/unzip.py:26
+msgid "Show contents of zip file"
+msgstr "Zip dosyasının içeriğini göster"
+
+#: ../ui.py:190
+msgid "Show directories first"
+msgstr "Önce dizinleri göster"
+
+#: ../ui.py:190
+msgid "Show directories on first or last positions in panel (to apply the changes FileCommander must be restarted)."
+msgstr "Dizinleri paneldeki ilk veya son konumlarda göster (değişiklikleri uygulamak için FileCommander yeniden başlatılmalıdır)."
+
+#: ../addons/type_utils.py:424
+msgid "Show image information"
+msgstr "Resim bilgilerini göster"
+
+#: ../ui.py:193
+msgid "Show message if FileCommander is not running and all Task's are completed."
+msgstr "FileCommander çalışmıyorsa ve tüm Görevler tamamlandıysa mesajı göster."
+
+#: ../ui.py:194
+msgid "Show message if a background script ends successfully. Has 'stout', then this is displayed as additional info."
+msgstr "Arka plan komut dosyası başarıyla sona ererse mesajı göster. 'sağlam' varsa, bu ek bilgi olarak görüntülenir."
+
+#: ../addons/type_utils.py:422
+msgid "Show next picture"
+msgstr "Sonraki resmi göster"
+
+#: ../addons/type_utils.py:421
+msgid "Show previous picture"
+msgstr "Önceki resmi göster"
+
+#: ../ui.py:511 ../ui.py:642 ../ui.py:1530
 msgid "Show task list"
-msgstr "Show task list"
+msgstr "Görev listesini göster"
 
+#: ../ui.py:196
 msgid "Show unknown extension as text"
-msgstr "Show unknown extension as text"
+msgstr "Bilinmeyen uzantıyı metin olarak göster"
 
+#: ../ui.py:196
+msgid "Show unknown file extensions with 'Addon File-Viewer'."
+msgstr "'Addon File-Viewer' ile bilinmeyen dosya uzantılarını göster."
+
+#: ../ui.py:122
 msgid "Size"
-msgstr "Size"
+msgstr "Boyut"
 
+#: ../ui.py:123
 msgid "Size reverse"
-msgstr "Size reverse"
+msgstr "Ters boyut"
 
+#: ../ui.py:2028
 msgid "Size:"
-msgstr "Size:"
+msgstr "Boyut:"
 
+#: ../addons/key_actions.py:80
 msgid "Socket"
-msgstr "Socket"
+msgstr "Soket"
 
+#: ../ui.py:524
 msgid "Sorting left files by name, date or size"
-msgstr "Sorting left files by name, date or size"
+msgstr "Sol dosyaları ada, tarihe veya boyuta göre sıralama"
 
+#: ../ui.py:527
 msgid "Sorting right files by name, date or size"
-msgstr "Sorting right files by name, date or size"
+msgstr "Doğru dosyaları ada, tarihe veya boyuta göre sıralama"
 
-msgid "start title"
-msgstr "start title"
-
+#: ../addons/type_utils.py:423
 msgid "Start/stop slide show"
-msgstr "Start/stop slide show"
+msgstr "Slayt gösterisini başlat/durdur"
 
-msgid "starts with..."
-msgstr "starts with..."
-
+#: ../ui.py:730
 msgid "Storage devices"
-msgstr "Storage devices"
+msgstr "Depolama cihazları"
 
+#: ../ui.py:209
 msgid "Swap buttons for reverse file sorting"
-msgstr "Swap buttons for reverse file sorting"
+msgstr "Ters dosya sıralama için düğmeleri değiştir"
 
+#: ../ui.py:198
 msgid "Swap buttons right/left with channel +/- or the channel button changed always the side."
-msgstr "Swap buttons right/left with channel +/- or the channel button changed always the side."
+msgstr "Kanal +/- ile düğmeleri sağa/sola değiştirin veya kanal düğmesi her zaman yan değiştirdi."
 
+#: ../addons/key_actions.py:81
 msgid "Symbolic link"
-msgstr "Symbolic link"
+msgstr "Sembolik bağlantı"
 
-msgid "Symlink to"
-msgstr "Symlink to"
+#: ../ui.py:1182
+msgid "Symlink to "
+msgstr "Symlink to "
 
-msgid "Task list"
-msgstr "Task list"
-
+#: ../addons/key_actions.py:281
 msgid "TB"
 msgstr "TB"
 
+#: ../TaskList.py:88
+msgid "Task list"
+msgstr "Görev listesi"
+
+#: ../addons/type_utils.py:337
+#, fuzzy
 msgid "Text not found."
-msgstr "Text not found."
+msgstr "Dosya bulunamadı: %s"
 
+#: ../addons/type_utils.py:365
 msgid "Text searching as case sensitive or case insensitive."
-msgstr "Text searching as case sensitive or case insensitive."
+msgstr ""
 
-msgid "The authors are NOT RESPONSIBLE"
-msgstr "The authors are NOT RESPONSIBLE"
-
+#: ../addons/type_utils.py:460
 msgid "The Image Viewer component of the File Commander requires the PicturePlayer extension. Install PicturePlayer to enable this operation."
-msgstr "The Image Viewer component of the File Commander requires the PicturePlayer extension. Install PicturePlayer to enable this operation."
+msgstr "File Commander'ın Image Viewer bileşeni PicturePlayer uzantısını gerektirir. Bu işlemi etkinleştirmek için PicturePlayer'ı yükleyin."
 
+#: ../addons/type_utils.py:174
+msgid "The authors are NOT RESPONSIBLE"
+msgstr "Yazarlar SORUMLU DEĞİL"
+
+#: ../addons/key_actions.py:804
+msgid ""
+"The function has been interrupted.\n"
+"Don't press any key until the picture from mvi-file is displayed!"
+msgstr ""
+"İşlev kesintiye uğradı.\n"
+"Mvi dosyasındaki resim görüntülenene kadar herhangi bir tuşa basmayın!"
+
+#: ../addons/key_actions.py:610
+msgid "The hash of a directory can't be calculated."
+msgstr "Bir dizinin karması hesaplanamıyor."
+
+#: ../addons/type_utils.py:245
 msgid "This line is not editable!"
-msgstr "This line is not editable!"
+msgstr "Bu satır düzenlenemez!"
 
+#: ../ui.py:213
 msgid "Time between slides in image viewer slideshow."
-msgstr "Time between slides in image viewer slideshow."
+msgstr "Resim görüntüleyici slayt gösterisinde slaytlar arasındaki zaman."
 
+#: ../ui.py:213
 msgid "Time for Slideshow"
-msgstr "Time for Slideshow"
+msgstr "Slayt Gösterisi Zamanı"
 
-msgid "to dir"
-msgstr "to dir"
-
+#: ../addons/type_utils.py:123
 msgid "To next found text"
-msgstr "To next found text"
+msgstr ""
 
+#: ../addons/type_utils.py:122
+#, fuzzy
 msgid "To previous found text"
-msgstr "To previous found text"
+msgstr "Önceki resmi göster"
 
+#: ../ui.py:1208
 msgid "Type the name for the new file"
-msgstr "Type the name for the new file"
+msgstr "Yeni dosyanın adını yazın"
 
+#: ../ui.py:2023
 msgid "Type:"
-msgstr "Type:"
+msgstr "Tip:"
 
+#: ../addons/key_actions.py:592
+#, python-format
+msgid "Uninstall '%s' package and disable '%s'"
+msgstr "'%s' paketini kaldırın ve '%s' devre dışı bırakın"
+
+#: ../addons/key_actions.py:87
 msgid "Unknown"
-msgstr "Unknown"
+msgstr "Bilinmeyen"
 
-msgid "Unknown file type. Open as text?"
-msgstr "Unknown file type. Open as text?"
-
+#: ../addons/key_actions.py:133
+#, python-format
 msgid "Unknown group: %d"
-msgstr "Unknown group: %d"
+msgstr "Bilinmeyen grup: %d"
 
+#: ../addons/key_actions.py:125
+#, python-format
 msgid "Unknown user: %d"
-msgstr "Unknown user: %d"
+msgstr "Bilinmeyen kullanıcı: %d"
 
-msgid "unpack archives"
-msgstr "unpack archives"
-
-msgid "unpack gzip Files"
-msgstr "unpack gzip Files"
-
-msgid "unpack Rar Files"
-msgstr "unpack Rar Files"
-
-msgid "unpack tar/compressed tar Files"
-msgstr "unpack tar/compressed tar Files"
-
+#: ../addons/unrar.py:32 ../addons/unrar.py:33 ../addons/unzip.py:28
+#: ../addons/unzip.py:29 ../addons/tar.py:23 ../addons/tar.py:24
+#: ../addons/gz.py:27 ../addons/gz.py:28
+#, python-format
 msgid "Unpack to %s"
-msgstr "Unpack to %s"
+msgstr "%s paketini açın"
 
+#: ../addons/unrar.py:31 ../addons/unzip.py:27 ../addons/tar.py:22
+#: ../addons/gz.py:26
 msgid "Unpack to current folder"
-msgstr "Unpack to current folder"
+msgstr "Mevcut klasöre paketten çıkar"
 
+#: ../ui.py:209
+msgid "Useful if remote controller having 'pause' button left to 'stop' (to apply the changes FileCommander must be restarted)."
+msgstr "Uzaktan kumandanın 'duraklat' düğmesi 'durdur' seçeneğine bırakılmışsa kullanışlıdır (değişiklikleri uygulamak için Dosya Komutanı yeniden başlatılmalıdır)."
+
+#: ../ui.py:509 ../ui.py:633
+msgid "View or edit file (if size < 1MB)"
+msgstr "Dosyayı görüntüle veya düzenle (boyut <1MB ise)"
+
+#: ../addons/key_actions.py:402 ../addons/key_actions.py:404
+#, python-format
+msgid "View or edit this %s script"
+msgstr "Bu %s komut dosyasını görüntüleyin veya düzenleyin"
+
+#: ../addons/type_utils.py:173
+msgid "WARNING!"
+msgstr "UYARI!"
+
+#: ../addons/key_actions.py:622
+msgid "What do you want to play?\n"
+msgstr "Ne oynamak istiyorsun?\n"
+
+#: ../ui.py:103
+msgid "Yes"
+msgstr "Evet"
+
+#: ../ui.py:1402
+msgid "You can set the number of letters from the beginning of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
+msgstr "Grup seçimi yoluyla daha kolay giriş için sanal klavyeye önceden doldurulmuş metin olarak mevcut dosya adının başından itibaren harf sayısını ayarlayabilirsiniz."
+
+#: ../ui.py:1404
+msgid "You can set the number of letters from the end of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
+msgstr "Grup seçimi yoluyla daha kolay giriş için sanal klavyeye önceden doldurulmuş metin olarak mevcut dosya adının sonundan itibaren harf sayısını ayarlayabilirsiniz."
+
+#: ../ui.py:1400
+msgid "You can set what will group selection use - start of title, end of title or contains in title."
+msgstr "Hangi grup seçiminin kullanılacağını belirleyebilirsiniz - başlığın başlangıcı, başlığın sonu veya başlıkta bulunur."
+
+#: ../addons/key_actions.py:523
+#, python-format
+msgid "You can't usefully run '%s' on '%s'."
+msgstr "'%s' yi '%s' üzerinde yararlı bir şekilde çalıştıramazsınız."
+
+#: ../addons/key_actions.py:506
+#, python-format
+msgid "You can't usefully run '%s' on a directory."
+msgstr "Bir dizinde '%s' yi yararlı bir şekilde çalıştıramazsınız."
+
+#: ../ui.py:274
+#, python-format
+msgid "[D]%s%s[F]%s%s"
+msgstr "[D]%s%s[F]%s%s"
+
+#: ../addons/type_utils.py:154 ../addons/type_utils.py:340
+#, fuzzy
+msgid "case insensitive"
+msgstr "Büyük/küçük harfe duyarlı karşılaştır"
+
+#: ../addons/type_utils.py:154 ../addons/type_utils.py:340
+#, fuzzy
+msgid "case sensitive"
+msgstr "Büyük/küçük harfe duyarlı karşılaştır"
+
+#: ../ui.py:148
+msgid "contains in title"
+msgstr "başlıkta içerir"
+
+#: ../ui.py:1617
+msgid "contains..."
+msgstr "şunu içerir ..."
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1004 ../ui.py:1846
+msgid "copy file"
+msgstr "dosyayı kopyala"
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1006 ../ui.py:1844
+msgid "copy folder"
+msgstr "klasörü kopyala"
+
+#: ../ui.py:1198
+msgid "create symlink ..."
+msgstr "sembolik bağlantı oluştur ..."
+
+#: ../ui.py:270 ../ui.py:271
+msgid "d"
+msgstr "d"
+
+#: ../ui.py:148
+msgid "end title"
+msgstr "bitiş başlığı"
+
+#: ../ui.py:1615
+msgid "ends with..."
+msgstr "şununla biter ..."
+
+#: ../addons/type_utils.py:175
+msgid "for DATA LOSS OR DAMAGE !!!"
+msgstr "VERİ KAYBI VEYA HASAR için !!!"
+
+#: ../ui.py:992 ../ui.py:1021 ../ui.py:1054 ../ui.py:1779 ../ui.py:1814
+#: ../ui.py:1849
+msgid "from dir"
+msgstr "dir"
+
+#: ../addons/type_utils.py:172
+msgid "has been CHANGED! Do you want to save it?"
+msgstr "değiştirildi! Kaydetmek ister misin?"
+
+#: ../Console.py:29
+msgid "hide"
+msgstr "gizle"
+
+#: ../addons/key_actions.py:307
+#, python-format
+msgid "in %s selected file"
+msgid_plural "in %s selected files"
+msgstr[0] "%s seçili dosyada"
+msgstr[1] "%s seçili dosyalarda"
+msgstr[2] "%s seçili dosyalarda"
+
+#: ../addons/ipk.py:25
+msgid "install/unpack ipk Files"
+msgstr "ipk Dosyalarını yükle/paketini aç"
+
+#: ../plugin.py:15
+msgid "manage local Files"
+msgstr "yerel Dosyaları yönet"
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1068 ../ui.py:1811
+msgid "move file"
+msgstr "dosyayı taşı"
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1070
+msgid "move folder"
+msgstr "klasörü taşı"
+
+#: ../ui.py:270 ../ui.py:271
+msgid "n"
+msgstr "n"
+
+#: ../ui.py:1208
+msgid "new.txt"
+msgstr "new.txt"
+
+#: ../FileList.py:237
+msgid "nothing connected"
+msgstr "hiçbir şey bağlı değil"
+
+#: ../addons/key_actions.py:69
+msgid "play Files"
+msgstr "dosyaları oynat"
+
+#: ../addons/type_utils.py:43
+msgid "play/show Files"
+msgstr "dosyaları oynat/göster"
+
+#: ../addons/key_actions.py:399
+msgid "python"
+msgstr "python"
+
+#: ../ui.py:270 ../ui.py:271
+msgid "s"
+msgstr "s"
+
+#: ../addons/key_actions.py:154
+msgid "script 'sterr':"
+msgstr "script dosyası 'sterr':"
+
+#: ../addons/key_actions.py:152
+msgid "script 'stout':"
+msgstr "script dosyası 'stout':"
+
+#: ../addons/key_actions.py:401
+msgid "shell"
+msgstr "shell"
+
+#: ../ui.py:148
+msgid "start title"
+msgstr "başlangıç ​​başlığı"
+
+#: ../ui.py:1613
+msgid "starts with..."
+msgstr "şununla başlar ..."
+
+#: ../ui.py:992 ../ui.py:1054 ../ui.py:1814 ../ui.py:1849
+msgid "to dir"
+msgstr "dir"
+
+#: ../addons/unrar.py:16
+msgid "unpack Rar Files"
+msgstr "rar Dosyalarını aç"
+
+#: ../addons/unarchiver.py:21
+msgid "unpack archives"
+msgstr "arşivleri aç"
+
+#: ../addons/gz.py:17
+msgid "unpack gzip Files"
+msgstr "gzip Dosyalarını aç"
+
+#: ../addons/tar.py:12
+msgid "unpack tar/compressed tar Files"
+msgstr "tar/sıkıştırılmış tar Dosyalarını aç"
+
+#: ../addons/unzip.py:17
 msgid "unpack zip Files"
-msgstr "unpack zip Files"
+msgstr "zip Dosyalarını aç"
 
-msgid "Unsupported archive type."
-msgstr "Unsupported archive type."
-
+#: ../ui.py:67
 msgid "v"
 msgstr "v"
 
-msgid "View or edit file (if size < 1MB)"
-msgstr "View or edit file (if size < 1MB)"
-
-msgid "View or edit this %s script"
-msgstr "View or edit this %s script"
-
-msgid "WARNING!"
-msgstr "WARNING!"
-
-msgid "What do you want to play?\n"
-msgstr "What do you want to play?\n"
-
+#: ../ui.py:102
 msgid "without"
-msgstr "without"
-
-msgid "Yes"
-msgstr "Yes"
-
-msgid "You can set the number of letters from the beginning of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-msgstr "You can set the number of letters from the beginning of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-
-msgid "You can set the number of letters from the end of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-msgstr "You can set the number of letters from the end of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-
-msgid "You can set what will group selection use - start of title, end of title or contains in title."
-msgstr "You can set what will group selection use - start of title, end of title or contains in title."
-
+msgstr "olmadan"

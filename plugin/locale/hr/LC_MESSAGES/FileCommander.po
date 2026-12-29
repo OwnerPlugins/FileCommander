@@ -1,1050 +1,1660 @@
-# hr translations
-# Copyright (C) 2026 Lululla Team
+# Language hr/LC translations for e package.
+# Copyright (C) 2020 THE e'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the e package.
+# Automatically generated, 2020.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: hr <ekekaz@gmail.com>\n"
-"Language: hr\n"
+"Project-Id-Version: e 2openplugin-FileCommander\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-31 13:56+0100\n"
+"PO-Revision-Date: 2020-06-01 15:58+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: hr/LC_MESSAGES/FileCommander\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-msgid "- file exist! Overwrite"
-msgstr "- datoteka postoji! Prebrisati"
+#: ../addons/key_actions.py:408
+#, python-format
+msgid ""
+"\n"
+"optional parameter:\n"
+"%s"
+msgstr ""
 
-msgid "- folder exist! Overwrite"
-msgstr "- folder postoji! Prebrisati"
+#: ../addons/key_actions.py:174
+#, python-format
+msgid " ('%s') finished successefully."
+msgstr ""
 
-msgid "?"
-msgstr "?"
+#: ../addons/key_actions.py:160
+#, python-format
+msgid " ('%s') finished with error messages."
+msgstr ""
 
-msgid "(Selectmode)"
-msgstr "(Odaberi način)"
+#: ../addons/key_actions.py:157
+#, python-format
+msgid " ('%s') finished with error number [%d]."
+msgstr ""
 
-msgid "[D]%s%s[F]%s%s"
-msgstr "[D]%s%s[F]%s%s"
+#: ../ui.py:1812 ../ui.py:1847
+#, python-format
+msgid " - %d element exist! Overwrite"
+msgid_plural " - %d elements exist! Overwrite"
+msgstr[0] ""
+msgstr[1] ""
 
-msgid "\noptional parameter:\n%s"
-msgstr "\nneobavezni parametar:\n%s"
+#: ../ui.py:986 ../ui.py:1048
+msgid " - file exist! Overwrite"
+msgstr ""
 
+#: ../ui.py:990 ../ui.py:1052
+msgid " - folder exist! Overwrite"
+msgstr ""
+
+#: ../addons/key_actions.py:745
+msgid " or save the picture additionally to a file"
+msgstr ""
+
+#: ../ui.py:312
+#, python-format
 msgid "%d GB"
-msgstr "%d GB"
+msgstr ""
 
-msgid "%d kB"
-msgstr "%d kB"
-
+#: ../ui.py:310
+#, python-format
 msgid "%d MB"
-msgstr "%d MB"
+msgstr ""
 
+#: ../ui.py:308
+#, python-format
+msgid "%d kB"
+msgstr ""
+
+#: ../addons/key_actions.py:139
 msgid "%d.%m.%Y, %H:%M:%S"
-msgstr "%d.%m.%Y, %H:%M:%S"
+msgstr ""
 
+#: ../addons/key_actions.py:351
+#, python-format
 msgid "%s"
-msgstr "%s"
+msgstr ""
 
-msgid "%s - extraction errors."
-msgstr "%s - pogreške ekstrakcije."
-
+#: ../ui.py:2026
+#, python-format
 msgid "%s (%04o)"
-msgstr "%s (%04o)"
+msgstr ""
 
+#: ../addons/key_actions.py:334 ../addons/key_actions.py:352
+#: ../addons/key_actions.py:353 ../addons/key_actions.py:354
+#, python-format
 msgid "%s (%s)"
-msgstr "%s (%s)"
+msgstr ""
 
+#: ../addons/unarchiver.py:189
+#, python-format
+msgid "%s - extraction errors."
+msgstr ""
+
+#: ../addons/unrar.py:63
+#, python-format
 msgid "%s is password protected."
-msgstr "%s je zaštićen lozinkom."
+msgstr ""
 
+#: ../addons/unarchiver.py:200
+#, python-format
 msgid "%s successfully extracted."
-msgstr "%s uspješno ekstrahirano."
+msgstr ""
 
+#: ../addons/key_actions.py:447 ../addons/key_actions.py:751
+#, python-format
 msgid "%s: %s"
-msgstr "%s: %s"
+msgstr ""
 
+#: ../addons/key_actions.py:552
+#, python-format
+msgid "'%s' not installed and no known package"
+msgstr ""
+
+#: ../ui.py:200 ../ui.py:1408
+msgid "'Group selection' and 'Invert selection' in Multiselection mode can work with directories too."
+msgstr ""
+
+#: ../ui.py:555
+#, python-format
+msgid "(%d job)"
+msgid_plural "(%d jobs)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../ui.py:1544
+msgid "(Selectmode)"
+msgstr ""
+
+#: ../ui.py:1272 ../ui.py:1873
 msgid "<Receiver>"
-msgstr "<Prijemnik>"
+msgstr ""
 
+#: ../addons/key_actions.py:99
+msgid "?"
+msgstr ""
+
+#: ../ui.py:2030
 msgid "Accessed:"
-msgstr "Pristupljeno:"
+msgstr ""
 
+#: ../ui.py:1513 ../ui.py:1515
 msgid "Activate left-hand file list as multi-select source"
-msgstr "Aktivirajte popis datoteka s lijeve strane kao višestruki odabir izvora"
+msgstr ""
 
+#: ../ui.py:503 ../ui.py:505
 msgid "Activate left-hand file list as source"
-msgstr "Aktivirajte popis datoteka s lijeve strane kao izvor"
+msgstr ""
 
+#: ../ui.py:1512 ../ui.py:1514
 msgid "Activate right-hand file list as multi-select source"
-msgstr "Aktivirajte desni popis datoteka kao višestruki odabir izvora"
+msgstr ""
 
+#: ../ui.py:502 ../ui.py:504
 msgid "Activate right-hand file list as source"
-msgstr "Aktivirajte desni popis datoteka kao izvor"
+msgstr ""
 
+#: ../ui.py:678
 msgid "Add current folder to bookmarks"
-msgstr "Dodaj trenutnu mapu u oznake"
+msgstr ""
 
+#: ../ui.py:186
 msgid "Add plugin to Extensions menu"
-msgstr "Dodajte dodatak u izbornik Proširenja"
+msgstr ""
 
+#: ../ui.py:185
 msgid "Add plugin to main menu"
-msgstr "Dodajte dodatak u glavni izbornik"
+msgstr ""
 
+#: ../ui.py:674
 msgid "Add selected folder to bookmarks"
-msgstr "Dodajte odabranu mapu u oznake"
+msgstr ""
 
+#: ../ui.py:1619
+#, python-format
 msgid "Add to selection (%s)"
-msgstr "Dodaj u odabir (%s)"
+msgstr ""
 
+#: ../ui.py:154 ../ui.py:155
 msgid "All"
-msgstr "Sve"
+msgstr ""
 
+#: ../ui.py:205 ../ui.py:1410
 msgid "All files in the directory with the same name as the selected movie will be copied or moved too."
-msgstr "Također će se kopirati ili premjestiti sve datoteke u direktoriju s istim nazivom kao i odabrani film."
+msgstr ""
 
+#: ../ui.py:205 ../ui.py:1410
 msgid "All movie extensions"
-msgstr "Sva filmska proširenja"
+msgstr ""
 
+#: ../addons/key_actions.py:277 ../addons/key_actions.py:298
+#: ../addons/key_actions.py:305 ../addons/key_actions.py:348
+#: ../addons/key_actions.py:353 ../addons/key_actions.py:354
 msgid "B"
-msgstr "B"
+msgstr ""
 
+#: ../addons/key_actions.py:83
 msgid "Block device"
-msgstr "Blokiraj uređaj"
+msgstr ""
 
-msgid "Calculate file checksums"
-msgstr "Izračunajte kontrolne zbrojeve datoteka"
-
-msgid "Calculates file checksums."
-msgstr "Izračunava kontrolne zbrojeve datoteka."
-
-msgid "Can not run %s: %s.\n%s may be in a plugin that is not installed."
-msgstr "Nije moguće pokrenuti %s: %s.\n%s možda je u dodatku koji nije instaliran."
-
-msgid "Cancel"
-msgstr "Otkazati"
-
-msgid "Cancel execution?"
-msgstr "Otkazati izvršenje?"
-
-msgid "Cannot create target directory."
-msgstr "Nije moguće stvoriti ciljni direktorij."
-
-msgid "Cannot open image. Open as text?"
-msgstr "Nije moguće otvoriti sliku. Otvoriti kao tekst?"
-
-msgid "Cannot play file."
-msgstr "Nije moguće reproducirati datoteku."
-
-msgid "Cannot read file: %s"
-msgstr "Ne mogu pročitati datoteku: %s"
-
-msgid "case insensitive"
-msgstr "neosjetljivo na velika i mala slova"
-
-msgid "case sensitive"
-msgstr "osjetljiv na velika i mala slova"
-
-msgid "Case sensitive search"
-msgstr "Pretraživanje osjetljivo na velika i mala slova"
-
-msgid "Change buttons for list navigation"
-msgstr "Promjena gumba za navigaciju popisom"
-
-msgid "Change execute permissions (755/644)"
-msgstr "Promjena dopuštenja za izvršenje (755/644)"
-
-msgid "Channel button always changes sides"
-msgstr "Gumb kanala uvijek mijenja strane"
-
-msgid "Character device"
-msgstr "Uređaj znakova"
-
-msgid "Close"
-msgstr "Zatvoriti"
-
-msgid "Compare case sensitive"
-msgstr "Usporedba osjetljiva na velika i mala slova"
-
-msgid "contains in title"
-msgstr "sadrži u naslovu"
-
-msgid "contains..."
-msgstr "sadrži..."
-
-msgid "Content size:"
-msgstr "Veličina sadržaja:"
-
-msgid "Copy"
-msgstr "Kopirati"
-
-msgid "copy file"
-msgstr "kopirati datoteku"
-
-msgid "Copy file"
-msgstr "Kopiraj datoteku"
-
-msgid "Copy file/directory to target directory"
-msgstr "Kopiraj datoteku/direktorij u ciljni direktorij"
-
-msgid "Copy files/directories to target directory"
-msgstr "Kopiraj datoteke/direktorije u ciljni direktorij"
-
-msgid "copy folder"
-msgstr "kopija mape"
-
-msgid "Copy folder"
-msgstr "Kopiraj mapu"
-
-msgid "Count directory content size"
-msgstr "Brojite veličinu sadržaja direktorija"
-
-msgid "Counting directory content size while walking (on/off)"
-msgstr "Brojanje veličine sadržaja imenika tijekom hodanja (uključeno/isključeno)"
-
+#: ../ui.py:210
 msgid "CPU priority for script execution"
-msgstr "CPU prioritet za izvršavanje skripte"
+msgstr ""
 
+#: ../ui.py:645
+msgid "Calculate file checksums"
+msgstr ""
+
+#: ../ui.py:212
+msgid "Calculates file checksums."
+msgstr ""
+
+#: ../ui.py:208
+msgid "Calculates the size of directory contents for 'Info'."
+msgstr ""
+
+#: ../addons/unarchiver.py:143 ../addons/unrar.py:52
+#, python-format
+msgid ""
+"Can not run %s: %s.\n"
+"%s may be in a plugin that is not installed."
+msgstr ""
+
+#: ../ui.py:2046
+#, python-format
+msgid "Can't read link contents: %s"
+msgstr ""
+
+#: ../Console.py:28 ../addons/unarchiver.py:74 ../addons/unarchiver.py:245
+#: ../addons/key_actions.py:252 ../addons/key_actions.py:402
+#: ../addons/key_actions.py:621 ../addons/type_utils.py:369 ../ui.py:218
+#: ../ui.py:1381
+msgid "Cancel"
+msgstr ""
+
+#: ../Console.py:131
+msgid "Cancel execution?"
+msgstr ""
+
+#: ../addons/type_utils.py:365
+msgid "Case sensitive search"
+msgstr ""
+
+#: ../ui.py:198
+msgid "Change buttons for list navigation"
+msgstr ""
+
+#: ../ui.py:648
+msgid "Change execute permissions (755/644)"
+msgstr ""
+
+#: ../ui.py:103
+msgid "Channel button always changes sides"
+msgstr ""
+
+#: ../addons/key_actions.py:85
+msgid "Character device"
+msgstr ""
+
+#: ../Console.py:83 ../TaskList.py:52
+msgid "Close"
+msgstr ""
+
+#: ../ui.py:192
+msgid "Compact directory labels"
+msgstr ""
+
+#: ../ui.py:1405
+msgid "Compare case sensitive"
+msgstr ""
+
+#: ../ui.py:2036
+msgid "Content size:"
+msgstr ""
+
+#: ../ui.py:651
+#, python-format
+msgid "Convert subtitles from '%s' to UTF-8"
+msgstr ""
+
+#: ../ui.py:487 ../ui.py:1505
+msgid "Copy"
+msgstr ""
+
+#: ../ui.py:1848
+#, python-format
+msgid "Copy %d element"
+msgid_plural "Copy %d elements"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../ui.py:987
+msgid "Copy file"
+msgstr ""
+
+#: ../ui.py:515 ../ui.py:635
+msgid "Copy file/directory to target directory"
+msgstr ""
+
+#: ../ui.py:1522
+msgid "Copy files/directories to target directory"
+msgstr ""
+
+#: ../ui.py:991
+msgid "Copy folder"
+msgstr ""
+
+#: ../ui.py:208
+msgid "Count directory content size"
+msgstr ""
+
+#: ../ui.py:507 ../ui.py:1526
+msgid "Counting directory content size while walking (on/off)"
+msgstr ""
+
+#: ../ui.py:510 ../ui.py:637
 msgid "Create directory"
-msgstr "Stvorite imenik"
+msgstr ""
 
-msgid "create symlink ..."
-msgstr "kreiraj simbolički link..."
+#: ../ui.py:1590
+msgid "Create directory in 'Target' panel"
+msgstr ""
 
+#: ../ui.py:1180
 msgid "Create symlink to file"
-msgstr "Stvorite simboličku vezu do datoteke"
+msgstr ""
 
+#: ../ui.py:654
 msgid "Create user-named symbolic link"
-msgstr "Stvorite simboličnu vezu s korisničkim imenom"
+msgstr ""
 
-msgid "d"
-msgstr "d"
-
+#: ../ui.py:115 ../ui.py:120
 msgid "Date"
-msgstr "Datum"
+msgstr ""
 
+#: ../ui.py:116 ../ui.py:121
 msgid "Date reverse"
-msgstr "Datum obrnuto"
+msgstr ""
 
+#: ../ui.py:210
 msgid "Default CPU priority (nice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
-msgstr "Zadani CPU prioritet (lijep) za izvršene skripte. To može smanjiti opterećenje tako da skripte ne ometaju ostatak sustava. (više vrijednosti = niži prioritet)"
+msgstr ""
 
-msgid "Default directory sorting"
-msgstr "Zadano sortiranje imenika"
-
-msgid "Default file sorting left"
-msgstr "Zadano sortiranje datoteka lijevo"
-
-msgid "Default file sorting right"
-msgstr "Zadano desno sortiranje datoteka"
-
-msgid "Default folder"
-msgstr "Zadana mapa"
-
+#: ../ui.py:241
 msgid "Default Folder"
-msgstr "Zadana mapa"
+msgstr ""
 
+#: ../ui.py:211
 msgid "Default I/O priority (ionice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
-msgstr "Zadani I/O prioritet (ionice) za izvršene skripte. To može smanjiti opterećenje tako da skripte ne ometaju ostatak sustava. (više vrijednosti = niži prioritet)"
+msgstr ""
 
+#: ../ui.py:203
+msgid "Default directory sorting"
+msgstr ""
+
+#: ../ui.py:201
+msgid "Default file sorting left"
+msgstr ""
+
+#: ../ui.py:202
+msgid "Default file sorting right"
+msgstr ""
+
+#: ../ui.py:204
+msgid "Default folder"
+msgstr ""
+
+#: ../ui.py:203
 msgid "Default sorting method for directories in both panels (to apply the changes FileCommander must be restarted)."
-msgstr "Zadana metoda sortiranja za direktorije u oba panela (za primjenu promjena FileCommander se mora ponovno pokrenuti)."
+msgstr ""
 
+#: ../ui.py:201
 msgid "Default sorting method for files in left panel."
-msgstr "Zadana metoda sortiranja datoteka na lijevoj ploči."
+msgstr ""
 
+#: ../ui.py:202
 msgid "Default sorting method for files in right panel."
-msgstr "Zadana metoda sortiranja datoteka na desnoj ploči."
+msgstr ""
 
+#: ../addons/type_utils.py:128 ../ui.py:485 ../ui.py:1503
 msgid "Delete"
-msgstr "Izbrisati"
+msgstr ""
 
+#: ../ui.py:1778
+#, python-format
+msgid "Delete %d element"
+msgid_plural "Delete %d elements"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../addons/type_utils.py:117
 msgid "Delete current line"
-msgstr "Izbriši trenutnu liniju"
+msgstr ""
 
+#: ../ui.py:1018
 msgid "Delete file"
-msgstr "Izbriši datoteku"
+msgstr ""
 
+#: ../ui.py:513 ../ui.py:638
 msgid "Delete file or directory (and all its contents)"
-msgstr "Izbriši datoteku ili direktorij (i sav njegov sadržaj)"
+msgstr ""
 
+#: ../ui.py:1020
 msgid "Delete folder"
-msgstr "Izbriši mapu"
+msgstr ""
 
+#: ../ui.py:1520
 msgid "Delete the selected files or directories"
-msgstr "Izbrišite odabrane datoteke ili direktorije"
+msgstr ""
 
+#: ../ui.py:1589
 msgid "Deselect All"
-msgstr "Odznačite sve"
+msgstr ""
 
+#: ../ui.py:1528
 msgid "Deselect group"
-msgstr "Poništi odabir grupe"
+msgstr ""
 
+#: ../ui.py:1587
 msgid "Deselect group..."
-msgstr "Poništi odabir grupe..."
+msgstr ""
 
+#: ../ui.py:200 ../ui.py:1408
 msgid "Directories to group selections"
-msgstr "Imenici za grupne odabire"
+msgstr ""
 
+#: ../addons/key_actions.py:84
 msgid "Directory"
-msgstr "Imenik"
+msgstr ""
 
-msgid "Directory cannot be created here on\n<List of Storage Devices> or <Receiver>.\nMove selector one line below or change directory."
-msgstr "Ovdje se ne može stvoriti direktorij na \n<List of Storage Devices> ili <Receiver>.\nPomaknite selektor jedan red ispod ili promijenite direktorij."
+#: ../ui.py:1231 ../ui.py:1744
+msgid ""
+"Directory cannot be created here on\n"
+"<List of Storage Devices> or <Receiver>.\n"
+"Move selector one line below or change directory."
+msgstr ""
 
+#: ../ui.py:191 ../ui.py:1407
 msgid "Display filenames in header. It is useful for filenames that are too long."
-msgstr "Prikaži nazive datoteka u zaglavlju. Korisno je za preduge nazive datoteka."
+msgstr ""
 
+#: ../addons/key_actions.py:253
 msgid "Do you want change rights?\n"
-msgstr "Želite li promijeniti prava?\n"
+msgstr ""
 
+#: ../addons/key_actions.py:409
 msgid "Do you want to view or run the script?\n"
-msgstr "Želite li pogledati ili pokrenuti skriptu?\n"
+msgstr ""
 
+#: ../addons/type_utils.py:127
 msgid "Edit"
-msgstr "Uredi"
+msgstr ""
 
+#: ../addons/type_utils.py:113 ../addons/type_utils.py:114
 msgid "Edit current line"
-msgstr "Uredi trenutni redak"
+msgstr ""
 
-msgid "Edit line"
-msgstr "Uredi liniju"
+#: ../addons/type_utils.py:243
+msgid "Edit line "
+msgstr ""
 
+#: ../ui.py:653
 msgid "Edit new file"
-msgstr "Uredi novu datoteku"
+msgstr ""
 
+#: ../ui.py:197
 msgid "Edit position is the line end"
-msgstr "Položaj uređivanja je kraj retka"
+msgstr ""
 
-msgid "end title"
-msgstr "završni naslov"
-
-msgid "ends with..."
-msgstr "završava s..."
-
+#: ../ui.py:518 ../ui.py:519 ../ui.py:640
 msgid "Enter multi-file selection mode"
-msgstr "Uđite u način odabira više datoteka"
+msgstr ""
 
+#: ../ui.py:852
 msgid "Error"
-msgstr "Greška"
+msgstr ""
 
-msgid "Error creating directory %s:\n%s"
-msgstr "Pogreška pri stvaranju direktorija %s:\n%s"
+#: ../ui.py:1243 ../ui.py:1756
+#, python-format
+msgid ""
+"Error creating directory %s:\n"
+"%s"
+msgstr ""
 
-msgid "Error creating file %s:\n%s"
-msgstr "Pogreška pri stvaranju datoteke %s:\n%s"
+#: ../ui.py:1221
+#, python-format
+msgid ""
+"Error creating file %s:\n"
+"%s"
+msgstr ""
 
-msgid "Error linking %s to %s:\n%s"
-msgstr "Pogreška pri povezivanju %s s %s:\n%s"
+#: ../ui.py:1161
+#, python-format
+msgid ""
+"Error linking %s to %s:\n"
+"%s"
+msgstr ""
 
-msgid "Error renaming %s to %s:\n%s"
-msgstr "Pogreška pri preimenovanju %s u %s:\n%s"
+#: ../ui.py:1119
+#, python-format
+msgid ""
+"Error renaming %s to %s:\n"
+"%s"
+msgstr ""
 
-msgid "Error saving: %s"
-msgstr "Pogreška pri spremanju: %s"
-
+#: ../addons/type_utils.py:246
 msgid "Error..."
-msgstr "Greška..."
+msgstr ""
 
+#: ../Console.py:89 ../Console.py:90
 msgid "Execution finished!!"
-msgstr "Ovrha završena!!"
+msgstr ""
 
-msgid "Execution progress\n\n"
-msgstr "Napredak izvršenja\n\n"
+#: ../Console.py:68 ../Console.py:69
+msgid "Execution progress:"
+msgstr ""
 
+#: ../addons/type_utils.py:126
 msgid "Exit"
-msgstr "Izlaz"
+msgstr ""
 
+#: ../addons/type_utils.py:115 ../addons/type_utils.py:116
 msgid "Exit editor and write changes (if any)"
-msgstr "Izađite iz uređivača i upišite promjene (ako postoje)"
+msgstr ""
 
+#: ../addons/type_utils.py:57
 msgid "Exit movie player?"
-msgstr "Izaći iz playera filmova?"
+msgstr ""
 
+#: ../addons/type_utils.py:420
 msgid "Exit picture viewer"
-msgstr "Izađi iz preglednika slika"
+msgstr ""
 
-msgid "Extract archive to %s?"
-msgstr "Raspakirati arhivu u %s?"
-
-msgid "Extracting..."
-msgstr "Izdvajanje..."
-
+#: ../addons/key_actions.py:86
 msgid "FIFO"
-msgstr "FIFO"
+msgstr ""
 
-msgid "File cannot be created on\n<List of Storage Devices> or <Receiver>.\nChange directory, please."
-msgstr "Datoteka se ne može stvoriti na \n<List of Storage Devices> ili <Receiver>.\nPromijenite direktorij, molimo."
-
-msgid "File checksums/hashes"
-msgstr "Datoteka kontrolnih zbrojeva/raspršivanja"
-
+#: ../plugin.py:14 ../addons/type_utils.py:177
 msgid "File Commander"
-msgstr "Zapovjednik datoteka"
+msgstr ""
 
+#: ../addons/type_utils.py:104
 msgid "File Commander - Addon File-Viewer"
-msgstr "File Commander - Addon File-Viewer"
+msgstr ""
 
+#: ../addons/type_utils.py:382
 msgid "File Commander - Addon File-Viewer Settings"
-msgstr "File Commander - Addon File-Viewer Settings"
+msgstr ""
 
+#: ../addons/type_utils.py:42
 msgid "File Commander - Addon Mediaplayer"
-msgstr "File Commander - Addon Mediaplayer"
+msgstr ""
 
+#: ../addons/key_actions.py:68
 msgid "File Commander - Addon Movieplayer"
-msgstr "File Commander - Addon Movieplayer"
+msgstr ""
 
+#: ../ui.py:880
+msgid "File Commander - all Task's completed!"
+msgstr ""
+
+#: ../addons/unarchiver.py:20
 msgid "File Commander - generalised archive handler"
-msgstr "File Commander - generalizirani rukovatelj arhivama"
+msgstr ""
 
+#: ../addons/gz.py:16
 msgid "File Commander - gzip Addon"
-msgstr "File Commander - gzip Addon"
+msgstr ""
 
+#: ../addons/ipk.py:24
 msgid "File Commander - ipk Addon"
-msgstr "File Commander - ipk Addon"
+msgstr ""
 
+#: ../addons/tar.py:11
 msgid "File Commander - tar Addon"
-msgstr "File Commander - tar Addon"
+msgstr ""
 
+#: ../addons/unrar.py:15
 msgid "File Commander - unrar Addon"
-msgstr "File Commander - Unrar Addon"
+msgstr ""
 
+#: ../addons/unzip.py:16
 msgid "File Commander - unzip Addon"
-msgstr "File Commander - raspakirajte Addon"
+msgstr ""
 
+#: ../ui.py:1206
+msgid ""
+"File cannot be created on\n"
+"<List of Storage Devices> or <Receiver>.\n"
+"Change directory, please."
+msgstr ""
+
+#: ../ui.py:212
+msgid "File checksums/hashes"
+msgstr ""
+
+#: ../addons/key_actions.py:697 ../addons/key_actions.py:798
+#, python-format
 msgid "File not found: %s"
-msgstr "Datoteka nije pronađena: %s"
+msgstr ""
 
-msgid "File too large to open as text (max 1MB)."
-msgstr "Datoteka je prevelika za otvaranje kao tekst (maksimalno 1 MB)."
-
-msgid "File too large to open as text."
-msgstr "Datoteka je prevelika za otvaranje kao tekst."
-
+#: ../FileTransfer.py:96
 msgid "File transfer was cancelled by user"
-msgstr "Korisnik je otkazao prijenos datoteke"
+msgstr ""
 
+#: ../Console.py:181
+#, python-format
+msgid "File write error: '%s'"
+msgstr ""
+
+#: ../ui.py:517 ../ui.py:639 ../ui.py:1524 ../ui.py:1977
 msgid "File/Directory Status Information"
-msgstr "Informacije o statusu datoteke/direktorija"
+msgstr ""
 
+#: ../ui.py:191 ../ui.py:1407
 msgid "Filenames in header"
-msgstr "Imena datoteka u zaglavlju"
+msgstr ""
 
+#: ../ui.py:206
+msgid "Filter extension for 'My Extension' setting of 'Filter extension'. Use the extension name without a '.'."
+msgstr ""
+
+#: ../ui.py:207
 msgid "Filter extension, (*) appears in title"
-msgstr "Ekstenzija filtra, (*) pojavljuje se u naslovu"
+msgstr ""
 
+#: ../ui.py:207
 msgid "Filter visible file classes by extension."
-msgstr "Filtrirajte vidljive klase datoteka prema ekstenziji."
+msgstr ""
 
-msgid "for DATA LOSS OR DAMAGE !!!"
-msgstr "za GUBITAK ILI OŠTEĆENJE PODATAKA !!!"
-
-msgid "from dir"
-msgstr "od red"
-
+#: ../addons/key_actions.py:277
 msgid "GB"
-msgstr "GB"
+msgstr ""
 
+#: ../ui.py:660
 msgid "Go to bookmarked folder"
-msgstr "Idi na označenu mapu"
+msgstr ""
 
+#: ../ui.py:656
 msgid "Go to default directory"
-msgstr "Idi na zadani direktorij"
+msgstr ""
 
+#: ../addons/type_utils.py:120
 msgid "Go to end of file"
-msgstr "Idi na kraj datoteke"
+msgstr ""
 
+#: ../ui.py:655
 msgid "Go to parent directory"
-msgstr "Idite u nadređeni imenik"
+msgstr ""
 
+#: ../addons/type_utils.py:119
 msgid "Go to start of file"
-msgstr "Idi na početak datoteke"
+msgstr ""
 
+#: ../ui.py:2025
 msgid "Group:"
-msgstr "Skupina:"
+msgstr ""
 
-msgid "has been CHANGED! Do you want to save it?"
-msgstr "je PROMIJENJENO! Želite li ga spremiti?"
-
-msgid "Hide/Show"
-msgstr "Sakrij/prikaži"
-
+#: ../ui.py:211
 msgid "I/O priority for script execution"
-msgstr "I/O prioritet za izvršavanje skripte"
+msgstr ""
 
+#: ../ui.py:197
 msgid "If editing a file, you can set the cursor start position at end or begin of the line."
-msgstr "Ako uređujete datoteku, možete postaviti početnu poziciju kursora na kraju ili početku retka."
+msgstr ""
 
+#: ../ui.py:199 ../ui.py:1409
 msgid "In multi-selection mode moves cursor to next item after marking."
-msgstr "U načinu višestrukog odabira pomiče kursor na sljedeću stavku nakon označavanja."
+msgstr ""
 
+#: ../ui.py:2033
 msgid "Inode:"
-msgstr "Inod:"
+msgstr ""
 
+#: ../addons/type_utils.py:129
 msgid "Insert"
-msgstr "Umetnuti"
+msgstr ""
 
+#: ../addons/type_utils.py:118
 msgid "Insert line before current line"
-msgstr "Umetni redak prije trenutnog retka"
+msgstr ""
 
+#: ../addons/ipk.py:37
 msgid "Install"
-msgstr "Instalirati"
+msgstr ""
 
-msgid "install/unpack ipk Files"
-msgstr "instalirajte/otpakirajte ipk datoteke"
+#: ../addons/key_actions.py:550
+#, python-format
+msgid "Install '%s' and enable this operation"
+msgstr ""
 
+#: ../addons/ipk.py:59
 msgid "Installing Plugin ..."
-msgstr "Instaliranje dodatka..."
+msgstr ""
 
-msgid "Invert selection"
-msgstr "Obrnuti odabir"
-
+#: ../ui.py:1591
 msgid "Invert Selection"
-msgstr "Obrnuti odabir"
+msgstr ""
 
+#: ../ui.py:1506 ../ui.py:1523
+msgid "Invert selection"
+msgstr ""
+
+#: ../addons/key_actions.py:606
 msgid "It is not possible to calculate hashes on <List of Storage Devices>"
-msgstr "Nije moguće izračunati hashove na <List of Storage Devices>"
+msgstr ""
 
+#: ../addons/key_actions.py:247
 msgid "It is not possible to change the file mode of <List of Storage Devices>"
-msgstr "Nije moguće promijeniti način datoteke za <List of Storage Devices>"
+msgstr ""
 
+#: ../ui.py:1995
 msgid "It is not possible to get the file status of <List of Storage Devices>"
-msgstr "Nije moguće dobiti status datoteke <List of Storage Devices>"
+msgstr ""
 
+#: ../addons/key_actions.py:501
+#, python-format
+msgid "It is not possible to run '%s' on <List of Storage Devices>"
+msgstr ""
+
+#: ../ui.py:1083
+msgid "It's not possible to rename the filesystem root."
+msgstr ""
+
+#: ../addons/key_actions.py:277
 msgid "KB"
-msgstr "KB"
+msgstr ""
 
+#: ../ui.py:500
 msgid "Leave File Commander"
-msgstr "Napustite File Commander"
+msgstr ""
 
+#: ../ui.py:1511 ../ui.py:1531 ../ui.py:1532
 msgid "Leave multi-select mode"
-msgstr "Napustite način višestrukog odabira"
+msgstr ""
 
+#: ../ui.py:2042
 msgid "Link target:"
-msgstr "Cilj veze:"
+msgstr ""
 
+#: ../ui.py:2032
 msgid "Links:"
-msgstr "Linkovi:"
+msgstr ""
 
+#: ../FileList.py:460 ../FileList.py:464
 msgid "List of Storage Devices"
-msgstr "Popis uređaja za pohranu"
+msgstr ""
 
+#: ../FileList.py:191
+msgid "List of storage devices"
+msgstr ""
+
+#: ../Console.py:178
 msgid "Load"
-msgstr "Opterećenje"
+msgstr ""
 
-msgid "Make FileCommander accessible from the Extensions menu."
-msgstr "Učinite FileCommander dostupnim iz izbornika Extensions."
-
-msgid "Make FileCommander accessible from the main menu."
-msgstr "Učinite FileCommander dostupnim iz glavnog izbornika."
-
-msgid "manage local Files"
-msgstr "upravljanje lokalnim datotekama"
-
+#: ../addons/key_actions.py:277
 msgid "MB"
-msgstr "MB"
+msgstr ""
 
-msgid "MENU"
-msgstr "JELOVNIK"
+#: ../ui.py:186
+msgid "Make FileCommander accessible from the Extensions menu."
+msgstr ""
 
+#: ../ui.py:185
+msgid "Make FileCommander accessible from the main menu."
+msgstr ""
+
+#: ../addons/type_utils.py:121
 msgid "Menu..."
-msgstr "Jelovnik..."
+msgstr ""
 
+#: ../ui.py:2031
 msgid "Metadata changed:"
-msgstr "Metapodaci promijenjeni:"
+msgstr ""
 
+#: ../addons/key_actions.py:300
+#, python-format
 msgid "Mode %s (%04o)"
-msgstr "Način %s (%04o)"
+msgstr ""
 
+#: ../ui.py:2029
 msgid "Modified:"
-msgstr "Izmijenjeno:"
+msgstr ""
 
+#: ../ui.py:486 ../ui.py:1504
 msgid "Move"
-msgstr "Potez"
+msgstr ""
 
+#: ../ui.py:1813
+#, python-format
+msgid "Move %d element"
+msgid_plural "Move %d elements"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../ui.py:521 ../ui.py:1517
 msgid "Move down list"
-msgstr "Pomakni popis prema dolje"
+msgstr ""
 
-msgid "move file"
-msgstr "premjesti datoteku"
-
+#: ../ui.py:1049
 msgid "Move file"
-msgstr "Premjesti datoteku"
+msgstr ""
 
+#: ../ui.py:514 ../ui.py:636
 msgid "Move file/directory to target directory"
-msgstr "Premjesti datoteku/direktorij u ciljni direktorij"
+msgstr ""
 
+#: ../ui.py:1521
 msgid "Move files/directories to target directory"
-msgstr "Premjestite datoteke/direktorije u ciljni direktorij"
+msgstr ""
 
-msgid "move folder"
-msgstr "premjesti mapu"
-
+#: ../ui.py:1053
 msgid "Move folder"
-msgstr "Premjesti mapu"
+msgstr ""
 
+#: ../ui.py:199 ../ui.py:1409
 msgid "Move selector to next item"
-msgstr "Premjesti birač na sljedeću stavku"
+msgstr ""
 
+#: ../ui.py:1529
 msgid "Move selector to next item (on/off)"
-msgstr "Premjesti birač na sljedeću stavku (uključeno/isključeno)"
+msgstr ""
 
+#: ../ui.py:520 ../ui.py:1516
 msgid "Move up list"
-msgstr "Pomakni gore popis"
+msgstr ""
 
+#: ../ui.py:102
 msgid "Movie"
-msgstr "Film"
+msgstr ""
 
+#: ../ui.py:1426
 msgid "MultiSelection Settings"
-msgstr "Postavke višestrukog odabira"
+msgstr ""
 
+#: ../ui.py:102
 msgid "Music"
-msgstr "Glazba"
+msgstr ""
 
-msgid "My extension"
-msgstr "Moj nastavak"
-
+#: ../ui.py:102
 msgid "My Extension"
-msgstr "Moj nastavak"
+msgstr ""
 
-msgid "n"
-msgstr "n"
+#: ../ui.py:206
+msgid "My extension"
+msgstr ""
 
+#: ../ui.py:113 ../ui.py:118
 msgid "Name"
-msgstr "Ime"
+msgstr ""
 
+#: ../ui.py:114 ../ui.py:119
 msgid "Name reverse"
-msgstr "Ime naličje"
+msgstr ""
 
+#: ../ui.py:1233 ../ui.py:1746
 msgid "New folder"
-msgstr "Nova mapa"
+msgstr ""
 
-msgid "New symlink"
-msgstr "Nova simbolička veza"
-
-msgid "new.txt"
-msgstr "novo.txt"
-
+#: ../addons/key_actions.py:739 ../ui.py:103 ../ui.py:154 ../ui.py:155
 msgid "No"
-msgstr "Ne"
+msgstr ""
 
+#: ../addons/unarchiver.py:152
 msgid "No files found."
-msgstr "Nije pronađena nijedna datoteka."
+msgstr ""
 
+#: ../addons/key_actions.py:597
 msgid "No hash calculations configured"
-msgstr "Nema konfiguriranih hash izračuna"
+msgstr ""
 
+#: ../addons/key_actions.py:763
+#, python-format
+msgid "No viewer installed for this file type: %s"
+msgstr ""
+
+#: ../addons/key_actions.py:601
+#, python-format
 msgid "None of the hash programs for the hashes %s are available"
-msgstr "Niti jedan od hash programa za hash %s nije dostupan"
+msgstr ""
 
+#: ../addons/key_actions.py:255
 msgid "Not allowed with folders"
-msgstr "Nije dopušteno s mapama"
+msgstr ""
 
-msgid "nothing connected"
-msgstr "ništa povezano"
+#: ../ui.py:199 ../ui.py:1409
+msgid "Note - for switching this option in multi-selection mode you can use key '6' too."
+msgstr ""
 
+#: ../ui.py:208
+msgid "Note - independently of setting this item, there in list you can turn on/turn off counting and displaying directory content size with key '1'."
+msgstr ""
+
+#: ../ui.py:195
 msgid "Number of lines in script messages"
-msgstr "Broj redaka u porukama skripte"
+msgstr ""
 
+#: ../addons/unarchiver.py:75 ../addons/unarchiver.py:246
+#: ../addons/type_utils.py:370 ../ui.py:219 ../ui.py:1382
 msgid "OK"
-msgstr "U REDU"
+msgstr ""
 
+#: ../ui.py:2034
 msgid "On device:"
-msgstr "Na uređaju:"
+msgstr ""
 
-msgid "Open"
-msgstr "Otvoriti"
-
+#: ../ui.py:1509
 msgid "Open actions menu"
-msgstr "Otvorite izbornik radnji"
+msgstr ""
 
+#: ../ui.py:501
 msgid "Open settings/actions menu"
-msgstr "Otvorite izbornik postavki/radnji"
+msgstr ""
 
+#: ../plugin.py:41
 msgid "Open with File Commander"
-msgstr "Otvorite File Commanderom"
+msgstr ""
 
-msgid "or save the picture additionally to a file"
-msgstr "ili dodatno spremite sliku u datoteku"
-
+#: ../ui.py:214
 msgid "Original subtitles codepage"
-msgstr "Izvorna kodna stranica titlova"
+msgstr ""
 
+#: ../ui.py:214
 msgid "Original subtitles codepage for conversion to UTF-8."
-msgstr "Izvorna kodna stranica titlova za konverziju u UTF-8."
+msgstr ""
 
+#: ../addons/type_utils.py:243
 msgid "Original:"
-msgstr "Izvornik:"
+msgstr ""
 
+#: ../ui.py:2024
 msgid "Owner:"
-msgstr "Vlasnik:"
+msgstr ""
 
+#: ../ui.py:523 ../ui.py:1519
 msgid "Page down list"
-msgstr "Lista prema dolje"
+msgstr ""
 
+#: ../ui.py:522 ../ui.py:1518
 msgid "Page up list"
-msgstr "Lista prema gore"
+msgstr ""
 
+#: ../FileList.py:464
 msgid "Parent Directory"
-msgstr "Nadređeni imenik"
+msgstr ""
 
+#: ../FileList.py:195
+msgid "Parent directory"
+msgstr ""
+
+#: ../Console.py:155
+msgid "Path to save not exist: '/tmp/'"
+msgstr ""
+
+#: ../ui.py:2026
 msgid "Permissions:"
-msgstr "Dozvole:"
+msgstr ""
 
+#: ../ui.py:102
 msgid "Pictures"
-msgstr "Slike"
+msgstr ""
 
-msgid "play Files"
-msgstr "igrati datoteke"
-
+#: ../addons/key_actions.py:621
 msgid "Play folder"
-msgstr "Igraj mapu"
+msgstr ""
 
+#: ../addons/key_actions.py:621
 msgid "Play title"
-msgstr "Naslov reprodukcije"
+msgstr ""
 
-msgid "play/show Files"
-msgstr "reproduciraj/prikaži datoteke"
-
+#: ../ui.py:499
 msgid "Play/view/edit/install/extract/run file or enter directory"
-msgstr "Reproduciraj/pregledaj/uredi/instaliraj/ekstrahiraj/pokreni datoteku ili uđi u direktorij"
+msgstr ""
 
-msgid "Please enter file/folder name"
-msgstr "Unesite naziv datoteke/mape"
-
+#: ../ui.py:1233 ../ui.py:1746
 msgid "Please enter name of the new directory"
-msgstr "Unesite naziv novog imenika"
+msgstr ""
 
+#: ../ui.py:1142
 msgid "Please enter name of the new symlink"
-msgstr "Unesite naziv nove simboličke veze"
+msgstr ""
 
+#: ../addons/unrar.py:63
 msgid "Please enter password"
-msgstr "Molimo unesite lozinku"
+msgstr ""
 
+#: ../ui.py:1087
 msgid "Please enter the new directory name"
-msgstr "Unesite novi naziv direktorija"
+msgstr ""
 
+#: ../ui.py:1085
 msgid "Please enter the new file name"
-msgstr "Unesite novi naziv datoteke"
+msgstr ""
 
+#: ../addons/type_utils.py:430
 msgid "Please wait, Loading image."
-msgstr "Molimo pričekajte, učitavanje slike."
+msgstr ""
 
-msgid "Press OK or Exit to abort!"
-msgstr "Pritisnite OK ili Izlaz za prekid!"
+#: ../ui.py:1402
+msgid "Pre-fill first 'n' filename chars to virtual keyboard"
+msgstr ""
 
-msgid "python"
-msgstr "piton"
+#: ../ui.py:1404
+msgid "Pre-fill last 'n' filename chars to virtual keyboard"
+msgstr ""
 
+#: ../ui.py:204
+msgid "Press 'OK' and select from list or bookmarks directory for 'Go to default directory'. Eventually you can manage plugin's bookmarks here too."
+msgstr ""
+
+#: ../addons/key_actions.py:571
+#, python-format
+msgid ""
+"Program '%s' is installed.\n"
+"The package containing this program isn't known, so it can't be uninstalled."
+msgstr ""
+
+#: ../addons/key_actions.py:568
+#, python-format
+msgid ""
+"Program '%s' needs to be installed to run the '%s' action.\n"
+"Uninstall the '%s' package to uninstall the program?"
+msgstr ""
+
+#: ../addons/key_actions.py:493
+#, python-format
+msgid ""
+"Program '%s' needs to be installed to run this action.\n"
+"Install the '%s' package to install the program?"
+msgstr ""
+
+#: ../addons/key_actions.py:495
+#, python-format
+msgid ""
+"Program '%s' not installed.\n"
+"The package containing this program isn't known."
+msgstr ""
+
+#: ../ui.py:102
 msgid "Records"
-msgstr "Zapisi"
+msgstr ""
 
+#: ../ui.py:506 ../ui.py:641 ../ui.py:1525
 msgid "Refresh screen"
-msgstr "Osvježi zaslon"
+msgstr ""
 
+#: ../addons/key_actions.py:82
 msgid "Regular file"
-msgstr "Obična datoteka"
+msgstr ""
 
+#: ../ui.py:678
 msgid "Remove current folder from bookmarks"
-msgstr "Ukloni trenutnu mapu iz oznaka"
+msgstr ""
 
+#: ../ui.py:1621
+#, python-format
 msgid "Remove from selection (%s)"
-msgstr "Ukloni iz odabira (%s)"
+msgstr ""
 
+#: ../ui.py:674
 msgid "Remove selected folder from bookmarks"
-msgstr "Ukloni odabranu mapu iz oznaka"
+msgstr ""
 
+#: ../ui.py:488
 msgid "Rename"
-msgstr "Preimenovati"
+msgstr ""
 
-msgid "Rename file"
-msgstr "Preimenuj datoteku"
-
+#: ../ui.py:508 ../ui.py:516 ../ui.py:630
 msgid "Rename file/directory"
-msgstr "Preimenuj datoteku/direktorij"
+msgstr ""
 
-msgid "Restart"
-msgstr "Ponovno pokretanje"
-
+#: ../ui.py:493 ../ui.py:495
 msgid "Reverse left file sorting"
-msgstr "Obrnuto lijevo sortiranje datoteka"
+msgstr ""
 
+#: ../ui.py:492 ../ui.py:496
 msgid "Reverse right file sorting"
-msgstr "Obrnuto desno sortiranje datoteka"
+msgstr ""
 
+#: ../addons/key_actions.py:547
+#, python-format
+msgid "Run '%s' command"
+msgstr ""
+
+#: ../addons/key_actions.py:157 ../addons/key_actions.py:160
+#: ../addons/key_actions.py:174 ../addons/key_actions.py:402
+#: ../addons/key_actions.py:461 ../TaskList.py:76 ../ui.py:563 ../ui.py:876
 msgid "Run script"
-msgstr "Pokreni skriptu"
+msgstr ""
 
+#: ../addons/key_actions.py:402
 msgid "Run script in background"
-msgstr "Pokreni skriptu u pozadini"
+msgstr ""
 
+#: ../addons/key_actions.py:406
 msgid "Run script with optional parameter"
-msgstr "Pokreni skriptu s izbornim parametrom"
+msgstr ""
 
+#: ../addons/key_actions.py:407
 msgid "Run script with optional parameter in background"
-msgstr "Pokreni skriptu s izbornim parametrom u pozadini"
+msgstr ""
 
-msgid "s"
-msgstr "s"
+#: ../Console.py:84
+msgid "Save"
+msgstr ""
 
+#: ../ui.py:189
 msgid "Save cursor position"
-msgstr "Spremi poziciju kursora"
+msgstr ""
 
+#: ../ui.py:189
 msgid "Save cursor position in active panel."
-msgstr "Spremi položaj kursora u aktivnoj ploči."
+msgstr ""
 
+#: ../ui.py:187
 msgid "Save left folder on exit"
-msgstr "Spremi lijevu mapu na izlazu"
+msgstr ""
 
+#: ../ui.py:188
 msgid "Save right folder on exit"
-msgstr "Spremi desnu mapu na izlazu"
+msgstr ""
 
+#: ../Console.py:142
+#, python-format
+msgid ""
+"Save the commands and the output to a file?\n"
+"('%s')"
+msgstr ""
+
+#: ../ui.py:187
 msgid "Save the left directory list location on exit."
-msgstr "Spremite lijevu lokaciju popisa direktorija pri izlazu."
+msgstr ""
 
+#: ../ui.py:188
 msgid "Save the right folder list location on exit."
-msgstr "Spremite pravu lokaciju popisa mapa na izlazu."
+msgstr ""
 
+#: ../addons/key_actions.py:415
+#, python-format
+msgid "Script '%s' must have read permission to be able to run it"
+msgstr ""
+
+#: ../ui.py:1399
 msgid "Search in group selection by"
-msgstr "Traži u grupnom odabiru prema"
+msgstr ""
 
+#: ../addons/type_utils.py:154
 msgid "Search text"
-msgstr "Traži tekst"
+msgstr ""
 
+#: ../addons/type_utils.py:340
+#, python-format
 msgid "Search text (%s):"
-msgstr "Traži tekst (%s):"
+msgstr ""
 
+#: ../addons/type_utils.py:154
+#, python-format
 msgid "Search text in file (%s)."
-msgstr "Traži tekst u datoteci (%s)."
+msgstr ""
 
+#: ../ui.py:1510
 msgid "Select (source list) or enter directory (target list)"
-msgstr "Odaberite (izvorni popis) ili unesite direktorij (ciljni popis)"
+msgstr ""
 
-msgid "Select a path"
-msgstr "Odaberite put"
-
-msgid "Select action:"
-msgstr "Odaberite radnju:"
-
+#: ../ui.py:1588
 msgid "Select All"
-msgstr "Odaberite sve"
+msgstr ""
 
+#: ../ui.py:733
+msgid "Select a path"
+msgstr ""
+
+#: ../addons/type_utils.py:158
+msgid "Select action:"
+msgstr ""
+
+#: ../ui.py:1527
 msgid "Select group"
-msgstr "Odaberite grupu"
+msgstr ""
 
+#: ../ui.py:1586
 msgid "Select group..."
-msgstr "Odaberite grupu..."
+msgstr ""
 
+#: ../ui.py:681 ../ui.py:1594
 msgid "Select operation:"
-msgstr "Odaberite operaciju:"
+msgstr ""
 
+#: ../ui.py:178
 msgid "Select your personal settings:"
-msgstr "Odaberite svoje osobne postavke:"
+msgstr ""
 
+#: ../addons/key_actions.py:252
 msgid "Set archive mode (644)"
-msgstr "Postavi način arhiviranja (644)"
+msgstr ""
 
+#: ../addons/key_actions.py:252
 msgid "Set executable mode (755)"
-msgstr "Postavi izvršni način rada (755)"
+msgstr ""
 
+#: ../ui.py:195
+msgid "Set for 'stout' and 'sterr' the number of lines in script info or script error messages."
+msgstr ""
+
+#: ../ui.py:1405
 msgid "Sets whether to distinguish between uper case and lower case for searching."
-msgstr "Postavlja hoće li se prilikom pretraživanja razlikovati velika i mala slova."
+msgstr ""
 
+#: ../ui.py:231
 msgid "Settings"
-msgstr "postavke"
+msgstr ""
 
+#: ../addons/type_utils.py:156 ../ui.py:659 ../ui.py:1592
 msgid "Settings..."
-msgstr "Postavke..."
+msgstr ""
 
-msgid "shell"
-msgstr "ljuska"
+#: ../addons/key_actions.py:746
+#, python-format
+msgid ""
+"Show '%s' as picture%s?\n"
+"The current service must be interrupted!"
+msgstr ""
 
-msgid "Show as Picture (press any key to close)"
-msgstr "Prikaži kao sliku (pritisnite bilo koju tipku za zatvaranje)"
+#: ../ui.py:192
+msgid "Show '..' and the receiver name instead of 'Parent directory' and 'List of storage devices'."
+msgstr ""
 
-msgid "Show contents of ipk file"
-msgstr "Prikaži sadržaj ipk datoteke"
-
-msgid "Show contents of rar file"
-msgstr "Prikaži sadržaj rar datoteke"
-
-msgid "Show contents of tar or compressed tar file"
-msgstr "Prikaži sadržaj tar ili komprimirane tar datoteke"
-
-msgid "Show contents of zip file"
-msgstr "Prikaži sadržaj zip datoteke"
-
-msgid "Show directories first"
-msgstr "Prvo prikaži imenike"
-
-msgid "Show directories on first or last positions in panel (to apply the changes FileCommander must be restarted)."
-msgstr "Prikaži direktorije na prvim ili zadnjim pozicijama u ploči (za primjenu promjena FileCommander se mora ponovno pokrenuti)."
-
-msgid "Show image information"
-msgstr "Prikaži informacije o slici"
-
-msgid "Show next picture"
-msgstr "Prikaži sljedeću sliku"
-
-msgid "Show previous picture"
-msgstr "Prikaži prethodnu sliku"
-
+#: ../ui.py:194
 msgid "Show Script completed message"
-msgstr "Prikaži poruku o dovršenoj skripti"
+msgstr ""
 
+#: ../ui.py:193
+msgid "Show Task's completed message"
+msgstr ""
+
+#: ../addons/key_actions.py:740
+msgid "Show as Picture (press any key to close)"
+msgstr ""
+
+#: ../addons/key_actions.py:744
+#, python-format
+msgid "Show as Picture and save as file ('%s')"
+msgstr ""
+
+#: ../addons/ipk.py:36
+msgid "Show contents of ipk file"
+msgstr ""
+
+#: ../addons/unrar.py:30
+msgid "Show contents of rar file"
+msgstr ""
+
+#: ../addons/tar.py:21
+msgid "Show contents of tar or compressed tar file"
+msgstr ""
+
+#: ../addons/unzip.py:26
+msgid "Show contents of zip file"
+msgstr ""
+
+#: ../ui.py:190
+msgid "Show directories first"
+msgstr ""
+
+#: ../ui.py:190
+msgid "Show directories on first or last positions in panel (to apply the changes FileCommander must be restarted)."
+msgstr ""
+
+#: ../addons/type_utils.py:424
+msgid "Show image information"
+msgstr ""
+
+#: ../ui.py:193
+msgid "Show message if FileCommander is not running and all Task's are completed."
+msgstr ""
+
+#: ../ui.py:194
+msgid "Show message if a background script ends successfully. Has 'stout', then this is displayed as additional info."
+msgstr ""
+
+#: ../addons/type_utils.py:422
+msgid "Show next picture"
+msgstr ""
+
+#: ../addons/type_utils.py:421
+msgid "Show previous picture"
+msgstr ""
+
+#: ../ui.py:511 ../ui.py:642 ../ui.py:1530
 msgid "Show task list"
-msgstr "Prikaži popis zadataka"
+msgstr ""
 
+#: ../ui.py:196
 msgid "Show unknown extension as text"
-msgstr "Prikaži nepoznato proširenje kao tekst"
+msgstr ""
 
+#: ../ui.py:196
+msgid "Show unknown file extensions with 'Addon File-Viewer'."
+msgstr ""
+
+#: ../ui.py:122
 msgid "Size"
-msgstr "Veličina"
+msgstr ""
 
+#: ../ui.py:123
 msgid "Size reverse"
-msgstr "Veličina obrnuto"
+msgstr ""
 
+#: ../ui.py:2028
 msgid "Size:"
-msgstr "Veličina:"
+msgstr ""
 
+#: ../addons/key_actions.py:80
 msgid "Socket"
-msgstr "Utičnica"
+msgstr ""
 
+#: ../ui.py:524
 msgid "Sorting left files by name, date or size"
-msgstr "Sortiranje preostalih datoteka prema nazivu, datumu ili veličini"
+msgstr ""
 
+#: ../ui.py:527
 msgid "Sorting right files by name, date or size"
-msgstr "Razvrstavanje pravih datoteka prema nazivu, datumu ili veličini"
+msgstr ""
 
-msgid "start title"
-msgstr "početni naslov"
-
+#: ../addons/type_utils.py:423
 msgid "Start/stop slide show"
-msgstr "Pokretanje/zaustavljanje dijaprojekcije"
+msgstr ""
 
-msgid "starts with..."
-msgstr "počinje sa..."
-
+#: ../ui.py:730
 msgid "Storage devices"
-msgstr "Uređaji za pohranu podataka"
+msgstr ""
 
+#: ../ui.py:209
 msgid "Swap buttons for reverse file sorting"
-msgstr "Gumbi za promjenu za obrnuto sortiranje datoteka"
+msgstr ""
 
+#: ../ui.py:198
 msgid "Swap buttons right/left with channel +/- or the channel button changed always the side."
-msgstr "Zamijenite gumbe desno/lijevo s kanalom +/- ili je gumb kanala uvijek promijenjen na stranu."
+msgstr ""
 
+#: ../addons/key_actions.py:81
 msgid "Symbolic link"
-msgstr "Simbolička veza"
+msgstr ""
 
-msgid "Symlink to"
-msgstr "Simbolna veza na"
+#: ../ui.py:1182
+msgid "Symlink to "
+msgstr ""
 
-msgid "Task list"
-msgstr "Popis zadataka"
-
+#: ../addons/key_actions.py:281
 msgid "TB"
-msgstr "TBC"
+msgstr ""
 
+#: ../TaskList.py:88
+msgid "Task list"
+msgstr ""
+
+#: ../addons/type_utils.py:337
 msgid "Text not found."
-msgstr "Tekst nije pronađen."
+msgstr ""
 
+#: ../addons/type_utils.py:365
 msgid "Text searching as case sensitive or case insensitive."
-msgstr "Pretraživanje teksta osjetljivo na velika ili mala slova."
+msgstr ""
 
-msgid "The authors are NOT RESPONSIBLE"
-msgstr "Autori NE NOSE ODGOVORNOST"
-
+#: ../addons/type_utils.py:460
 msgid "The Image Viewer component of the File Commander requires the PicturePlayer extension. Install PicturePlayer to enable this operation."
-msgstr "Komponenta Image Viewer File Commandera zahtijeva proširenje PicturePlayer. Instalirajte PicturePlayer da omogućite ovu operaciju."
+msgstr ""
 
+#: ../addons/type_utils.py:174
+msgid "The authors are NOT RESPONSIBLE"
+msgstr ""
+
+#: ../addons/key_actions.py:804
+msgid ""
+"The function has been interrupted.\n"
+"Don't press any key until the picture from mvi-file is displayed!"
+msgstr ""
+
+#: ../addons/key_actions.py:610
+msgid "The hash of a directory can't be calculated."
+msgstr ""
+
+#: ../addons/type_utils.py:245
 msgid "This line is not editable!"
-msgstr "Ovaj redak nije moguće uređivati!"
+msgstr ""
 
+#: ../ui.py:213
 msgid "Time between slides in image viewer slideshow."
-msgstr "Vrijeme između slajdova u dijaprojekciji preglednika slika."
+msgstr ""
 
+#: ../ui.py:213
 msgid "Time for Slideshow"
-msgstr "Vrijeme je za prezentaciju"
+msgstr ""
 
-msgid "to dir"
-msgstr "do dir"
-
+#: ../addons/type_utils.py:123
 msgid "To next found text"
-msgstr "Na sljedeći pronađeni tekst"
+msgstr ""
 
+#: ../addons/type_utils.py:122
 msgid "To previous found text"
-msgstr "Na prethodni pronađeni tekst"
+msgstr ""
 
+#: ../ui.py:1208
 msgid "Type the name for the new file"
-msgstr "Upišite naziv za novu datoteku"
+msgstr ""
 
+#: ../ui.py:2023
 msgid "Type:"
-msgstr "Tip:"
+msgstr ""
 
+#: ../addons/key_actions.py:592
+#, python-format
+msgid "Uninstall '%s' package and disable '%s'"
+msgstr ""
+
+#: ../addons/key_actions.py:87
 msgid "Unknown"
-msgstr "Nepoznato"
+msgstr ""
 
-msgid "Unknown file type. Open as text?"
-msgstr "Nepoznata vrsta datoteke. Otvoriti kao tekst?"
-
+#: ../addons/key_actions.py:133
+#, python-format
 msgid "Unknown group: %d"
-msgstr "Nepoznata grupa: %d"
+msgstr ""
 
+#: ../addons/key_actions.py:125
+#, python-format
 msgid "Unknown user: %d"
-msgstr "Nepoznati korisnik: %d"
+msgstr ""
 
-msgid "unpack archives"
-msgstr "raspakirati arhive"
-
-msgid "unpack gzip Files"
-msgstr "raspakirajte gzip datoteke"
-
-msgid "unpack Rar Files"
-msgstr "raspakirajte Rar datoteke"
-
-msgid "unpack tar/compressed tar Files"
-msgstr "raspakirajte tar/komprimirane tar datoteke"
-
+#: ../addons/unrar.py:32 ../addons/unrar.py:33 ../addons/unzip.py:28
+#: ../addons/unzip.py:29 ../addons/tar.py:23 ../addons/tar.py:24
+#: ../addons/gz.py:27 ../addons/gz.py:28
+#, python-format
 msgid "Unpack to %s"
-msgstr "Raspakirajte u %s"
+msgstr ""
 
+#: ../addons/unrar.py:31 ../addons/unzip.py:27 ../addons/tar.py:22
+#: ../addons/gz.py:26
 msgid "Unpack to current folder"
-msgstr "Raspakirajte u trenutnu mapu"
+msgstr ""
 
-msgid "unpack zip Files"
-msgstr "raspakirajte zip datoteke"
+#: ../ui.py:209
+msgid "Useful if remote controller having 'pause' button left to 'stop' (to apply the changes FileCommander must be restarted)."
+msgstr ""
 
-msgid "Unsupported archive type."
-msgstr "Nepodržana vrsta arhive."
-
-msgid "v"
-msgstr "v"
-
+#: ../ui.py:509 ../ui.py:633
 msgid "View or edit file (if size < 1MB)"
-msgstr "Pregledajte ili uredite datoteku (ako je veličina < 1 MB)"
+msgstr ""
 
+#: ../addons/key_actions.py:402 ../addons/key_actions.py:404
+#, python-format
 msgid "View or edit this %s script"
-msgstr "Pogledajte ili uredite ovu %s skriptu"
+msgstr ""
 
+#: ../addons/type_utils.py:173
 msgid "WARNING!"
-msgstr "UPOZORENJE!"
+msgstr ""
 
+#: ../addons/key_actions.py:622
 msgid "What do you want to play?\n"
-msgstr "Što želite igrati?\n"
+msgstr ""
 
-msgid "without"
-msgstr "bez"
-
+#: ../ui.py:103
 msgid "Yes"
-msgstr "Da"
+msgstr ""
 
+#: ../ui.py:1402
 msgid "You can set the number of letters from the beginning of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-msgstr "Možete postaviti broj slova od početka trenutnog naziva datoteke kao teksta unaprijed ispunjenog u virtualnu tipkovnicu za lakši unos putem grupnog odabira."
+msgstr ""
 
+#: ../ui.py:1404
 msgid "You can set the number of letters from the end of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-msgstr "Možete postaviti broj slova s ​​kraja naziva trenutne datoteke kao tekst unaprijed ispunjen u virtualnu tipkovnicu za lakši unos putem grupnog odabira."
+msgstr ""
 
+#: ../ui.py:1400
 msgid "You can set what will group selection use - start of title, end of title or contains in title."
-msgstr "Možete postaviti što će grupni odabir koristiti - početak naslova, kraj naslova ili sadržaj u naslovu."
+msgstr ""
 
+#: ../addons/key_actions.py:523
+#, python-format
+msgid "You can't usefully run '%s' on '%s'."
+msgstr ""
+
+#: ../addons/key_actions.py:506
+#, python-format
+msgid "You can't usefully run '%s' on a directory."
+msgstr ""
+
+#: ../ui.py:274
+#, python-format
+msgid "[D]%s%s[F]%s%s"
+msgstr ""
+
+#: ../addons/type_utils.py:154 ../addons/type_utils.py:340
+msgid "case insensitive"
+msgstr ""
+
+#: ../addons/type_utils.py:154 ../addons/type_utils.py:340
+msgid "case sensitive"
+msgstr ""
+
+#: ../ui.py:148
+msgid "contains in title"
+msgstr ""
+
+#: ../ui.py:1617
+msgid "contains..."
+msgstr ""
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1004 ../ui.py:1846
+msgid "copy file"
+msgstr ""
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1006 ../ui.py:1844
+msgid "copy folder"
+msgstr ""
+
+#: ../ui.py:1198
+msgid "create symlink ..."
+msgstr ""
+
+#: ../ui.py:270 ../ui.py:271
+msgid "d"
+msgstr ""
+
+#: ../ui.py:148
+msgid "end title"
+msgstr ""
+
+#: ../ui.py:1615
+msgid "ends with..."
+msgstr ""
+
+#: ../addons/type_utils.py:175
+msgid "for DATA LOSS OR DAMAGE !!!"
+msgstr ""
+
+#: ../ui.py:992 ../ui.py:1021 ../ui.py:1054 ../ui.py:1779 ../ui.py:1814
+#: ../ui.py:1849
+msgid "from dir"
+msgstr ""
+
+#: ../addons/type_utils.py:172
+msgid "has been CHANGED! Do you want to save it?"
+msgstr ""
+
+#: ../Console.py:29
+msgid "hide"
+msgstr ""
+
+#: ../addons/key_actions.py:307
+#, python-format
+msgid "in %s selected file"
+msgid_plural "in %s selected files"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../addons/ipk.py:25
+msgid "install/unpack ipk Files"
+msgstr ""
+
+#: ../plugin.py:15
+msgid "manage local Files"
+msgstr ""
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1068 ../ui.py:1811
+msgid "move file"
+msgstr ""
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1070
+msgid "move folder"
+msgstr ""
+
+#: ../ui.py:270 ../ui.py:271
+msgid "n"
+msgstr ""
+
+#: ../ui.py:1208
+msgid "new.txt"
+msgstr ""
+
+#: ../FileList.py:237
+msgid "nothing connected"
+msgstr ""
+
+#: ../addons/key_actions.py:69
+msgid "play Files"
+msgstr ""
+
+#: ../addons/type_utils.py:43
+msgid "play/show Files"
+msgstr ""
+
+#: ../addons/key_actions.py:399
+msgid "python"
+msgstr ""
+
+#: ../ui.py:270 ../ui.py:271
+msgid "s"
+msgstr ""
+
+#: ../addons/key_actions.py:154
+msgid "script 'sterr':"
+msgstr ""
+
+#: ../addons/key_actions.py:152
+msgid "script 'stout':"
+msgstr ""
+
+#: ../addons/key_actions.py:401
+msgid "shell"
+msgstr ""
+
+#: ../ui.py:148
+msgid "start title"
+msgstr ""
+
+#: ../ui.py:1613
+msgid "starts with..."
+msgstr ""
+
+#: ../ui.py:992 ../ui.py:1054 ../ui.py:1814 ../ui.py:1849
+msgid "to dir"
+msgstr ""
+
+#: ../addons/unrar.py:16
+msgid "unpack Rar Files"
+msgstr ""
+
+#: ../addons/unarchiver.py:21
+msgid "unpack archives"
+msgstr ""
+
+#: ../addons/gz.py:17
+msgid "unpack gzip Files"
+msgstr ""
+
+#: ../addons/tar.py:12
+msgid "unpack tar/compressed tar Files"
+msgstr ""
+
+#: ../addons/unzip.py:17
+msgid "unpack zip Files"
+msgstr ""
+
+#: ../ui.py:67
+msgid "v"
+msgstr ""
+
+#: ../ui.py:102
+msgid "without"
+msgstr ""

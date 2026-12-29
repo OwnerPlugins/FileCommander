@@ -1,1050 +1,1730 @@
-# el translations
-# Copyright (C) 2026 Lululla Team
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: el <ekekaz@gmail.com>\n"
-"Language: el\n"
+"Project-Id-Version: FileCommander plugin official Greek translation\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-31 13:56+0100\n"
+"PO-Revision-Date: 2019-08-06 20:54+0200\n"
+"Last-Translator: MCelliotG <mcelliotg@gmail.com>\n"
+"Language-Team: \n"
+"Language: el_GR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.2.3\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "- file exist! Overwrite"
-msgstr "- υπάρχει αρχείο! Αντικατάσταση"
+#: ../addons/key_actions.py:408
+#, python-format
+msgid ""
+"\n"
+"optional parameter:\n"
+"%s"
+msgstr ""
+"\n"
+"προαιρετική παράμετρος:\n"
+"%s"
 
-msgid "- folder exist! Overwrite"
-msgstr "- Ο φάκελος υπάρχει! Αντικατάσταση"
+#: ../addons/key_actions.py:174
+#, python-format
+msgid " ('%s') finished successefully."
+msgstr " ('%s') ολοκληρώθηκε επιτυχώς."
 
-msgid "?"
-msgstr "?"
+#: ../addons/key_actions.py:160
+#, python-format
+msgid " ('%s') finished with error messages."
+msgstr " ('%s') ολοκληρώθηκε με μηνύματα σφάλματος."
 
-msgid "(Selectmode)"
-msgstr "(Επιλογή λειτουργίας)"
+#: ../addons/key_actions.py:157
+#, python-format
+msgid " ('%s') finished with error number [%d]."
+msgstr " ('%s') ολοκληρώθηκε με αριθμό σφάλματος [%d]."
 
-msgid "[D]%s%s[F]%s%s"
-msgstr "[D]%s%s[F]%s%s"
+#: ../ui.py:1812 ../ui.py:1847
+#, fuzzy, python-format
+msgid " - %d element exist! Overwrite"
+msgid_plural " - %d elements exist! Overwrite"
+msgstr[0] " - Υπάρχουν %d στοιχεία! Αντικατάσταση"
+msgstr[1] " - Υπάρχουν %d στοιχεία! Αντικατάσταση"
 
-msgid "\noptional parameter:\n%s"
-msgstr "\nπροαιρετική παράμετρος:\n%s"
+#: ../ui.py:986 ../ui.py:1048
+msgid " - file exist! Overwrite"
+msgstr " - το αρχείο υπάρχει! Αντικατάσταση"
 
+#: ../ui.py:990 ../ui.py:1052
+msgid " - folder exist! Overwrite"
+msgstr " - ο φάκελος υπάρχει! Αντικατάσταση"
+
+#: ../addons/key_actions.py:745
+msgid " or save the picture additionally to a file"
+msgstr " ή αποθήκευση επιπρόσθετα της εικόνας σε αρχείο"
+
+#: ../ui.py:312
+#, python-format
 msgid "%d GB"
-msgstr "%d GB"
+msgstr ""
 
-msgid "%d kB"
-msgstr "%d kB"
-
+#: ../ui.py:310
+#, python-format
 msgid "%d MB"
-msgstr "%d MB"
+msgstr ""
 
+#: ../ui.py:308
+#, python-format
+msgid "%d kB"
+msgstr ""
+
+#: ../addons/key_actions.py:139
 msgid "%d.%m.%Y, %H:%M:%S"
-msgstr "%d.%m.%Y, %H:%M:%S"
+msgstr ""
 
+#: ../addons/key_actions.py:351
+#, python-format
 msgid "%s"
-msgstr "%μικρό"
+msgstr "%s"
 
-msgid "%s - extraction errors."
-msgstr "%s - σφάλματα εξαγωγής."
-
+#: ../ui.py:2026
+#, python-format
 msgid "%s (%04o)"
 msgstr "%s (%04o)"
 
+#: ../addons/key_actions.py:334 ../addons/key_actions.py:352
+#: ../addons/key_actions.py:353 ../addons/key_actions.py:354
+#, python-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
+#: ../addons/unarchiver.py:189
+#, python-format
+msgid "%s - extraction errors."
+msgstr "%s - σφάλματα εξαγωγής."
+
+#: ../addons/unrar.py:63
+#, python-format
 msgid "%s is password protected."
-msgstr "Το %s προστατεύεται με κωδικό πρόσβασης."
+msgstr "Το %s προστατεύεται με κωδικό."
 
+#: ../addons/unarchiver.py:200
+#, python-format
 msgid "%s successfully extracted."
-msgstr "%s εξήχθη με επιτυχία."
+msgstr "Το %s εξάχθηκε επιτυχώς."
 
+#: ../addons/key_actions.py:447 ../addons/key_actions.py:751
+#, python-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
+#: ../addons/key_actions.py:552
+#, python-format
+msgid "'%s' not installed and no known package"
+msgstr "Το '%s' δεν έχει εγκατασταθεί και δεν είναι γνωστό πακέτο"
+
+#: ../ui.py:200 ../ui.py:1408
+msgid "'Group selection' and 'Invert selection' in Multiselection mode can work with directories too."
+msgstr ""
+
+#: ../ui.py:555
+#, fuzzy, python-format
+msgid "(%d job)"
+msgid_plural "(%d jobs)"
+msgstr[0] "(%d εργασίες)"
+msgstr[1] "(%d εργασίες)"
+
+#: ../ui.py:1544
+msgid "(Selectmode)"
+msgstr "(Λειτουργία επιλογής)"
+
+#: ../ui.py:1272 ../ui.py:1873
 msgid "<Receiver>"
-msgstr "<Δέκτης>"
+msgstr ""
 
+#: ../addons/key_actions.py:99
+msgid "?"
+msgstr ";"
+
+#: ../ui.py:2030
 msgid "Accessed:"
-msgstr "Πρόσβαση:"
+msgstr "Έγινε πρόσβαση σε:"
 
+#: ../ui.py:1513 ../ui.py:1515
 msgid "Activate left-hand file list as multi-select source"
-msgstr "Ενεργοποιήστε την αριστερή λίστα αρχείων ως πηγή πολλαπλής επιλογής"
+msgstr "Ενεργοποίηση αριστερού αρχείου ως πηγή πολλαπλής επιλογής"
 
+#: ../ui.py:503 ../ui.py:505
 msgid "Activate left-hand file list as source"
-msgstr "Ενεργοποιήστε την αριστερή λίστα αρχείων ως πηγή"
+msgstr "Ενεργοποίηση αριστερού αρχείου ως πηγή"
 
+#: ../ui.py:1512 ../ui.py:1514
 msgid "Activate right-hand file list as multi-select source"
-msgstr "Ενεργοποιήστε τη δεξιά λίστα αρχείων ως πηγή πολλαπλής επιλογής"
+msgstr "Ενεργοποίηση δεξιού αρχείου ως πηγή πολλαπλής επιλογής"
 
+#: ../ui.py:502 ../ui.py:504
 msgid "Activate right-hand file list as source"
-msgstr "Ενεργοποιήστε τη δεξιά λίστα αρχείων ως πηγή"
+msgstr "Ενεργοποίηση δεξιού αρχείου ως πηγή"
 
+#: ../ui.py:678
 msgid "Add current folder to bookmarks"
 msgstr "Προσθήκη τρέχοντος φακέλου στους σελιδοδείκτες"
 
+#: ../ui.py:186
 msgid "Add plugin to Extensions menu"
-msgstr "Προσθήκη προσθήκης στο μενού Επεκτάσεις"
+msgstr "Προσθήκη στο μενού επεκτάσεων"
 
+#: ../ui.py:185
 msgid "Add plugin to main menu"
-msgstr "Προσθήκη προσθήκης στο κύριο μενού"
+msgstr "Προσθήκη πρόσθετου στο κύριο μενού"
 
+#: ../ui.py:674
 msgid "Add selected folder to bookmarks"
 msgstr "Προσθήκη επιλεγμένου φακέλου στους σελιδοδείκτες"
 
+#: ../ui.py:1619
+#, python-format
 msgid "Add to selection (%s)"
-msgstr "Προσθήκη στην επιλογή (%s)"
+msgstr ""
 
+#: ../ui.py:154 ../ui.py:155
 msgid "All"
-msgstr "Ολοι"
+msgstr ""
 
+#: ../ui.py:205 ../ui.py:1410
 msgid "All files in the directory with the same name as the selected movie will be copied or moved too."
-msgstr "Όλα τα αρχεία στον κατάλογο με το ίδιο όνομα με την επιλεγμένη ταινία θα αντιγραφούν ή θα μετακινηθούν επίσης."
+msgstr ""
 
+#: ../ui.py:205 ../ui.py:1410
+#, fuzzy
 msgid "All movie extensions"
-msgstr "Όλες οι επεκτάσεις ταινιών"
+msgstr "Η επέκτασή μου"
 
+#: ../addons/key_actions.py:277 ../addons/key_actions.py:298
+#: ../addons/key_actions.py:305 ../addons/key_actions.py:348
+#: ../addons/key_actions.py:353 ../addons/key_actions.py:354
 msgid "B"
-msgstr "σι"
+msgstr ""
 
+#: ../addons/key_actions.py:83
 msgid "Block device"
-msgstr "Αποκλεισμός συσκευής"
+msgstr "Μπλοκάρισμα συσκευής"
 
+#: ../ui.py:210
+msgid "CPU priority for script execution"
+msgstr "Προτεραιότητα CPU για εκτέλεση script"
+
+#: ../ui.py:645
 msgid "Calculate file checksums"
-msgstr "Υπολογίστε τα αθροίσματα ελέγχου αρχείων"
+msgstr "Υπολογισμός συνόλου ελέγχου αρχείου"
 
+#: ../ui.py:212
+#, fuzzy
 msgid "Calculates file checksums."
-msgstr "Υπολογίζει αθροίσματα ελέγχου αρχείων."
+msgstr "Υπολογισμός συνόλου ελέγχου αρχείου"
 
-msgid "Can not run %s: %s.\n%s may be in a plugin that is not installed."
-msgstr "Δεν είναι δυνατή η εκτέλεση του %s: %s.\n%s ενδέχεται να βρίσκεται σε μια προσθήκη που δεν είναι εγκατεστημένη."
+#: ../ui.py:208
+msgid "Calculates the size of directory contents for 'Info'."
+msgstr ""
 
+#: ../addons/unarchiver.py:143 ../addons/unrar.py:52
+#, python-format
+msgid ""
+"Can not run %s: %s.\n"
+"%s may be in a plugin that is not installed."
+msgstr ""
+"Αδυναμία εκτέλεσης του %s: %s.\n"
+"Το %s μπορεί να βρίσκεται σε ένα μη εγκατεστημένο πρόσθετο."
+
+#: ../ui.py:2046
+#, python-format
+msgid "Can't read link contents: %s"
+msgstr "Αδυναμία ανάγνωσης περιεχομένων: %s"
+
+#: ../Console.py:28 ../addons/unarchiver.py:74 ../addons/unarchiver.py:245
+#: ../addons/key_actions.py:252 ../addons/key_actions.py:402
+#: ../addons/key_actions.py:621 ../addons/type_utils.py:369 ../ui.py:218
+#: ../ui.py:1381
 msgid "Cancel"
-msgstr "Ματαίωση"
+msgstr "Ακύρωση"
 
+#: ../Console.py:131
 msgid "Cancel execution?"
 msgstr "Ακύρωση εκτέλεσης;"
 
-msgid "Cannot create target directory."
-msgstr "Δεν είναι δυνατή η δημιουργία καταλόγου προορισμού."
-
-msgid "Cannot open image. Open as text?"
-msgstr "Δεν είναι δυνατό το άνοιγμα της εικόνας. Άνοιγμα ως κείμενο;"
-
-msgid "Cannot play file."
-msgstr "Δεν είναι δυνατή η αναπαραγωγή του αρχείου."
-
-msgid "Cannot read file: %s"
-msgstr "Δεν είναι δυνατή η ανάγνωση του αρχείου: %s"
-
-msgid "case insensitive"
-msgstr "χωρίς διάκριση πεζών-κεφαλαίων"
-
-msgid "case sensitive"
-msgstr "διάκριση πεζών-κεφαλαίων"
-
+#: ../addons/type_utils.py:365
 msgid "Case sensitive search"
-msgstr "Αναζήτηση με διάκριση πεζών-κεφαλαίων"
+msgstr ""
 
+#: ../ui.py:198
 msgid "Change buttons for list navigation"
-msgstr "Κουμπιά αλλαγής για πλοήγηση στη λίστα"
+msgstr "Αλλαγή των πλήκτρων πλοήγησης στη λίστα"
 
+#: ../ui.py:648
 msgid "Change execute permissions (755/644)"
 msgstr "Αλλαγή δικαιωμάτων εκτέλεσης (755/644)"
 
+#: ../ui.py:103
 msgid "Channel button always changes sides"
-msgstr "Το κουμπί καναλιού αλλάζει πάντα πλευρές"
+msgstr "Το πλήκτρο καναλιών αλλάζει πάντα πλευρά"
 
+#: ../addons/key_actions.py:85
 msgid "Character device"
-msgstr "Συσκευή χαρακτήρων"
+msgstr "Χαρακτήρας συσκευής"
 
+#: ../Console.py:83 ../TaskList.py:52
 msgid "Close"
-msgstr "Κοντά"
+msgstr "Κλείσιμο"
 
+#: ../ui.py:192
+#, fuzzy
+msgid "Compact directory labels"
+msgstr "Δημιουργία φακέλου/καταλόγου"
+
+#: ../ui.py:1405
 msgid "Compare case sensitive"
-msgstr "Συγκρίνετε διάκριση πεζών-κεφαλαίων"
+msgstr ""
 
-msgid "contains in title"
-msgstr "περιέχει στον τίτλο"
-
-msgid "contains..."
-msgstr "περιέχει..."
-
+#: ../ui.py:2036
 msgid "Content size:"
-msgstr "Μέγεθος περιεχομένου:"
+msgstr ""
 
+#: ../ui.py:651
+#, python-format
+msgid "Convert subtitles from '%s' to UTF-8"
+msgstr ""
+
+#: ../ui.py:487 ../ui.py:1505
 msgid "Copy"
-msgstr "Αντίγραφο"
+msgstr "Αντιγραφή"
 
-msgid "copy file"
-msgstr "αντιγραφή αρχείου"
+#: ../ui.py:1848
+#, fuzzy, python-format
+msgid "Copy %d element"
+msgid_plural "Copy %d elements"
+msgstr[0] "Αντιγραφή% d στοιχείων"
+msgstr[1] "Αντιγραφή% d στοιχείων"
 
+#: ../ui.py:987
 msgid "Copy file"
 msgstr "Αντιγραφή αρχείου"
 
+#: ../ui.py:515 ../ui.py:635
 msgid "Copy file/directory to target directory"
-msgstr "Αντιγραφή αρχείου/καταλόγου στον κατάλογο προορισμού"
+msgstr "Αντιγραφή αρχείου/καταλόγου στο φάκελο προορισμού"
 
+#: ../ui.py:1522
 msgid "Copy files/directories to target directory"
-msgstr "Αντιγράψτε αρχεία/καταλόγους στον κατάλογο προορισμού"
+msgstr "Αντιγραφή αρχείων/καταλόγων στο φάκελο προορισμού"
 
-msgid "copy folder"
-msgstr "φάκελο αντιγραφής"
-
+#: ../ui.py:991
 msgid "Copy folder"
 msgstr "Αντιγραφή φακέλου"
 
+#: ../ui.py:208
+#, fuzzy
 msgid "Count directory content size"
-msgstr "Καταμέτρηση μεγέθους περιεχομένου καταλόγου"
+msgstr "Προεπιλεγμένη ταξινόμηση φακέλων"
 
+#: ../ui.py:507 ../ui.py:1526
+#, fuzzy
 msgid "Counting directory content size while walking (on/off)"
-msgstr "Μέτρηση μεγέθους περιεχομένου καταλόγου ενώ περπατάτε (ενεργοποίηση/απενεργοποίηση)"
+msgstr "Προεπιλεγμένη ταξινόμηση φακέλων"
 
-msgid "CPU priority for script execution"
-msgstr "Προτεραιότητα CPU για εκτέλεση σεναρίου"
-
+#: ../ui.py:510 ../ui.py:637
+#, fuzzy
 msgid "Create directory"
-msgstr "Δημιουργία καταλόγου"
+msgstr "Δημιουργία φακέλου/καταλόγου"
 
-msgid "create symlink ..."
-msgstr "δημιουργία συμβολικού συνδέσμου..."
+#: ../ui.py:1590
+msgid "Create directory in 'Target' panel"
+msgstr ""
 
+#: ../ui.py:1180
 msgid "Create symlink to file"
-msgstr "Δημιουργία συμβολικού συνδέσμου σε αρχείο"
+msgstr "Δημιουργία συντόμευσης σε αρχείο"
 
+#: ../ui.py:654
 msgid "Create user-named symbolic link"
-msgstr "Δημιουργήστε συμβολικό σύνδεσμο με όνομα χρήστη"
+msgstr "Δημιουργία συντόμευσης με όνομα χρήστη"
 
-msgid "d"
-msgstr "ρε"
-
+#: ../ui.py:115 ../ui.py:120
 msgid "Date"
 msgstr "Ημερομηνία"
 
+#: ../ui.py:116 ../ui.py:121
 msgid "Date reverse"
-msgstr "Ημερομηνία αντίστροφη"
+msgstr "Αντιστροφή ημερομηνίας"
 
+#: ../ui.py:210
 msgid "Default CPU priority (nice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
-msgstr "Προεπιλεγμένη προτεραιότητα CPU (ωραία) για εκτελεσμένα σενάρια. Αυτό μπορεί να μειώσει το φόρτο έτσι ώστε τα σενάρια να μην παρεμβαίνουν στο υπόλοιπο σύστημα. (υψηλότερες τιμές = χαμηλότερη προτεραιότητα)"
+msgstr ""
 
-msgid "Default directory sorting"
-msgstr "Προεπιλεγμένη ταξινόμηση καταλόγου"
-
-msgid "Default file sorting left"
-msgstr "Προεπιλεγμένη ταξινόμηση αρχείων αριστερά"
-
-msgid "Default file sorting right"
-msgstr "Προεπιλεγμένη σωστή ταξινόμηση αρχείων"
-
-msgid "Default folder"
-msgstr "Προεπιλεγμένος φάκελος"
-
+#: ../ui.py:241
 msgid "Default Folder"
 msgstr "Προεπιλεγμένος φάκελος"
 
+#: ../ui.py:211
 msgid "Default I/O priority (ionice) for executed scripts. This can reduce the load so that scripts do not interfere with the rest of the system. (higher values = lower priority)"
-msgstr "Προεπιλεγμένη προτεραιότητα εισόδου/εξόδου (ionice) για εκτελεσμένα σενάρια. Αυτό μπορεί να μειώσει το φόρτο έτσι ώστε τα σενάρια να μην παρεμβαίνουν στο υπόλοιπο σύστημα. (υψηλότερες τιμές = χαμηλότερη προτεραιότητα)"
+msgstr ""
 
+#: ../ui.py:203
+msgid "Default directory sorting"
+msgstr "Προεπιλεγμένη ταξινόμηση φακέλων"
+
+#: ../ui.py:201
+msgid "Default file sorting left"
+msgstr "Προεπιλεγμένη ταξινόμηση αρχείων αριστερά"
+
+#: ../ui.py:202
+msgid "Default file sorting right"
+msgstr "Προεπιλεγμένη ταξινόμηση αρχείων δεξιά"
+
+#: ../ui.py:204
+#, fuzzy
+msgid "Default folder"
+msgstr "Προεπιλεγμένος φάκελος"
+
+#: ../ui.py:203
 msgid "Default sorting method for directories in both panels (to apply the changes FileCommander must be restarted)."
-msgstr "Προεπιλεγμένη μέθοδος ταξινόμησης για τους καταλόγους και στους δύο πίνακες (για να εφαρμοστούν οι αλλαγές πρέπει να γίνει επανεκκίνηση του FileCommander)."
+msgstr ""
 
+#: ../ui.py:201
 msgid "Default sorting method for files in left panel."
-msgstr "Προεπιλεγμένη μέθοδος ταξινόμησης για αρχεία στον αριστερό πίνακα."
+msgstr ""
 
+#: ../ui.py:202
 msgid "Default sorting method for files in right panel."
-msgstr "Προεπιλεγμένη μέθοδος ταξινόμησης για αρχεία στον δεξιό πίνακα."
+msgstr ""
 
+#: ../addons/type_utils.py:128 ../ui.py:485 ../ui.py:1503
 msgid "Delete"
-msgstr "Διαγράφω"
+msgstr "Διαγραφή"
 
+#: ../ui.py:1778
+#, fuzzy, python-format
+msgid "Delete %d element"
+msgid_plural "Delete %d elements"
+msgstr[0] "Διαγραφή %d στοιχείων"
+msgstr[1] "Διαγραφή %d στοιχείων"
+
+#: ../addons/type_utils.py:117
 msgid "Delete current line"
 msgstr "Διαγραφή τρέχουσας γραμμής"
 
+#: ../ui.py:1018
 msgid "Delete file"
 msgstr "Διαγραφή αρχείου"
 
+#: ../ui.py:513 ../ui.py:638
 msgid "Delete file or directory (and all its contents)"
-msgstr "Διαγραφή αρχείου ή καταλόγου (και όλων των περιεχομένων του)"
+msgstr "Διαγραφή φακέλου ή καταλόγου (και όλων των περιεχομένων)"
 
+#: ../ui.py:1020
 msgid "Delete folder"
 msgstr "Διαγραφή φακέλου"
 
+#: ../ui.py:1520
 msgid "Delete the selected files or directories"
-msgstr "Διαγράψτε τα επιλεγμένα αρχεία ή καταλόγους"
+msgstr "Διαγραφή των επιλεγμένων αρχείων ή φακέλων"
 
+#: ../ui.py:1589
+#, fuzzy
 msgid "Deselect All"
-msgstr "Καταργήστε την επιλογή όλων"
+msgstr "Επιλογή"
 
+#: ../ui.py:1528
 msgid "Deselect group"
-msgstr "Αποεπιλογή ομάδας"
+msgstr ""
 
+#: ../ui.py:1587
+#, fuzzy
 msgid "Deselect group..."
-msgstr "Αποεπιλογή ομάδας..."
+msgstr "Επιλογή"
 
+#: ../ui.py:200 ../ui.py:1408
+#, fuzzy
 msgid "Directories to group selections"
-msgstr "Κατάλογοι για ομαδικές επιλογές"
+msgstr "Παράκαμψη επιλογής"
 
+#: ../addons/key_actions.py:84
 msgid "Directory"
-msgstr "Τηλεφωνικός κατάλογος"
+msgstr "Φάκελος"
 
-msgid "Directory cannot be created here on\n<List of Storage Devices> or <Receiver>.\nMove selector one line below or change directory."
-msgstr "Ο κατάλογος δεν μπορεί να δημιουργηθεί εδώ one\n<List of Storage Devices> ή <Receiver>.\nΜετακινήστε τον επιλογέα μία γραμμή παρακάτω ή αλλάξτε τον κατάλογο."
+#: ../ui.py:1231 ../ui.py:1744
+msgid ""
+"Directory cannot be created here on\n"
+"<List of Storage Devices> or <Receiver>.\n"
+"Move selector one line below or change directory."
+msgstr ""
 
+#: ../ui.py:191 ../ui.py:1407
 msgid "Display filenames in header. It is useful for filenames that are too long."
-msgstr "Εμφάνιση ονομάτων αρχείων στην κεφαλίδα. Είναι χρήσιμο για ονόματα αρχείων που είναι πολύ μεγάλα."
+msgstr ""
 
+#: ../addons/key_actions.py:253
 msgid "Do you want change rights?\n"
-msgstr "Θέλετε δικαιώματα αλλαγής;\n"
+msgstr "Θέλετε να γίνει αλλαγή δικαιωμάτων;\n"
 
+#: ../addons/key_actions.py:409
 msgid "Do you want to view or run the script?\n"
-msgstr "Θέλετε να προβάλετε ή να εκτελέσετε το σενάριο;\n"
+msgstr "Θέλετε να δείτε ή να τρέξετε το script;\n"
 
+#: ../addons/type_utils.py:127
 msgid "Edit"
-msgstr "Εκδίδω"
+msgstr "Επεξεργασία"
 
+#: ../addons/type_utils.py:113 ../addons/type_utils.py:114
 msgid "Edit current line"
 msgstr "Επεξεργασία τρέχουσας γραμμής"
 
-msgid "Edit line"
-msgstr "Επεξεργασία γραμμής"
+#: ../addons/type_utils.py:243
+msgid "Edit line "
+msgstr "Επεξεργασία γραμμής "
 
+#: ../ui.py:653
+#, fuzzy
 msgid "Edit new file"
-msgstr "Επεξεργασία νέου αρχείου"
+msgstr "Επεξεργασία γραμμής "
 
+#: ../ui.py:197
 msgid "Edit position is the line end"
-msgstr "Η θέση επεξεργασίας είναι το τέλος της γραμμής"
+msgstr "Επεξεργασία θέσης στο τέλος της γραμμής"
 
-msgid "end title"
-msgstr "τίτλος τέλους"
-
-msgid "ends with..."
-msgstr "τελειώνει με..."
-
+#: ../ui.py:518 ../ui.py:519 ../ui.py:640
 msgid "Enter multi-file selection mode"
-msgstr "Μπείτε σε λειτουργία επιλογής πολλών αρχείων"
+msgstr "Μετάβαση στη λειτουργία πολλαπλής επιλογής"
 
+#: ../ui.py:852
 msgid "Error"
 msgstr "Σφάλμα"
 
-msgid "Error creating directory %s:\n%s"
-msgstr "Σφάλμα δημιουργίας καταλόγου %s:\n%s"
+#: ../ui.py:1243 ../ui.py:1756
+#, python-format
+msgid ""
+"Error creating directory %s:\n"
+"%s"
+msgstr ""
+"Σφάλμα δημιουργίας φακέλου %s:\n"
+"%s"
 
-msgid "Error creating file %s:\n%s"
-msgstr "Σφάλμα κατά τη δημιουργία του αρχείου %s:\n%s"
+#: ../ui.py:1221
+#, fuzzy, python-format
+msgid ""
+"Error creating file %s:\n"
+"%s"
+msgstr ""
+"Σφάλμα δημιουργίας φακέλου %s:\n"
+"%s"
 
-msgid "Error linking %s to %s:\n%s"
-msgstr "Σφάλμα σύνδεσης %s με %s:\n%s"
+#: ../ui.py:1161
+#, python-format
+msgid ""
+"Error linking %s to %s:\n"
+"%s"
+msgstr ""
+"Σφάλμα σύνδεσης του %s στο %s:\n"
+"%s"
 
-msgid "Error renaming %s to %s:\n%s"
-msgstr "Σφάλμα μετονομασίας %s σε %s:\n%s"
+#: ../ui.py:1119
+#, python-format
+msgid ""
+"Error renaming %s to %s:\n"
+"%s"
+msgstr ""
+"Σφάλμα μετονομασίας του %s σε %s:\n"
+"%s"
 
-msgid "Error saving: %s"
-msgstr "Σφάλμα αποθήκευσης: %s"
-
+#: ../addons/type_utils.py:246
 msgid "Error..."
 msgstr "Σφάλμα..."
 
+#: ../Console.py:89 ../Console.py:90
 msgid "Execution finished!!"
-msgstr "Ολοκληρώθηκε η εκτέλεση!!"
+msgstr "Η εκτέλεση ολοκληρώθηκε!!"
 
-msgid "Execution progress\n\n"
-msgstr "Πρόοδος εκτέλεσης\n\n"
+#: ../Console.py:68 ../Console.py:69
+msgid "Execution progress:"
+msgstr "Πρόοδος εκτέλεσης:"
 
+#: ../addons/type_utils.py:126
 msgid "Exit"
-msgstr "Εξοδος"
+msgstr "Έξοδος"
 
+#: ../addons/type_utils.py:115 ../addons/type_utils.py:116
 msgid "Exit editor and write changes (if any)"
-msgstr "Βγείτε από το πρόγραμμα επεξεργασίας και γράψτε τις αλλαγές (αν υπάρχουν)"
+msgstr "'Εξοδος από την επεξεργασία και αποθήκευση αλλαγών (αν υπάρχουν)"
 
+#: ../addons/type_utils.py:57
 msgid "Exit movie player?"
-msgstr "Έξοδος από το πρόγραμμα αναπαραγωγής ταινιών;"
+msgstr ""
 
+#: ../addons/type_utils.py:420
 msgid "Exit picture viewer"
-msgstr "Έξοδος από το πρόγραμμα προβολής εικόνων"
+msgstr "Έξοδος από την προβολή εικόνων"
 
-msgid "Extract archive to %s?"
-msgstr "Εξαγωγή αρχείου στο %s;"
-
-msgid "Extracting..."
-msgstr "Εξαγωγή..."
-
+#: ../addons/key_actions.py:86
 msgid "FIFO"
 msgstr "FIFO"
 
-msgid "File cannot be created on\n<List of Storage Devices> or <Receiver>.\nChange directory, please."
-msgstr "Δεν είναι δυνατή η δημιουργία αρχείου σε\n<List of Storage Devices> ή <Receiver>.\nΑλλάξτε τον κατάλογο, παρακαλώ."
-
-msgid "File checksums/hashes"
-msgstr "Αρχείο αθροισμάτων ελέγχου/κατακερματισμού"
-
+#: ../plugin.py:14 ../addons/type_utils.py:177
 msgid "File Commander"
-msgstr "Διοικητής αρχείου"
+msgstr "File Commander"
 
+#: ../addons/type_utils.py:104
 msgid "File Commander - Addon File-Viewer"
-msgstr "File Commander - Addon File-Viewer"
+msgstr "File Commander - πρόσθετο File-Viewer"
 
+#: ../addons/type_utils.py:382
+#, fuzzy
 msgid "File Commander - Addon File-Viewer Settings"
-msgstr "File Commander - Addon File-Viewer Settings"
+msgstr "File Commander - πρόσθετο File-Viewer"
 
+#: ../addons/type_utils.py:42
 msgid "File Commander - Addon Mediaplayer"
-msgstr "File Commander - Addon Mediaplayer"
+msgstr "File Commander - πρόσθετο Mediaplayer"
 
+#: ../addons/key_actions.py:68
 msgid "File Commander - Addon Movieplayer"
-msgstr "File Commander - Addon Movieplayer"
+msgstr "File Commander - πρόσθετο Movieplayer"
 
+#: ../ui.py:880
+msgid "File Commander - all Task's completed!"
+msgstr "File Commander - όλες οι εργασίες ολοκληρώθηκαν!"
+
+#: ../addons/unarchiver.py:20
 msgid "File Commander - generalised archive handler"
-msgstr "File Commander - γενικευμένος χειριστής αρχείων"
+msgstr "File Commander - γενική διαχείριση αρχείων"
 
+#: ../addons/gz.py:16
 msgid "File Commander - gzip Addon"
-msgstr "File Commander - gzip Addon"
+msgstr "File Commander - πρόσθετο gzip"
 
+#: ../addons/ipk.py:24
 msgid "File Commander - ipk Addon"
-msgstr "File Commander - ipk Addon"
+msgstr "File Commander - πρόσθετο ipk"
 
+#: ../addons/tar.py:11
 msgid "File Commander - tar Addon"
-msgstr "File Commander - tar Addon"
+msgstr "File Commander - πρόσθετο tar"
 
+#: ../addons/unrar.py:15
 msgid "File Commander - unrar Addon"
-msgstr "File Commander - unrar Addon"
+msgstr "File Commander - πρόσθετο unrar"
 
+#: ../addons/unzip.py:16
 msgid "File Commander - unzip Addon"
-msgstr "File Commander - αποσυμπιέστε το Addon"
+msgstr "File Commander - πρόσθετο unzip"
 
+#: ../ui.py:1206
+msgid ""
+"File cannot be created on\n"
+"<List of Storage Devices> or <Receiver>.\n"
+"Change directory, please."
+msgstr ""
+
+#: ../ui.py:212
+msgid "File checksums/hashes"
+msgstr "Έλεγχοι/ψηφιακές υπογραφές αρχείων"
+
+#: ../addons/key_actions.py:697 ../addons/key_actions.py:798
+#, python-format
 msgid "File not found: %s"
 msgstr "Το αρχείο δεν βρέθηκε: %s"
 
-msgid "File too large to open as text (max 1MB)."
-msgstr "Το αρχείο είναι πολύ μεγάλο για να ανοίξει ως κείμενο (μέγιστο 1 MB)."
-
-msgid "File too large to open as text."
-msgstr "Το αρχείο είναι πολύ μεγάλο για να ανοίξει ως κείμενο."
-
+#: ../FileTransfer.py:96
 msgid "File transfer was cancelled by user"
-msgstr "Η μεταφορά αρχείων ακυρώθηκε από τον χρήστη"
+msgstr "Η μεταφορά του αρχείου ακυρώθηκε από το χρήστη"
 
+#: ../Console.py:181
+#, python-format
+msgid "File write error: '%s'"
+msgstr "Σφάλμα εγγραφής αρχείου: %s"
+
+#: ../ui.py:517 ../ui.py:639 ../ui.py:1524 ../ui.py:1977
 msgid "File/Directory Status Information"
-msgstr "Πληροφορίες κατάστασης αρχείου/καταλόγου"
+msgstr "Πληροφορίες κατάστασης αρχείου/φακέλου"
 
+#: ../ui.py:191 ../ui.py:1407
 msgid "Filenames in header"
-msgstr "Ονόματα αρχείων στην κεφαλίδα"
+msgstr ""
 
+#: ../ui.py:206
+msgid "Filter extension for 'My Extension' setting of 'Filter extension'. Use the extension name without a '.'."
+msgstr ""
+
+#: ../ui.py:207
 msgid "Filter extension, (*) appears in title"
-msgstr "Η επέκταση φίλτρου, (*) εμφανίζεται στον τίτλο"
+msgstr "Φιλτράρισμα επέκτασης, εμφανίζεται το (*) στον τίτλο"
 
+#: ../ui.py:207
 msgid "Filter visible file classes by extension."
-msgstr "Φιλτράρετε ορατές κατηγορίες αρχείων κατά επέκταση."
+msgstr ""
 
-msgid "for DATA LOSS OR DAMAGE !!!"
-msgstr "για ΑΠΩΛΕΙΑ Ή ΖΗΜΙΑ ΔΕΔΟΜΕΝΩΝ !!!"
-
-msgid "from dir"
-msgstr "από σκην"
-
+#: ../addons/key_actions.py:277
 msgid "GB"
-msgstr "γιγαμπάιτ"
+msgstr ""
 
+#: ../ui.py:660
 msgid "Go to bookmarked folder"
-msgstr "Μεταβείτε στον σελιδοδείκτη φάκελο"
+msgstr "Μετάβαση στο σελιδοδείκτη φακέλου"
 
+#: ../ui.py:656
+#, fuzzy
 msgid "Go to default directory"
-msgstr "Μεταβείτε στον προεπιλεγμένο κατάλογο"
+msgstr "Μετάβαση στο γονικό φάκελο"
 
+#: ../addons/type_utils.py:120
 msgid "Go to end of file"
-msgstr "Μεταβείτε στο τέλος του αρχείου"
+msgstr "Μετάβαση στο τέλος του αρχείου"
 
+#: ../ui.py:655
 msgid "Go to parent directory"
-msgstr "Μεταβείτε στον γονικό κατάλογο"
+msgstr "Μετάβαση στο γονικό φάκελο"
 
+#: ../addons/type_utils.py:119
 msgid "Go to start of file"
-msgstr "Μεταβείτε στην αρχή του αρχείου"
+msgstr "Μετάβαση στην αρχή του αρχείου"
 
+#: ../ui.py:2025
 msgid "Group:"
 msgstr "Ομάδα:"
 
-msgid "has been CHANGED! Do you want to save it?"
-msgstr "ΑΛΛΑΞΕ! Θέλετε να το αποθηκεύσετε;"
-
-msgid "Hide/Show"
-msgstr "Απόκρυψη/Εμφάνιση"
-
+#: ../ui.py:211
 msgid "I/O priority for script execution"
-msgstr "Προτεραιότητα εισόδου/εξόδου για εκτέλεση σεναρίου"
+msgstr "Προτεραιότητα I/O για εκτέλεση script"
 
+#: ../ui.py:197
 msgid "If editing a file, you can set the cursor start position at end or begin of the line."
-msgstr "Εάν επεξεργάζεστε ένα αρχείο, μπορείτε να ορίσετε τη θέση έναρξης του δρομέα στο τέλος ή στην αρχή της γραμμής."
+msgstr ""
 
+#: ../ui.py:199 ../ui.py:1409
 msgid "In multi-selection mode moves cursor to next item after marking."
-msgstr "Στη λειτουργία πολλαπλών επιλογών μετακινεί τον κέρσορα στο επόμενο στοιχείο μετά τη σήμανση."
+msgstr ""
 
+#: ../ui.py:2033
 msgid "Inode:"
 msgstr "Inode:"
 
+#: ../addons/type_utils.py:129
 msgid "Insert"
-msgstr "Εισάγω"
+msgstr "Εισαγωγή"
 
+#: ../addons/type_utils.py:118
 msgid "Insert line before current line"
-msgstr "Εισαγάγετε γραμμή πριν από την τρέχουσα γραμμή"
+msgstr "Εισαγωγή γραμμής πριν την τρέχουσα γραμμή"
 
+#: ../addons/ipk.py:37
 msgid "Install"
-msgstr "Εγκαθιστώ"
+msgstr "Εγκατάσταση"
 
-msgid "install/unpack ipk Files"
-msgstr "εγκατάσταση / αποσυσκευασία αρχείων ipk"
+#: ../addons/key_actions.py:550
+#, python-format
+msgid "Install '%s' and enable this operation"
+msgstr "Εγκατάσταση του '%s' και ενεργοποίηση αυτής της λειτουργίας"
 
+#: ../addons/ipk.py:59
 msgid "Installing Plugin ..."
-msgstr "Εγκατάσταση προσθήκης..."
+msgstr "Εγκατάσταση προσθέτου..."
 
-msgid "Invert selection"
-msgstr "Αντιστροφή επιλογής"
-
+#: ../ui.py:1591
+#, fuzzy
 msgid "Invert Selection"
-msgstr "Αντιστροφή επιλογής"
+msgstr "Ακύρωση εκτέλεσης;"
 
+#: ../ui.py:1506 ../ui.py:1523
+#, fuzzy
+msgid "Invert selection"
+msgstr "Παράκαμψη επιλογής"
+
+#: ../addons/key_actions.py:606
 msgid "It is not possible to calculate hashes on <List of Storage Devices>"
-msgstr "Δεν είναι δυνατός ο υπολογισμός των κατακερματισμών στη <List of Storage Devices>"
+msgstr "Δεν είναι δυνατός ο υπολογισμός της ψηφιακής υπογραφής των αρχείων στη <λίστα μέσων αποθήκευσης>"
 
+#: ../addons/key_actions.py:247
 msgid "It is not possible to change the file mode of <List of Storage Devices>"
-msgstr "Δεν είναι δυνατή η αλλαγή της λειτουργίας αρχείου του <List of Storage Devices>"
+msgstr "Δεν είναι δυνατή η αλλαγή της λειτουργίας των αρχείων στη <λίστα μέσων αποθήκευσης>"
 
+#: ../ui.py:1995
 msgid "It is not possible to get the file status of <List of Storage Devices>"
-msgstr "Δεν είναι δυνατό να λάβετε την κατάσταση του αρχείου <List of Storage Devices>"
+msgstr "Δεν είναι δυνατή η ανάγνωση της κατάστασης των αρχείων στη <λίστα μέσων αποθήκευσης>"
 
+#: ../addons/key_actions.py:501
+#, python-format
+msgid "It is not possible to run '%s' on <List of Storage Devices>"
+msgstr "Δεν είναι δυνατή η εκτέλεση του '%s' στη <λίστα μέσων αποθήκευσης>"
+
+#: ../ui.py:1083
+msgid "It's not possible to rename the filesystem root."
+msgstr "Μη δυνατή η μετονομασία του συστήματος αρχείων του root."
+
+#: ../addons/key_actions.py:277
 msgid "KB"
-msgstr "KB"
+msgstr ""
 
+#: ../ui.py:500
 msgid "Leave File Commander"
-msgstr "Αφήστε το File Commander"
+msgstr "Έξοδος από το File Commander"
 
+#: ../ui.py:1511 ../ui.py:1531 ../ui.py:1532
 msgid "Leave multi-select mode"
-msgstr "Αποχώρηση από τη λειτουργία πολλαπλής επιλογής"
+msgstr "Έξοδος από τη λειτουργία πολλαπλής επιλογής"
 
+#: ../ui.py:2042
 msgid "Link target:"
-msgstr "Στόχος σύνδεσης:"
+msgstr "Προορισμός συντόμευσης:"
 
+#: ../ui.py:2032
 msgid "Links:"
-msgstr "Εδαφος διά παιγνίδι γκολφ:"
+msgstr "Συντομεύσεις:"
 
+#: ../FileList.py:460 ../FileList.py:464
 msgid "List of Storage Devices"
 msgstr "Λίστα συσκευών αποθήκευσης"
 
+#: ../FileList.py:191
+#, fuzzy
+msgid "List of storage devices"
+msgstr "Λίστα συσκευών αποθήκευσης"
+
+#: ../Console.py:178
 msgid "Load"
-msgstr "Φορτίο"
+msgstr "Φόρτωση"
 
-msgid "Make FileCommander accessible from the Extensions menu."
-msgstr "Κάντε το FileCommander προσβάσιμο από το μενού Επεκτάσεις."
-
-msgid "Make FileCommander accessible from the main menu."
-msgstr "Κάντε το FileCommander προσβάσιμο από το κύριο μενού."
-
-msgid "manage local Files"
-msgstr "διαχείριση τοπικών αρχείων"
-
+#: ../addons/key_actions.py:277
 msgid "MB"
-msgstr "MB"
+msgstr ""
 
-msgid "MENU"
-msgstr "ΜΕΝΟΥ"
+#: ../ui.py:186
+#, fuzzy
+msgid "Make FileCommander accessible from the Extensions menu."
+msgstr "Μενού περιεχομένων του File Commander"
 
+#: ../ui.py:185
+#, fuzzy
+msgid "Make FileCommander accessible from the main menu."
+msgstr "Μενού περιεχομένων του File Commander"
+
+#: ../addons/type_utils.py:121
 msgid "Menu..."
-msgstr "Μενού..."
+msgstr ""
 
+#: ../ui.py:2031
 msgid "Metadata changed:"
-msgstr "Τα μεταδεδομένα άλλαξαν:"
+msgstr "Αλλαγή μεταδεδομένων:"
 
+#: ../addons/key_actions.py:300
+#, python-format
 msgid "Mode %s (%04o)"
 msgstr "Λειτουργία %s (%04o)"
 
+#: ../ui.py:2029
 msgid "Modified:"
 msgstr "Τροποποιήθηκε:"
 
+#: ../ui.py:486 ../ui.py:1504
 msgid "Move"
-msgstr "Κίνηση"
+msgstr "Μετακίνηση"
 
+#: ../ui.py:1813
+#, fuzzy, python-format
+msgid "Move %d element"
+msgid_plural "Move %d elements"
+msgstr[0] "Μετακίνηση %d στοιχείων"
+msgstr[1] "Μετακίνηση %d στοιχείων"
+
+#: ../ui.py:521 ../ui.py:1517
 msgid "Move down list"
-msgstr "Μετακίνηση προς τα κάτω στη λίστα"
+msgstr "Μετάβαση λίστας προς τα κάτω"
 
-msgid "move file"
-msgstr "μετακίνηση αρχείου"
-
+#: ../ui.py:1049
 msgid "Move file"
 msgstr "Μετακίνηση αρχείου"
 
+#: ../ui.py:514 ../ui.py:636
 msgid "Move file/directory to target directory"
-msgstr "Μετακίνηση αρχείου/καταλόγου στον κατάλογο προορισμού"
+msgstr "Μετακίνηση αρχείου/καταλόγου στο φάκελο προορισμού"
 
+#: ../ui.py:1521
 msgid "Move files/directories to target directory"
-msgstr "Μετακίνηση αρχείων/καταλόγων στον κατάλογο προορισμού"
+msgstr "Μετακίνηση αρχείων/καταλόγων στο φάκελο προορισμού"
 
-msgid "move folder"
-msgstr "μετακίνηση φακέλου"
-
+#: ../ui.py:1053
 msgid "Move folder"
 msgstr "Μετακίνηση φακέλου"
 
+#: ../ui.py:199 ../ui.py:1409
+#, fuzzy
 msgid "Move selector to next item"
-msgstr "Μετακινήστε τον επιλογέα στο επόμενο στοιχείο"
+msgstr "Μετακίνηση αρχείου/καταλόγου στο φάκελο προορισμού"
 
+#: ../ui.py:1529
+#, fuzzy
 msgid "Move selector to next item (on/off)"
-msgstr "Μετακίνηση επιλογέα στο επόμενο στοιχείο (on/off)"
+msgstr "Μετακίνηση αρχείου/καταλόγου στο φάκελο προορισμού"
 
+#: ../ui.py:520 ../ui.py:1516
 msgid "Move up list"
-msgstr "Μετακίνηση επάνω στη λίστα"
+msgstr "Μετάβαση λίστας προς τα πάνω"
 
+#: ../ui.py:102
 msgid "Movie"
 msgstr "Ταινία"
 
+#: ../ui.py:1426
+#, fuzzy
 msgid "MultiSelection Settings"
-msgstr "Ρυθμίσεις πολλαπλών επιλογών"
+msgstr "Επιλογή των προσωπικών σας ρυθμίσεων:"
 
+#: ../ui.py:102
 msgid "Music"
 msgstr "Μουσική"
 
-msgid "My extension"
-msgstr "Η προέκτασή μου"
-
+#: ../ui.py:102
 msgid "My Extension"
-msgstr "Η επέκταση μου"
+msgstr "Η επέκτασή μου"
 
-msgid "n"
-msgstr "n"
+#: ../ui.py:206
+msgid "My extension"
+msgstr "Η επέκτασή μου"
 
+#: ../ui.py:113 ../ui.py:118
 msgid "Name"
-msgstr "Ονομα"
+msgstr "Όνομα"
 
+#: ../ui.py:114 ../ui.py:119
 msgid "Name reverse"
-msgstr "Αντίστροφη ονομασία"
+msgstr "Αντιστροφή ονόματος"
 
+#: ../ui.py:1233 ../ui.py:1746
 msgid "New folder"
 msgstr "Νέος φάκελος"
 
-msgid "New symlink"
-msgstr "Νέος συμβολικός σύνδεσμος"
-
-msgid "new.txt"
-msgstr "new.txt"
-
+#: ../addons/key_actions.py:739 ../ui.py:103 ../ui.py:154 ../ui.py:155
 msgid "No"
-msgstr "Οχι"
+msgstr "Όχι"
 
+#: ../addons/unarchiver.py:152
 msgid "No files found."
 msgstr "Δεν βρέθηκαν αρχεία."
 
+#: ../addons/key_actions.py:597
 msgid "No hash calculations configured"
-msgstr "Δεν έχουν διαμορφωθεί υπολογισμοί κατακερματισμού"
+msgstr "Δεν έχουν παραμετροποιηθεί οι υπολογισμοί των ψηφιακών υπογραφών"
 
+#: ../addons/key_actions.py:763
+#, python-format
+msgid "No viewer installed for this file type: %s"
+msgstr "Δεν έχει εγκατασταθεί πρόγραμμα προβολής για αυτό τον τύπο αρχείου: %s"
+
+#: ../addons/key_actions.py:601
+#, python-format
 msgid "None of the hash programs for the hashes %s are available"
-msgstr "Κανένα από τα προγράμματα κατακερματισμού για τους κατακερματισμούς %s δεν είναι διαθέσιμο"
+msgstr "Καμία από τις υπογραφές προγραμμάτων για τις υπογραφές %s δεν είναι διαθέσιμες"
 
+#: ../addons/key_actions.py:255
 msgid "Not allowed with folders"
-msgstr "Δεν επιτρέπεται με φακέλους"
+msgstr "Δεν επιτρέπεται με τους φακέλους"
 
-msgid "nothing connected"
-msgstr "τίποτα συνδεδεμένο"
+#: ../ui.py:199 ../ui.py:1409
+msgid "Note - for switching this option in multi-selection mode you can use key '6' too."
+msgstr ""
 
+#: ../ui.py:208
+msgid "Note - independently of setting this item, there in list you can turn on/turn off counting and displaying directory content size with key '1'."
+msgstr ""
+
+#: ../ui.py:195
 msgid "Number of lines in script messages"
-msgstr "Αριθμός γραμμών σε μηνύματα σεναρίου"
+msgstr "Αριθμός γραμμών στα μηνύματα script"
 
+#: ../addons/unarchiver.py:75 ../addons/unarchiver.py:246
+#: ../addons/type_utils.py:370 ../ui.py:219 ../ui.py:1382
 msgid "OK"
-msgstr "ΕΝΤΑΞΕΙ"
+msgstr "OK"
 
+#: ../ui.py:2034
 msgid "On device:"
 msgstr "Στη συσκευή:"
 
-msgid "Open"
-msgstr "Ανοιχτό"
-
+#: ../ui.py:1509
+#, fuzzy
 msgid "Open actions menu"
-msgstr "Ανοίξτε το μενού ενεργειών"
+msgstr "Άνοιγμα μενού ρυθμίσεων/ενεργειών"
 
+#: ../ui.py:501
 msgid "Open settings/actions menu"
-msgstr "Ανοίξτε το μενού ρυθμίσεων/ενεργειών"
+msgstr "Άνοιγμα μενού ρυθμίσεων/ενεργειών"
 
+#: ../plugin.py:41
 msgid "Open with File Commander"
 msgstr "Άνοιγμα με το File Commander"
 
-msgid "or save the picture additionally to a file"
-msgstr "ή αποθηκεύστε την εικόνα επιπλέον σε ένα αρχείο"
-
+#: ../ui.py:214
 msgid "Original subtitles codepage"
-msgstr "Αρχική κωδικοσελίδα υπότιτλων"
+msgstr ""
 
+#: ../ui.py:214
 msgid "Original subtitles codepage for conversion to UTF-8."
-msgstr "Αρχική κωδικοσελίδα υπότιτλων για μετατροπή σε UTF-8."
+msgstr ""
 
+#: ../addons/type_utils.py:243
+#, fuzzy
 msgid "Original:"
-msgstr "Πρωτότυπο:"
+msgstr "αρχικό:"
 
+#: ../ui.py:2024
 msgid "Owner:"
-msgstr "Ιδιοκτήτης:"
+msgstr "Κάτοχος:"
 
+#: ../ui.py:523 ../ui.py:1519
 msgid "Page down list"
-msgstr "Σελίδα κάτω λίστα"
+msgstr "Σελίδα λίστας κάτω"
 
+#: ../ui.py:522 ../ui.py:1518
 msgid "Page up list"
-msgstr "Σελίδα επάνω λίστα"
+msgstr "Σελίδα λίστας επάνω"
 
+#: ../FileList.py:464
 msgid "Parent Directory"
-msgstr "Κατάλογος Γονέων"
+msgstr "Γονικός φάκελος"
 
+#: ../FileList.py:195
+#, fuzzy
+msgid "Parent directory"
+msgstr "Γονικός φάκελος"
+
+#: ../Console.py:155
+msgid "Path to save not exist: '/tmp/'"
+msgstr "Η διαδρομή για αποθήκευση δεν υπάρχει: '/tmp/'"
+
+#: ../ui.py:2026
 msgid "Permissions:"
-msgstr "Άδειες:"
+msgstr "Δικαιώματα:"
 
+#: ../ui.py:102
 msgid "Pictures"
 msgstr "Εικόνες"
 
-msgid "play Files"
-msgstr "αναπαραγωγή αρχείων"
-
+#: ../addons/key_actions.py:621
 msgid "Play folder"
 msgstr "Αναπαραγωγή φακέλου"
 
+#: ../addons/key_actions.py:621
 msgid "Play title"
 msgstr "Αναπαραγωγή τίτλου"
 
-msgid "play/show Files"
-msgstr "αναπαραγωγή/εμφάνιση Αρχείων"
-
+#: ../ui.py:499
 msgid "Play/view/edit/install/extract/run file or enter directory"
-msgstr "Αναπαραγωγή/προβολή/επεξεργασία/εγκατάσταση/εξαγωγή/εκτέλεση αρχείου ή εισαγωγή καταλόγου"
+msgstr "Αναπαραγωγή/προβολή/επεξεργασία/εγκατάσταση/αποσυμπίεση/εκτέλεση ενός αρχείου ή εισαγωγή φακέλου"
 
-msgid "Please enter file/folder name"
-msgstr "Εισαγάγετε όνομα αρχείου/φακέλου"
-
+#: ../ui.py:1233 ../ui.py:1746
 msgid "Please enter name of the new directory"
-msgstr "Εισαγάγετε το όνομα του νέου καταλόγου"
+msgstr "Παρακαλώ εισάγετε όνομα νέου φάκελου"
 
+#: ../ui.py:1142
 msgid "Please enter name of the new symlink"
-msgstr "Εισαγάγετε το όνομα του νέου συμβολικού συνδέσμου"
+msgstr "Παρακαλώ εισάγετε το όνομα για τη νέα συντόμευση"
 
+#: ../addons/unrar.py:63
 msgid "Please enter password"
-msgstr "Εισαγάγετε κωδικό πρόσβασης"
+msgstr "Παρακαλώ εισάγετε κωδικό"
 
+#: ../ui.py:1087
 msgid "Please enter the new directory name"
-msgstr "Εισαγάγετε το νέο όνομα καταλόγου"
+msgstr "Παρακαλώ εισάγετε το όνομα του νέου φάκελου"
 
+#: ../ui.py:1085
 msgid "Please enter the new file name"
-msgstr "Εισαγάγετε το νέο όνομα αρχείου"
+msgstr "Παρακαλώ εισάγετε το νέο όνομα αρχείου"
 
+#: ../addons/type_utils.py:430
 msgid "Please wait, Loading image."
-msgstr "Περιμένετε, Φόρτωση εικόνας."
+msgstr "Παρακαλώ περιμένετε, φόρτωση εικόνας."
 
-msgid "Press OK or Exit to abort!"
-msgstr "Πατήστε OK ή Έξοδος για ακύρωση!"
+#: ../ui.py:1402
+msgid "Pre-fill first 'n' filename chars to virtual keyboard"
+msgstr ""
 
-msgid "python"
-msgstr "Πύθων"
+#: ../ui.py:1404
+msgid "Pre-fill last 'n' filename chars to virtual keyboard"
+msgstr ""
 
+#: ../ui.py:204
+msgid "Press 'OK' and select from list or bookmarks directory for 'Go to default directory'. Eventually you can manage plugin's bookmarks here too."
+msgstr ""
+
+#: ../addons/key_actions.py:571
+#, python-format
+msgid ""
+"Program '%s' is installed.\n"
+"The package containing this program isn't known, so it can't be uninstalled."
+msgstr ""
+"Το πρόγραμμα '%s' είναι εγκατεστημένο.\n"
+"Το πακέτο που περιέχει αυτό το πρόγραμμα δεν είναι γνωστό, και έτσι δεν μπορεί να απεγκατασταθεί."
+
+#: ../addons/key_actions.py:568
+#, python-format
+msgid ""
+"Program '%s' needs to be installed to run the '%s' action.\n"
+"Uninstall the '%s' package to uninstall the program?"
+msgstr ""
+"Το πρόγραμμα '%s' πρέπει να είναι εγκατεστημένο για να εκτελεστεί η ενέργεια '%s'.\n"
+"Να γίνει απεγκατάσταση του πακέτου '%s' για αφαίρεση του προγράμματος;"
+
+#: ../addons/key_actions.py:493
+#, python-format
+msgid ""
+"Program '%s' needs to be installed to run this action.\n"
+"Install the '%s' package to install the program?"
+msgstr ""
+"Το πρόγραμμα '%s' πρέπει να είναι εγκατεστημένο για να εκτελεστεί αυτή η ενέργεια.\n"
+"Να γίνει εγκατάσταση του πακέτου '%s' για την εγκατάσταση του προγράμματος;"
+
+#: ../addons/key_actions.py:495
+#, python-format
+msgid ""
+"Program '%s' not installed.\n"
+"The package containing this program isn't known."
+msgstr ""
+"Το πρόγραμμα '%s' δεν είναι εγκατεστημένο.\n"
+"Το πακέτο που περιέχει αυτό το πρόγραμμα δεν είναι γνωστό."
+
+#: ../ui.py:102
 msgid "Records"
 msgstr "Εγγραφές"
 
+#: ../ui.py:506 ../ui.py:641 ../ui.py:1525
 msgid "Refresh screen"
 msgstr "Ανανέωση οθόνης"
 
+#: ../addons/key_actions.py:82
 msgid "Regular file"
-msgstr "Κανονικό αρχείο"
+msgstr "Τυπικό αρχείο"
 
+#: ../ui.py:678
 msgid "Remove current folder from bookmarks"
-msgstr "Αφαιρέστε τον τρέχοντα φάκελο από τους σελιδοδείκτες"
+msgstr "Αφαίρεση του επιλεγμένου φακέλου από τους σελιδοδείκτες"
 
+#: ../ui.py:1621
+#, python-format
 msgid "Remove from selection (%s)"
-msgstr "Αφαίρεση από την επιλογή (%s)"
+msgstr ""
 
+#: ../ui.py:674
 msgid "Remove selected folder from bookmarks"
-msgstr "Αφαιρέστε τον επιλεγμένο φάκελο από τους σελιδοδείκτες"
+msgstr "Αφαίρεση του επιλεγμένου φακέλου από τους σελιδοδείκτες"
 
+#: ../ui.py:488
 msgid "Rename"
-msgstr "Μετονομάζω"
+msgstr "Μετονομασία"
 
-msgid "Rename file"
-msgstr "Μετονομασία αρχείου"
-
+#: ../ui.py:508 ../ui.py:516 ../ui.py:630
 msgid "Rename file/directory"
-msgstr "Μετονομασία αρχείου/καταλόγου"
+msgstr "Μετονομασία αρχείου/φακέλου"
 
-msgid "Restart"
-msgstr "Επανεκκίνηση"
-
+#: ../ui.py:493 ../ui.py:495
 msgid "Reverse left file sorting"
-msgstr "Αντίστροφη αριστερή ταξινόμηση αρχείων"
+msgstr "Αντιστροφή ταξινόμησης αρχείων αριστερά"
 
+#: ../ui.py:492 ../ui.py:496
 msgid "Reverse right file sorting"
-msgstr "Ανάστροφη δεξιά ταξινόμηση αρχείων"
+msgstr "Αντιστροφή ταξινόμησης αρχείων δεξιά"
 
+#: ../addons/key_actions.py:547
+#, python-format
+msgid "Run '%s' command"
+msgstr "Εκτέλεση εντολής '%s'"
+
+#: ../addons/key_actions.py:157 ../addons/key_actions.py:160
+#: ../addons/key_actions.py:174 ../addons/key_actions.py:402
+#: ../addons/key_actions.py:461 ../TaskList.py:76 ../ui.py:563 ../ui.py:876
 msgid "Run script"
-msgstr "Εκτέλεση σεναρίου"
+msgstr "Εκτέλεση script"
 
+#: ../addons/key_actions.py:402
 msgid "Run script in background"
-msgstr "Εκτέλεση σεναρίου στο παρασκήνιο"
+msgstr "Εκτέλεση script στο παρασκήνιο"
 
+#: ../addons/key_actions.py:406
 msgid "Run script with optional parameter"
-msgstr "Εκτέλεση σεναρίου με προαιρετική παράμετρο"
+msgstr "Εκτέλεση script με προαιρετική παράμετρο"
 
+#: ../addons/key_actions.py:407
 msgid "Run script with optional parameter in background"
-msgstr "Εκτέλεση σεναρίου με προαιρετική παράμετρο στο παρασκήνιο"
+msgstr "Εκτέλεση script με προαιρετική παράμετρο στο παρασκήνιο"
 
-msgid "s"
-msgstr "μικρό"
+#: ../Console.py:84
+msgid "Save"
+msgstr "Αποθήκευση"
 
+#: ../ui.py:189
 msgid "Save cursor position"
-msgstr "Αποθήκευση θέσης δρομέα"
+msgstr ""
 
+#: ../ui.py:189
 msgid "Save cursor position in active panel."
-msgstr "Αποθηκεύστε τη θέση του δρομέα στον ενεργό πίνακα."
+msgstr ""
 
+#: ../ui.py:187
 msgid "Save left folder on exit"
-msgstr "Αποθηκεύστε τον αριστερό φάκελο κατά την έξοδο"
+msgstr "Αποθήκευση αριστερού φακέλου στην έξοδο"
 
+#: ../ui.py:188
 msgid "Save right folder on exit"
-msgstr "Αποθηκεύστε το δεξί φάκελο κατά την έξοδο"
+msgstr "Αποθήκευση δεξιού φακέλου στην έξοδο"
 
+#: ../Console.py:142
+#, python-format
+msgid ""
+"Save the commands and the output to a file?\n"
+"('%s')"
+msgstr ""
+"Να γίνει αποθήκευση των εντολών και η εξαγωγή τους σε αρχείο;\n"
+"('%s')"
+
+#: ../ui.py:187
+#, fuzzy
 msgid "Save the left directory list location on exit."
-msgstr "Αποθηκεύστε τη θέση της λίστας του αριστερού καταλόγου κατά την έξοδο."
+msgstr "Αποθήκευση αριστερού φακέλου στην έξοδο"
 
+#: ../ui.py:188
+#, fuzzy
 msgid "Save the right folder list location on exit."
-msgstr "Αποθηκεύστε τη σωστή θέση της λίστας φακέλων κατά την έξοδο."
+msgstr "Αποθήκευση δεξιού φακέλου στην έξοδο"
 
+#: ../addons/key_actions.py:415
+#, python-format
+msgid "Script '%s' must have read permission to be able to run it"
+msgstr "Το script '%s' πρέπει να έχει δικαιώματα ανάγνωσης για να μπορεί να τρέξει"
+
+#: ../ui.py:1399
+#, fuzzy
 msgid "Search in group selection by"
-msgstr "Αναζήτηση στην επιλογή ομάδας κατά"
+msgstr "Παράκαμψη επιλογής"
 
+#: ../addons/type_utils.py:154
 msgid "Search text"
-msgstr "Αναζήτηση κειμένου"
+msgstr ""
 
+#: ../addons/type_utils.py:340
+#, python-format
 msgid "Search text (%s):"
-msgstr "Κείμενο αναζήτησης (%s):"
+msgstr ""
 
+#: ../addons/type_utils.py:154
+#, python-format
 msgid "Search text in file (%s)."
-msgstr "Αναζήτηση κειμένου στο αρχείο (%s)."
+msgstr ""
 
+#: ../ui.py:1510
 msgid "Select (source list) or enter directory (target list)"
-msgstr "Επιλέξτε (λίστα προέλευσης) ή εισαγάγετε τον κατάλογο (λίστα προορισμού)"
+msgstr "Επιλέξτε (τη λίστα πηγής) ή εισάγετε κατάλογο (λίστα προορισμού)"
 
-msgid "Select a path"
-msgstr "Επιλέξτε μια διαδρομή"
-
-msgid "Select action:"
-msgstr "Επιλέξτε ενέργεια:"
-
+#: ../ui.py:1588
+#, fuzzy
 msgid "Select All"
-msgstr "Επιλέξτε Όλα"
+msgstr "Επιλογή"
 
+#: ../ui.py:733
+msgid "Select a path"
+msgstr "Επιλογή διαδρομής"
+
+#: ../addons/type_utils.py:158
+#, fuzzy
+msgid "Select action:"
+msgstr "Επιλογή των προσωπικών σας ρυθμίσεων:"
+
+#: ../ui.py:1527
+#, fuzzy
 msgid "Select group"
-msgstr "Επιλέξτε ομάδα"
+msgstr "Επιλογή"
 
+#: ../ui.py:1586
+#, fuzzy
 msgid "Select group..."
-msgstr "Επιλέξτε ομάδα..."
+msgstr "Επιλογή"
 
+#: ../ui.py:681 ../ui.py:1594
+#, fuzzy
 msgid "Select operation:"
-msgstr "Επιλογή λειτουργίας:"
+msgstr "Επιλογή των προσωπικών σας ρυθμίσεων:"
 
+#: ../ui.py:178
 msgid "Select your personal settings:"
-msgstr "Επιλέξτε τις προσωπικές σας ρυθμίσεις:"
+msgstr "Επιλογή των προσωπικών σας ρυθμίσεων:"
 
+#: ../addons/key_actions.py:252
 msgid "Set archive mode (644)"
-msgstr "Ορισμός λειτουργίας αρχειοθέτησης (644)"
+msgstr "Ορισμός λειτουργίας αρχείου (644)"
 
+#: ../addons/key_actions.py:252
 msgid "Set executable mode (755)"
-msgstr "Ορισμός εκτελέσιμης λειτουργίας (755)"
+msgstr "Ορισμός λειτουργίας αρχείου (755)"
 
+#: ../ui.py:195
+msgid "Set for 'stout' and 'sterr' the number of lines in script info or script error messages."
+msgstr ""
+
+#: ../ui.py:1405
 msgid "Sets whether to distinguish between uper case and lower case for searching."
-msgstr "Ρυθμίζει εάν θα γίνεται διάκριση μεταξύ κεφαλαίων και πεζών για αναζήτηση."
+msgstr ""
 
+#: ../ui.py:231
 msgid "Settings"
 msgstr "Ρυθμίσεις"
 
+#: ../addons/type_utils.py:156 ../ui.py:659 ../ui.py:1592
 msgid "Settings..."
 msgstr "Ρυθμίσεις..."
 
-msgid "shell"
-msgstr "κέλυφος"
+#: ../addons/key_actions.py:746
+#, python-format
+msgid ""
+"Show '%s' as picture%s?\n"
+"The current service must be interrupted!"
+msgstr ""
+"Εμφάνιση του '%s' ως εικόνα %s;\n"
+"Η τρέχουσα υπηρεσία πρέπει να διακοπεί!"
 
+#: ../ui.py:192
+msgid "Show '..' and the receiver name instead of 'Parent directory' and 'List of storage devices'."
+msgstr ""
+
+#: ../ui.py:194
+msgid "Show Script completed message"
+msgstr "Εμφάνιση μυνήματος ολοκλήρωσης script"
+
+#: ../ui.py:193
+msgid "Show Task's completed message"
+msgstr "Εμφάνιση μυνήματος ολοκλήρωσης εργασιών"
+
+#: ../addons/key_actions.py:740
 msgid "Show as Picture (press any key to close)"
-msgstr "Εμφάνιση ως εικόνα (πατήστε οποιοδήποτε πλήκτρο για να κλείσετε)"
+msgstr "Εμφάνιση ως εικόνα (πιέστε οποιοδήποτε πλήκτρο για κλείσιμο)"
 
+#: ../addons/key_actions.py:744
+#, python-format
+msgid "Show as Picture and save as file ('%s')"
+msgstr "Εμφάνιση ως εικόνα και αποθήκευση ως αρχείο ('%s')"
+
+#: ../addons/ipk.py:36
 msgid "Show contents of ipk file"
-msgstr "Εμφάνιση των περιεχομένων του αρχείου ipk"
+msgstr "Εμφάνιση περιεχομένων αρχείου ipk"
 
+#: ../addons/unrar.py:30
 msgid "Show contents of rar file"
-msgstr "Εμφάνιση των περιεχομένων του αρχείου rar"
+msgstr "Εμφάνιση περιεχομένων αρχείου rar"
 
+#: ../addons/tar.py:21
 msgid "Show contents of tar or compressed tar file"
-msgstr "Εμφάνιση περιεχομένων αρχείου tar ή συμπιεσμένου tar"
+msgstr "Εμφάνιση περιεχομένων του tar ή του συμπιεσμένου αρχείου tar"
 
+#: ../addons/unzip.py:26
 msgid "Show contents of zip file"
-msgstr "Εμφάνιση των περιεχομένων του αρχείου zip"
+msgstr "Εμφάνιση περιεχομένων αρχείου zip"
 
+#: ../ui.py:190
 msgid "Show directories first"
-msgstr "Εμφάνιση καταλόγων πρώτα"
+msgstr "Εμφάνιση φακέλων πρώτα"
 
+#: ../ui.py:190
 msgid "Show directories on first or last positions in panel (to apply the changes FileCommander must be restarted)."
-msgstr "Εμφάνιση καταλόγων στην πρώτη ή την τελευταία θέση στον πίνακα (για να εφαρμοστούν οι αλλαγές πρέπει να γίνει επανεκκίνηση του FileCommander)."
+msgstr ""
 
+#: ../addons/type_utils.py:424
 msgid "Show image information"
 msgstr "Εμφάνιση πληροφοριών εικόνας"
 
+#: ../ui.py:193
+#, fuzzy
+msgid "Show message if FileCommander is not running and all Task's are completed."
+msgstr "File Commander - όλες οι εργασίες ολοκληρώθηκαν!"
+
+#: ../ui.py:194
+msgid "Show message if a background script ends successfully. Has 'stout', then this is displayed as additional info."
+msgstr ""
+
+#: ../addons/type_utils.py:422
 msgid "Show next picture"
 msgstr "Εμφάνιση επόμενης εικόνας"
 
+#: ../addons/type_utils.py:421
 msgid "Show previous picture"
 msgstr "Εμφάνιση προηγούμενης εικόνας"
 
-msgid "Show Script completed message"
-msgstr "Εμφάνιση μηνύματος ολοκληρωμένου σεναρίου"
-
+#: ../ui.py:511 ../ui.py:642 ../ui.py:1530
 msgid "Show task list"
 msgstr "Εμφάνιση λίστας εργασιών"
 
+#: ../ui.py:196
 msgid "Show unknown extension as text"
 msgstr "Εμφάνιση άγνωστης επέκτασης ως κείμενο"
 
+#: ../ui.py:196
+#, fuzzy
+msgid "Show unknown file extensions with 'Addon File-Viewer'."
+msgstr "Εμφάνιση άγνωστης επέκτασης ως κείμενο"
+
+#: ../ui.py:122
 msgid "Size"
 msgstr "Μέγεθος"
 
+#: ../ui.py:123
 msgid "Size reverse"
-msgstr "Αντίστροφο μέγεθος"
+msgstr "Αντιστροφή μεγέθους"
 
+#: ../ui.py:2028
 msgid "Size:"
 msgstr "Μέγεθος:"
 
+#: ../addons/key_actions.py:80
 msgid "Socket"
 msgstr "Υποδοχή"
 
+#: ../ui.py:524
 msgid "Sorting left files by name, date or size"
-msgstr "Ταξινόμηση των αριστερών αρχείων κατά όνομα, ημερομηνία ή μέγεθος"
+msgstr "Ταξινόμηση των αρχείων αριστερά κατά όνομα, ημερομηνία ή μέγεθος"
 
+#: ../ui.py:527
 msgid "Sorting right files by name, date or size"
-msgstr "Ταξινόμηση σωστών αρχείων κατά όνομα, ημερομηνία ή μέγεθος"
+msgstr "Ταξινόμηση των αρχείων δεξιά κατά όνομα, ημερομηνία ή μέγεθος"
 
-msgid "start title"
-msgstr "τίτλος έναρξης"
-
+#: ../addons/type_utils.py:423
 msgid "Start/stop slide show"
-msgstr "Έναρξη/διακοπή προβολής διαφανειών"
+msgstr "Εκκίνηση/σταμάτημα προβολής διαφανειών"
 
-msgid "starts with..."
-msgstr "ξεκινά με..."
-
+#: ../ui.py:730
 msgid "Storage devices"
 msgstr "Συσκευές αποθήκευσης"
 
+#: ../ui.py:209
+#, fuzzy
 msgid "Swap buttons for reverse file sorting"
-msgstr "Κουμπιά εναλλαγής για αντίστροφη ταξινόμηση αρχείων"
+msgstr "Αντιστροφή ταξινόμησης αρχείων αριστερά"
 
+#: ../ui.py:198
 msgid "Swap buttons right/left with channel +/- or the channel button changed always the side."
-msgstr "Εναλλάξτε τα κουμπιά δεξιά/αριστερά με κανάλι +/- ή το κουμπί καναλιού άλλαζε πάντα το πλάι."
+msgstr ""
 
+#: ../addons/key_actions.py:81
 msgid "Symbolic link"
-msgstr "Συμβολικός σύνδεσμος"
+msgstr "Συντόμευση"
 
-msgid "Symlink to"
-msgstr "Symlink to"
+#: ../ui.py:1182
+msgid "Symlink to "
+msgstr "Συντόμευση σε "
 
+#: ../addons/key_actions.py:281
+msgid "TB"
+msgstr ""
+
+#: ../TaskList.py:88
 msgid "Task list"
 msgstr "Λίστα εργασιών"
 
-msgid "TB"
-msgstr "ΤΒ"
-
+#: ../addons/type_utils.py:337
+#, fuzzy
 msgid "Text not found."
-msgstr "Το κείμενο δεν βρέθηκε."
+msgstr "Το αρχείο δεν βρέθηκε: %s"
 
+#: ../addons/type_utils.py:365
 msgid "Text searching as case sensitive or case insensitive."
-msgstr "Αναζήτηση κειμένου ως διάκριση πεζών-κεφαλαίων ή χωρίς διάκριση πεζών-κεφαλαίων."
+msgstr ""
 
-msgid "The authors are NOT RESPONSIBLE"
-msgstr "Οι συγγραφείς ΔΕΝ φέρουν ευθύνη"
-
+#: ../addons/type_utils.py:460
 msgid "The Image Viewer component of the File Commander requires the PicturePlayer extension. Install PicturePlayer to enable this operation."
-msgstr "Το στοιχείο Image Viewer του File Commander απαιτεί την επέκταση PicturePlayer. Εγκαταστήστε το PicturePlayer για να ενεργοποιήσετε αυτήν τη λειτουργία."
+msgstr "Η προβολή εικόνων του File Commander απαιτεί το πρόσθετο PicturePlayer. Εγκαταστήστε το για να ενεργοποιηθεί αυτή η λειτουργία."
 
+#: ../addons/type_utils.py:174
+msgid "The authors are NOT RESPONSIBLE"
+msgstr "Οι δημιουργοί ΔΕΝ ΕΙΝΑΙ ΥΠΕΥΘΥΝΟΙ"
+
+#: ../addons/key_actions.py:804
+msgid ""
+"The function has been interrupted.\n"
+"Don't press any key until the picture from mvi-file is displayed!"
+msgstr ""
+"Η λειτουργία διακόπηκε.\n"
+"Μη πιέζετε κανένα πλήκτρο την επόμενη φορά μέχρι να εμφανιστεί η εικόνα από το αρχείο mvi!"
+
+#: ../addons/key_actions.py:610
+msgid "The hash of a directory can't be calculated."
+msgstr "Η ψηφιακή υπογραφή ενός καταλόγου δεν δύναται να υπολογιστεί."
+
+#: ../addons/type_utils.py:245
 msgid "This line is not editable!"
-msgstr "Αυτή η γραμμή δεν είναι επεξεργάσιμη!"
+msgstr "Αδυναμία επεξεργασίας αυτής της γραμμής!"
 
+#: ../ui.py:213
 msgid "Time between slides in image viewer slideshow."
-msgstr "Χρόνος μεταξύ των διαφανειών στην παρουσίαση προβολής εικόνων."
+msgstr ""
 
+#: ../ui.py:213
 msgid "Time for Slideshow"
-msgstr "Ώρα για Slideshow"
+msgstr "Χρόνος για προβολή διαφανειών"
 
-msgid "to dir"
-msgstr "να σκην"
-
+#: ../addons/type_utils.py:123
 msgid "To next found text"
-msgstr "Στο επόμενο κείμενο που βρέθηκε"
+msgstr ""
 
+#: ../addons/type_utils.py:122
+#, fuzzy
 msgid "To previous found text"
-msgstr "Στο προηγούμενο κείμενο που βρέθηκε"
+msgstr "Εμφάνιση προηγούμενης εικόνας"
 
+#: ../ui.py:1208
+#, fuzzy
 msgid "Type the name for the new file"
-msgstr "Πληκτρολογήστε το όνομα για το νέο αρχείο"
+msgstr "Παρακαλώ εισάγετε όνομα νέου φάκελου"
 
+#: ../ui.py:2023
 msgid "Type:"
 msgstr "Τύπος:"
 
+#: ../addons/key_actions.py:592
+#, python-format
+msgid "Uninstall '%s' package and disable '%s'"
+msgstr "Απεγκατάσταση του πακέτου '%s' και απενεργοποίηση του '%s'"
+
+#: ../addons/key_actions.py:87
 msgid "Unknown"
-msgstr "Αγνωστος"
+msgstr "Άγνωστο"
 
-msgid "Unknown file type. Open as text?"
-msgstr "Άγνωστος τύπος αρχείου. Άνοιγμα ως κείμενο;"
-
+#: ../addons/key_actions.py:133
+#, python-format
 msgid "Unknown group: %d"
 msgstr "Άγνωστη ομάδα: %d"
 
+#: ../addons/key_actions.py:125
+#, python-format
 msgid "Unknown user: %d"
 msgstr "Άγνωστος χρήστης: %d"
 
-msgid "unpack archives"
-msgstr "αποσυμπιέστε τα αρχεία"
-
-msgid "unpack gzip Files"
-msgstr "αποσυμπιέστε τα αρχεία gzip"
-
-msgid "unpack Rar Files"
-msgstr "αποσυσκευάστε τα αρχεία Rar"
-
-msgid "unpack tar/compressed tar Files"
-msgstr "αποσυσκευάστε αρχεία tar/συμπιεσμένου tar"
-
+#: ../addons/unrar.py:32 ../addons/unrar.py:33 ../addons/unzip.py:28
+#: ../addons/unzip.py:29 ../addons/tar.py:23 ../addons/tar.py:24
+#: ../addons/gz.py:27 ../addons/gz.py:28
+#, python-format
 msgid "Unpack to %s"
-msgstr "Αποσυσκευάστε στο %s"
+msgstr "Αποσυμπίεση στο %s"
 
+#: ../addons/unrar.py:31 ../addons/unzip.py:27 ../addons/tar.py:22
+#: ../addons/gz.py:26
 msgid "Unpack to current folder"
-msgstr "Αποσυσκευάστε τον τρέχοντα φάκελο"
+msgstr "Αποσυμπίεση στον τρέχοντα φάκελο"
 
-msgid "unpack zip Files"
-msgstr "αποσυμπιέστε τα αρχεία zip"
+#: ../ui.py:209
+msgid "Useful if remote controller having 'pause' button left to 'stop' (to apply the changes FileCommander must be restarted)."
+msgstr ""
 
-msgid "Unsupported archive type."
-msgstr "Μη υποστηριζόμενος τύπος αρχείου."
-
-msgid "v"
-msgstr "v"
-
+#: ../ui.py:509 ../ui.py:633
 msgid "View or edit file (if size < 1MB)"
-msgstr "Προβολή ή επεξεργασία αρχείου (εάν μέγεθος < 1 MB)"
+msgstr "Προβολή η επεξεργασία αρχείου (αν το μέγεθος < 1MB)"
 
+#: ../addons/key_actions.py:402 ../addons/key_actions.py:404
+#, python-format
 msgid "View or edit this %s script"
-msgstr "Προβολή ή επεξεργασία αυτού του σεναρίου %s"
+msgstr "Προβολή η επεξεργασία αυτού του %s script"
 
+#: ../addons/type_utils.py:173
 msgid "WARNING!"
 msgstr "ΠΡΟΕΙΔΟΠΟΙΗΣΗ!"
 
+#: ../addons/key_actions.py:622
 msgid "What do you want to play?\n"
-msgstr "Τι θέλετε να παίξετε;\n"
+msgstr "Τι θέλετε να αναπαραχθεί;\n"
 
+#: ../ui.py:103
+msgid "Yes"
+msgstr "Ναι"
+
+#: ../ui.py:1402
+msgid "You can set the number of letters from the beginning of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
+msgstr ""
+
+#: ../ui.py:1404
+msgid "You can set the number of letters from the end of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
+msgstr ""
+
+#: ../ui.py:1400
+msgid "You can set what will group selection use - start of title, end of title or contains in title."
+msgstr ""
+
+#: ../addons/key_actions.py:523
+#, python-format
+msgid "You can't usefully run '%s' on '%s'."
+msgstr "Δεν μπορείτε να τρέξετε το '%s' στο '%s'."
+
+#: ../addons/key_actions.py:506
+#, python-format
+msgid "You can't usefully run '%s' on a directory."
+msgstr "Δεν μπορείτε να τρέξετε το '%s' σε κατάλογο."
+
+#: ../ui.py:274
+#, python-format
+msgid "[D]%s%s[F]%s%s"
+msgstr ""
+
+#: ../addons/type_utils.py:154 ../addons/type_utils.py:340
+msgid "case insensitive"
+msgstr ""
+
+#: ../addons/type_utils.py:154 ../addons/type_utils.py:340
+msgid "case sensitive"
+msgstr ""
+
+#: ../ui.py:148
+msgid "contains in title"
+msgstr ""
+
+#: ../ui.py:1617
+#, fuzzy
+msgid "contains..."
+msgstr "Ρυθμίσεις..."
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1004 ../ui.py:1846
+msgid "copy file"
+msgstr "αντιγραφή αρχείου"
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1006 ../ui.py:1844
+msgid "copy folder"
+msgstr "αντιγραφή φακέλου"
+
+#: ../ui.py:1198
+msgid "create symlink ..."
+msgstr "δημιουργία συντόμευσης ..."
+
+#: ../ui.py:270 ../ui.py:271
+msgid "d"
+msgstr ""
+
+#: ../ui.py:148
+#, fuzzy
+msgid "end title"
+msgstr "Αναπαραγωγή τίτλου"
+
+#: ../ui.py:1615
+msgid "ends with..."
+msgstr ""
+
+#: ../addons/type_utils.py:175
+msgid "for DATA LOSS OR DAMAGE !!!"
+msgstr "για ΑΠΩΛΕΙΑ ΑΡΧΕΙΩΝ Η ΚΑΤΑΣΤΡΟΦΗ !!!"
+
+#: ../ui.py:992 ../ui.py:1021 ../ui.py:1054 ../ui.py:1779 ../ui.py:1814
+#: ../ui.py:1849
+msgid "from dir"
+msgstr "από το φάκελο"
+
+#: ../addons/type_utils.py:172
+msgid "has been CHANGED! Do you want to save it?"
+msgstr "έχει ΑΛΛΑΞΕΙ! Θέλετε να το αποθηκεύσετε;"
+
+#: ../Console.py:29
+msgid "hide"
+msgstr "απόκρυψη"
+
+#: ../addons/key_actions.py:307
+#, fuzzy, python-format
+msgid "in %s selected file"
+msgid_plural "in %s selected files"
+msgstr[0] "Διαγραφή αρχείου"
+msgstr[1] "Διαγραφή αρχείου"
+
+#: ../addons/ipk.py:25
+msgid "install/unpack ipk Files"
+msgstr "εγκατάσταση/αποσυμπίεση αρχείων ipk"
+
+#: ../plugin.py:15
+msgid "manage local Files"
+msgstr "διαχείριση τοπικών αρχείων"
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1068 ../ui.py:1811
+msgid "move file"
+msgstr "μετακίνηση αρχείου"
+
+#: ../ui.py:563 ../ui.py:876 ../ui.py:1070
+msgid "move folder"
+msgstr "μετακίνηση φακέλου"
+
+#: ../ui.py:270 ../ui.py:271
+msgid "n"
+msgstr ""
+
+#: ../ui.py:1208
+msgid "new.txt"
+msgstr ""
+
+#: ../FileList.py:237
+msgid "nothing connected"
+msgstr "δεν έχει συνδεθεί τίποτα"
+
+#: ../addons/key_actions.py:69
+msgid "play Files"
+msgstr "αναπαραγωγή αρχείων"
+
+#: ../addons/type_utils.py:43
+msgid "play/show Files"
+msgstr "αναπαραγωγή/εμφάνιση αρχείων"
+
+#: ../addons/key_actions.py:399
+msgid "python"
+msgstr "python"
+
+#: ../ui.py:270 ../ui.py:271
+#, fuzzy
+msgid "s"
+msgstr "%s"
+
+#: ../addons/key_actions.py:154
+msgid "script 'sterr':"
+msgstr "script 'sterr':"
+
+#: ../addons/key_actions.py:152
+msgid "script 'stout':"
+msgstr "script 'stout':"
+
+#: ../addons/key_actions.py:401
+msgid "shell"
+msgstr "κέλυφος"
+
+#: ../ui.py:148
+#, fuzzy
+msgid "start title"
+msgstr "Αναπαραγωγή τίτλου"
+
+#: ../ui.py:1613
+msgid "starts with..."
+msgstr ""
+
+#: ../ui.py:992 ../ui.py:1054 ../ui.py:1814 ../ui.py:1849
+msgid "to dir"
+msgstr "στο φάκελο"
+
+#: ../addons/unrar.py:16
+msgid "unpack Rar Files"
+msgstr "αποσυμπίεση αρχείων rar"
+
+#: ../addons/unarchiver.py:21
+msgid "unpack archives"
+msgstr "αποσυμπίεση αρχείων"
+
+#: ../addons/gz.py:17
+msgid "unpack gzip Files"
+msgstr "αποσυμπίεση αρχείων gzip"
+
+#: ../addons/tar.py:12
+msgid "unpack tar/compressed tar Files"
+msgstr "αποσυμπίεση αρχείων tar/συμπιεσμένων tar"
+
+#: ../addons/unzip.py:17
+msgid "unpack zip Files"
+msgstr "αποσυμπίεση αρχείων zip"
+
+#: ../ui.py:67
+msgid "v"
+msgstr ""
+
+#: ../ui.py:102
 msgid "without"
 msgstr "χωρίς"
-
-msgid "Yes"
-msgstr "Ναί"
-
-msgid "You can set the number of letters from the beginning of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-msgstr "Μπορείτε να ορίσετε τον αριθμό των γραμμάτων από την αρχή του τρέχοντος ονόματος αρχείου ως το προσυμπληρωμένο κείμενο στο εικονικό πληκτρολόγιο για ευκολότερη εισαγωγή μέσω της επιλογής ομάδας."
-
-msgid "You can set the number of letters from the end of the current file name as the text pre-filled into virtual keyboard for easier input via group selection."
-msgstr "Μπορείτε να ορίσετε τον αριθμό των γραμμάτων από το τέλος του τρέχοντος ονόματος αρχείου ως το προσυμπληρωμένο κείμενο στο εικονικό πληκτρολόγιο για ευκολότερη εισαγωγή μέσω της επιλογής ομάδας."
-
-msgid "You can set what will group selection use - start of title, end of title or contains in title."
-msgstr "Μπορείτε να ορίσετε τι θα χρησιμοποιεί η ομαδική επιλογή - αρχή τίτλου, τέλος τίτλου ή περιέχει στον τίτλο."
-
